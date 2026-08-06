@@ -5,7 +5,7 @@
    existia quando o app foi instalado, o 404 dele ficou gravado — e o app
    continuava recebendo "não existe" mesmo depois do arquivo ser publicado.
    Agora só respostas bem-sucedidas entram no cache.                       */
-const VERSAO = 'desbugando-v7';
+const VERSAO = 'desbugando-v8';
 const CASCO = [
   './', './index.html', './estilo.css', './app.js',
   './manifest.webmanifest', './icone-192.png', './icone-512.png',

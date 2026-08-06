@@ -246,6 +246,24 @@
               "numero": 1,
               "enunciado_md": "Traduza para a linguagem algébrica: a) o triplo de um número, menos 4; b) a soma de um número com o seu quadrado; c) a metade da soma de dois números; d) três números pares consecutivos.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 3x − 4"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x + x^2"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** (x + y)/2 — cuidado: “a metade da soma” não é x/2 + y, é a soma inteira dividida por 2."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 2n, 2n + 2 e 2n + 4 — pares consecutivos pulam de 2 em 2."
+                }
+              ],
               "resolucao_md": "**a)** 3x − 4\n**b)** x + x^2\n**c)** (x + y)/2 — cuidado: “a metade da soma” não é x/2 + y, é a soma inteira dividida por 2.\n**d)** 2n, 2n + 2 e 2n + 4 — pares consecutivos pulam de 2 em 2.",
               "resposta_md": null
             },
@@ -253,6 +271,16 @@
               "numero": 2,
               "enunciado_md": "Reduza os termos semelhantes: a) 7a + 3b − 2a + 5b b) 4x^2 − x + 6 − 9x^2 + 3x − 10",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Agrupo as letras iguais: (7a − 2a) + (3b + 5b) = **5a + 8b**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (4x^2 − 9x^2) + (−x + 3x) + (6 − 10) = **−5x^2 + 2x − 4**"
+                }
+              ],
               "resolucao_md": "**a)** Agrupo as letras iguais: (7a − 2a) + (3b + 5b) = **5a + 8b**\n**b)** (4x^2 − 9x^2) + (−x + 3x) + (6 − 10) = **−5x^2 + 2x − 4**",
               "resposta_md": null
             },
@@ -260,6 +288,29 @@
               "numero": 3,
               "enunciado_md": "Efetue: a) (3x − 5) + (7x + 2) b) (6y^2 + y) − (2y^2 − 4y + 3)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Sinal de mais antes do parênteses: nada muda."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x − 5 + 7x + 2 = **10x − 3**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Sinal de menos: trocam-se todos os sinais do segundo polinômio."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6y^2 + y − 2y^2 + 4y − 3",
+                    "= **4y^2 + 5y − 3**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Sinal de mais antes do parênteses: nada muda.\n3x − 5 + 7x + 2 = **10x − 3**\n**b)** Sinal de menos: trocam-se todos os sinais do segundo polinômio.\n6y^2 + y − 2y^2 + 4y − 3\n= **4y^2 + 5y − 3**",
               "resposta_md": null
             },
@@ -267,6 +318,20 @@
               "numero": 4,
               "enunciado_md": "Multiplique: a) 3x(2x − 7) b) (x + 4)(x − 6) c) (2a − 1)(3a + 5)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 3x · 2x − 3x · 7 = **6x^2 − 21x**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x·x − 6x + 4x − 24 = **x^2 − 2x − 24**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 6a^2 + 10a − 3a − 5 = **6a^2 + 7a − 5**"
+                }
+              ],
               "resolucao_md": "**a)** 3x · 2x − 3x · 7 = **6x^2 − 21x**\n**b)** x·x − 6x + 4x − 24 = **x^2 − 2x − 24**\n**c)** 6a^2 + 10a − 3a − 5 = **6a^2 + 7a − 5**",
               "resposta_md": null
             },
@@ -274,6 +339,20 @@
               "numero": 5,
               "enunciado_md": "Calcule o valor numérico de x^2 − 5x + 6 para: a) x = 2 b) x = −1 c) x = 0",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** (2)^2 − 5(2) + 6 = 4 − 10 + 6 = **0**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (−1)^2 − 5(−1) + 6 = 1 + 5 + 6 = **12**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 0 − 0 + 6 = **6**"
+                }
+              ],
               "resolucao_md": "**a)** (2)^2 − 5(2) + 6 = 4 − 10 + 6 = **0**\n**b)** (−1)^2 − 5(−1) + 6 = 1 + 5 + 6 = **12**\n**c)** 0 − 0 + 6 = **6**",
               "resposta_md": null
             }
@@ -313,6 +392,34 @@
                   "texto_md": "3x − 20",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Cada caneta custa 4 reais a menos que o caderno, ou seja, custa **x − 4**."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "total = 3·(caderno) + 5·(caneta)",
+                    "total = 3x + 5(x − 4)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aplico a distributiva no segundo termo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "total = 3x + 5x − 20",
+                    "total = 8x − 20"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem escreveu 8x − 4 esqueceu de distribuir o 5 sobre os dois termos."
                 }
               ],
               "resolucao_md": "Cada caneta custa 4 reais a menos que o caderno, ou seja, custa **x − 4**.\ntotal = 3·(caderno) + 5·(caneta)\ntotal = 3x + 5(x − 4)\nAplico a distributiva no segundo termo:\ntotal = 3x + 5x − 20\ntotal = 8x − 20\nQuem escreveu 8x − 4 esqueceu de distribuir o 5 sobre os dois termos.",
@@ -355,6 +462,31 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "No retângulo, o perímetro é a soma dos quatro lados: dois lados medem 2x + 1 e os outros dois medem y (o lado procurado)."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2(2x + 1) + 2y = 6x + 10",
+                    "4x + 2 + 2y = 6x + 10"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Isolo o termo com y, passando 4x e 2 para o outro lado:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2y = 6x + 10 − 4x − 2",
+                    "2y = 2x + 8",
+                    "y = x + 4"
+                  ]
+                }
+              ],
               "resolucao_md": "No retângulo, o perímetro é a soma dos quatro lados: dois lados medem 2x + 1 e os outros dois medem y (o lado procurado).\n2(2x + 1) + 2y = 6x + 10\n4x + 2 + 2y = 6x + 10\nIsolo o termo com y, passando 4x e 2 para o outro lado:\n2y = 6x + 10 − 4x − 2\n2y = 2x + 8\ny = x + 4",
               "resposta_md": "alternativa a)",
               "gabarito": "A"
@@ -395,6 +527,30 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Substituo com parênteses em todos os negativos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(5 − (−3))^2 − (5^2 + (−3)^2)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Resolvo o que está dentro do primeiro parênteses (menos com menos dá mais):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(5 + 3)^2 − (25 + 9)",
+                    "8^2 − 34",
+                    "64 − 34 = 30"
+                  ]
+                }
+              ],
               "resolucao_md": "Substituo com parênteses em todos os negativos:\n(5 − (−3))^2 − (5^2 + (−3)^2)\nResolvo o que está dentro do primeiro parênteses (menos com menos dá mais):\n(5 + 3)^2 − (25 + 9)\n8^2 − 34\n64 − 34 = 30",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -409,7 +565,7 @@
             "operações com polinômios 9 ano"
           ],
           "termos_revisados": true,
-          "hash": "e42555a67f4d0684"
+          "hash": "fe7b2995d0311663"
         },
         {
           "codigo_curto": "M9-12",
@@ -606,6 +762,24 @@
               "numero": 1,
               "enunciado_md": "Desenvolva: a) (x + 3)^2 b) (y − 6)^2 c) (2m + 1)^2 d) (5 − 3n)^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x^2 + 2·x·3 + 3^2 = **x^2 + 6x + 9**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** y^2 − 2·y·6 + 36 = **y^2 − 12y + 36**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** (2m)^2 + 2·2m·1 + 1 = **4m^2 + 4m + 1**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 25 − 2·5·3n + (3n)^2 = **25 − 30n + 9n^2**"
+                }
+              ],
               "resolucao_md": "**a)** x^2 + 2·x·3 + 3^2 = **x^2 + 6x + 9**\n**b)** y^2 − 2·y·6 + 36 = **y^2 − 12y + 36**\n**c)** (2m)^2 + 2·2m·1 + 1 = **4m^2 + 4m + 1**\n**d)** 25 − 2·5·3n + (3n)^2 = **25 − 30n + 9n^2**",
               "resposta_md": null
             },
@@ -613,6 +787,20 @@
               "numero": 2,
               "enunciado_md": "Desenvolva: a) (x + 9)(x − 9) b) (2a + 7b)(2a − 7b) c) (1 − 4t)(1 + 4t)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x^2 − 81"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (2a)^2 − (7b)^2 = **4a^2 − 49b^2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 1 − 16t^2"
+                }
+              ],
               "resolucao_md": "**a)** x^2 − 81\n**b)** (2a)^2 − (7b)^2 = **4a^2 − 49b^2**\n**c)** 1 − 16t^2",
               "resposta_md": null
             },
@@ -620,6 +808,20 @@
               "numero": 3,
               "enunciado_md": "Calcule mentalmente usando produtos notáveis: a) 31^2 b) 99^2 c) 103 · 97",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** (30 + 1)^2 = 900 + 60 + 1 = **961**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (100 − 1)^2 = 10 000 − 200 + 1 = **9 801**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** (100 + 3)(100 − 3) = 10 000 − 9 = **9 991**"
+                }
+              ],
               "resolucao_md": "**a)** (30 + 1)^2 = 900 + 60 + 1 = **961**\n**b)** (100 − 1)^2 = 10 000 − 200 + 1 = **9 801**\n**c)** (100 + 3)(100 − 3) = 10 000 − 9 = **9 991**",
               "resposta_md": null
             },
@@ -627,6 +829,30 @@
               "numero": 4,
               "enunciado_md": "Simplifique: (x + 5)^2 − (x − 5)^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Desenvolvo cada quadrado separadamente:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(x + 5)^2 = x^2 + 10x + 25",
+                    "(x − 5)^2 = x^2 − 10x + 25"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora subtraio, trocando o sinal de tudo do segundo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 + 10x + 25 − x^2 + 10x − 25",
+                    "= 20x"
+                  ]
+                }
+              ],
               "resolucao_md": "Desenvolvo cada quadrado separadamente:\n(x + 5)^2 = x^2 + 10x + 25\n(x − 5)^2 = x^2 − 10x + 25\nAgora subtraio, trocando o sinal de tudo do segundo:\nx^2 + 10x + 25 − x^2 + 10x − 25\n= 20x",
               "resposta_md": "20x"
             },
@@ -634,6 +860,17 @@
               "numero": 5,
               "enunciado_md": "Se x + y = 12 e xy = 20, calcule x^2 + y^2.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(x + y)^2 = x^2 + 2xy + y^2",
+                    "12^2 = x^2 + 2·20 + y^2",
+                    "144 = x^2 + 40 + y^2",
+                    "x^2 + y^2 = 104"
+                  ]
+                }
+              ],
               "resolucao_md": "(x + y)^2 = x^2 + 2xy + y^2\n12^2 = x^2 + 2·20 + y^2\n144 = x^2 + 40 + y^2\nx^2 + y^2 = 104",
               "resposta_md": "104"
             }
@@ -673,6 +910,33 @@
                   "texto_md": "2x + 12",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A área do quadrado é o lado ao quadrado:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A = (x + 6)^2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aplico o quadrado da soma:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A = x^2 + 2·x·6 + 6^2",
+                    "A = x^2 + 12x + 36"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem respondeu x^2 + 36 cometeu o erro clássico de esquecer o termo do meio."
                 }
               ],
               "resolucao_md": "A área do quadrado é o lado ao quadrado:\nA = (x + 6)^2\nAplico o quadrado da soma:\nA = x^2 + 2·x·6 + 6^2\nA = x^2 + 12x + 36\nQuem respondeu x^2 + 36 cometeu o erro clássico de esquecer o termo do meio.",
@@ -715,6 +979,21 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Fazer as duas potências na mão levaria muito tempo. Reconheça a **diferença de quadrados**:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "a^2 − b^2 = (a + b)(a − b)",
+                    "2025^2 − 2024^2 = (2025 + 2024)(2025 − 2024)",
+                    "= 4 049 · 1",
+                    "= 4 049"
+                  ]
+                }
+              ],
               "resolucao_md": "Fazer as duas potências na mão levaria muito tempo. Reconheça a **diferença de quadrados**:\na^2 − b^2 = (a + b)(a − b)\n2025^2 − 2024^2 = (2025 + 2024)(2025 − 2024)\n= 4 049 · 1\n= 4 049",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -755,6 +1034,37 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Área antes: A_1 = a^2."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Área depois, com o lado valendo a + 3:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A_2 = (a + 3)^2 = a^2 + 6a + 9"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O **aumento** é a diferença entre as duas áreas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A_2 − A_1 = a^2 + 6a + 9 − a^2",
+                    "= 6a + 9"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Cuidado: a alternativa e) é a área nova, não o aumento. Leia sempre o que a questão pede."
+                }
+              ],
               "resolucao_md": "Área antes: A_1 = a^2.\nÁrea depois, com o lado valendo a + 3:\nA_2 = (a + 3)^2 = a^2 + 6a + 9\nO **aumento** é a diferença entre as duas áreas:\nA_2 − A_1 = a^2 + 6a + 9 − a^2\n= 6a + 9\nCuidado: a alternativa e) é a área nova, não o aumento. Leia sempre o que a questão pede.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -771,7 +1081,7 @@
             "produto da soma pela diferença"
           ],
           "termos_revisados": true,
-          "hash": "dcbd7bef8533f77f"
+          "hash": "f69af21708b8e9cf"
         },
         {
           "codigo_curto": "M9-13",
@@ -1049,6 +1359,26 @@
               "numero": 1,
               "enunciado_md": "Fatore colocando o fator comum em evidência: a) 5x + 15 b) 8a^2b − 12ab^2 c) 3x^3 + 9x^2 − 6x",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Fator comum 5: **5(x + 3)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** MDC(8, 12) = 4; letras comuns: a e b (menores potências) → fator 4ab:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8a^2b − 12ab^2 = **4ab(2a − 3b)**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Fator comum 3x: **3x(x^2 + 3x − 2)**"
+                }
+              ],
               "resolucao_md": "**a)** Fator comum 5: **5(x + 3)**\n**b)** MDC(8, 12) = 4; letras comuns: a e b (menores potências) → fator 4ab:\n8a^2b − 12ab^2 = **4ab(2a − 3b)**\n**c)** Fator comum 3x: **3x(x^2 + 3x − 2)**",
               "resposta_md": null
             },
@@ -1056,6 +1386,16 @@
               "numero": 2,
               "enunciado_md": "Fatore por agrupamento: a) 2x + 2y + ax + ay b) mn − 3m + 4n − 12",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** (2x + 2y) + (ax + ay) = 2(x + y) + a(x + y) = **(x + y)(2 + a)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (mn − 3m) + (4n − 12) = m(n − 3) + 4(n − 3) = **(n − 3)(m + 4)**"
+                }
+              ],
               "resolucao_md": "**a)** (2x + 2y) + (ax + ay) = 2(x + y) + a(x + y) = **(x + y)(2 + a)**\n**b)** (mn − 3m) + (4n − 12) = m(n − 3) + 4(n − 3) = **(n − 3)(m + 4)**",
               "resposta_md": null
             },
@@ -1063,6 +1403,20 @@
               "numero": 3,
               "enunciado_md": "Fatore: a) x^2 − 64 b) 4y^2 − 81 c) 100 − a^2b^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** **(x + 8)(x − 8)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Como 4y^2 = (2y)^2 e 81 = 9^2: **(2y + 9)(2y − 9)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** **(10 + ab)(10 − ab)**"
+                }
+              ],
               "resolucao_md": "**a)** **(x + 8)(x − 8)**\n**b)** Como 4y^2 = (2y)^2 e 81 = 9^2: **(2y + 9)(2y − 9)**\n**c)** **(10 + ab)(10 − ab)**",
               "resposta_md": null
             },
@@ -1070,6 +1424,24 @@
               "numero": 4,
               "enunciado_md": "Fatore: a) x^2 + 8x + 16 b) y^2 − 14y + 49 c) x^2 + 5x + 6 d) x^2 − x − 20",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Raízes x e 4; teste: 2·x·4 = 8x ✔ → **(x + 4)^2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Raízes y e 7; teste: 2·y·7 = 14y ✔ → **(y − 7)^2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Dois números que somam 5 e multiplicam 6: 2 e 3 → **(x + 2)(x + 3)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** Somam −1 e multiplicam −20: −5 e +4 → **(x − 5)(x + 4)**"
+                }
+              ],
               "resolucao_md": "**a)** Raízes x e 4; teste: 2·x·4 = 8x ✔ → **(x + 4)^2**\n**b)** Raízes y e 7; teste: 2·y·7 = 14y ✔ → **(y − 7)^2**\n**c)** Dois números que somam 5 e multiplicam 6: 2 e 3 → **(x + 2)(x + 3)**\n**d)** Somam −1 e multiplicam −20: −5 e +4 → **(x − 5)(x + 4)**",
               "resposta_md": null
             },
@@ -1077,6 +1449,29 @@
               "numero": 5,
               "enunciado_md": "Simplifique: (x^2 − 4x)/(x^2 − 16)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Fatoro os dois:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "numerador: x^2 − 4x = x(x − 4)",
+                    "denominador: x^2 − 16 = (x + 4)(x − 4)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Cancelo o fator comum (x − 4):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "= x/(x + 4)"
+                  ]
+                }
+              ],
               "resolucao_md": "Fatoro os dois:\nnumerador: x^2 − 4x = x(x − 4)\ndenominador: x^2 − 16 = (x + 4)(x − 4)\nCancelo o fator comum (x − 4):\n= x/(x + 4)",
               "resposta_md": "x/(x + 4), com x ≠ 4 e x ≠ −4"
             }
@@ -1116,6 +1511,38 @@
                   "texto_md": "1/(x − 5)",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O numerador é uma diferença de quadrados:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 − 25 = (x + 5)(x − 5)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Substituindo na fração:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "[(x + 5)(x − 5)] / (x + 5)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como x ≠ −5, o fator (x + 5) pode ser cancelado:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "= x − 5"
+                  ]
                 }
               ],
               "resolucao_md": "O numerador é uma diferença de quadrados:\nx^2 − 25 = (x + 5)(x − 5)\nSubstituindo na fração:\n[(x + 5)(x − 5)] / (x + 5)\nComo x ≠ −5, o fator (x + 5) pode ser cancelado:\n= x − 5",
@@ -1158,6 +1585,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "“Fatorar completamente” significa não parar no meio do caminho. Começo pelo fator comum:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x^2 − 18 = 2(x^2 − 9)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mas x^2 − 9 ainda é uma diferença de quadrados:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "= 2(x + 3)(x − 3)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A alternativa a) está correta, mas **incompleta** — a banca costuma pôr essa armadilha."
+                }
+              ],
               "resolucao_md": "“Fatorar completamente” significa não parar no meio do caminho. Começo pelo fator comum:\n2x^2 − 18 = 2(x^2 − 9)\nMas x^2 − 9 ainda é uma diferença de quadrados:\n= 2(x + 3)(x − 3)\nA alternativa a) está correta, mas **incompleta** — a banca costuma pôr essa armadilha.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -1198,6 +1651,20 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "n^2 − 1 = 143",
+                    "n^2 = 144",
+                    "n = √144 = 12"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*Um caminho alternativo, usando fatoração: n^2 − 1 = (n + 1)(n − 1) = 143. Como 143 = 11 · 13 e esses fatores diferem de 2, temos n − 1 = 11 e n + 1 = 13, logo n = 12 ✔*"
+                }
+              ],
               "resolucao_md": "n^2 − 1 = 143\nn^2 = 144\nn = √144 = 12\n*Um caminho alternativo, usando fatoração: n^2 − 1 = (n + 1)(n − 1) = 143. Como 143 = 11 · 13 e esses fatores diferem de 2, temos n − 1 = 11 e n + 1 = 13, logo n = 12 ✔*",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1215,7 +1682,7 @@
             "trinômio quadrado perfeito"
           ],
           "termos_revisados": true,
-          "hash": "95cd12e755b15f54"
+          "hash": "afb96afdd68fb7ff"
         },
         {
           "codigo_curto": "M9-14",
@@ -1406,6 +1873,20 @@
               "numero": 1,
               "enunciado_md": "Determine para quais valores cada fração não está definida: a) 5/(x − 2) b) x/(3x + 6) c) (x − 1)/x^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x − 2 = 0 → **x = 2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 3x + 6 = 0 → 3x = −6 → **x = −2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** x^2 = 0 → **x = 0**"
+                }
+              ],
               "resolucao_md": "**a)** x − 2 = 0 → **x = 2**\n**b)** 3x + 6 = 0 → 3x = −6 → **x = −2**\n**c)** x^2 = 0 → **x = 0**",
               "resposta_md": null
             },
@@ -1413,6 +1894,24 @@
               "numero": 2,
               "enunciado_md": "Determine o domínio de validade de: a) (x + 3)/(x^2 − 16) b) 7/(x^2 + 2x)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x^2 − 16 = 0 → (x + 4)(x − 4) = 0 → x = 4 ou x = −4."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Domínio: **x ≠ 4 e x ≠ −4**."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x^2 + 2x = 0 → x(x + 2) = 0 → x = 0 ou x = −2."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Domínio: **x ≠ 0 e x ≠ −2**."
+                }
+              ],
               "resolucao_md": "**a)** x^2 − 16 = 0 → (x + 4)(x − 4) = 0 → x = 4 ou x = −4.\nDomínio: **x ≠ 4 e x ≠ −4**.\n**b)** x^2 + 2x = 0 → x(x + 2) = 0 → x = 0 ou x = −2.\nDomínio: **x ≠ 0 e x ≠ −2**.",
               "resposta_md": null
             },
@@ -1420,6 +1919,28 @@
               "numero": 3,
               "enunciado_md": "Simplifique, indicando as condições de existência: a) (3x + 12)/(x + 4) b) (x^2 − 1)/(x^2 − 2x + 1)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Fatoro o numerador colocando 3 em evidência:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3(x + 4)/(x + 4) = **3**, com x ≠ −4"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Numerador é diferença de quadrados; denominador é trinômio quadrado perfeito:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "[(x + 1)(x − 1)] / (x − 1)^2 = **(x + 1)/(x − 1)**, com x ≠ 1"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Fatoro o numerador colocando 3 em evidência:\n3(x + 4)/(x + 4) = **3**, com x ≠ −4\n**b)** Numerador é diferença de quadrados; denominador é trinômio quadrado perfeito:\n[(x + 1)(x − 1)] / (x − 1)^2 = **(x + 1)/(x − 1)**, com x ≠ 1",
               "resposta_md": null
             },
@@ -1427,6 +1948,28 @@
               "numero": 4,
               "enunciado_md": "Efetue: a) 2/x − 1/(3x) b) (1/x) · (x^2/4)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** MMC(x, 3x) = 3x:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6/(3x) − 1/(3x) = **5/(3x)**, com x ≠ 0"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Multiplicação é direta:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1 · x^2)/(x · 4) = x^2/(4x) = **x/4**, com x ≠ 0"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** MMC(x, 3x) = 3x:\n6/(3x) − 1/(3x) = **5/(3x)**, com x ≠ 0\n**b)** Multiplicação é direta:\n(1 · x^2)/(x · 4) = x^2/(4x) = **x/4**, com x ≠ 0",
               "resposta_md": null
             },
@@ -1434,6 +1977,25 @@
               "numero": 5,
               "enunciado_md": "Para que valores de x a fração (x + 5)/(x^2 − 5x + 4) não existe?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 − 5x + 4 = 0"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma e produto: dois números que somam 5 e multiplicam 4 são 1 e 4."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(x − 1)(x − 4) = 0",
+                    "x = 1 ou x = 4"
+                  ]
+                }
+              ],
               "resolucao_md": "x^2 − 5x + 4 = 0\nSoma e produto: dois números que somam 5 e multiplicam 4 são 1 e 4.\n(x − 1)(x − 4) = 0\nx = 1 ou x = 4",
               "resposta_md": "não existe para x = 1 e x = 4"
             }
@@ -1473,6 +2035,46 @@
                   "texto_md": "apenas 4",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Analiso **apenas o denominador** — o numerador não interfere na existência da fração."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 − 4x = 0"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Coloco x em evidência (fator comum):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x(x − 4) = 0"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Um produto é zero quando um dos fatores é zero:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = 0 ou x − 4 = 0 → x = 4"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Atenção:** muita gente “corta” o x e perde a solução x = 0. Nunca divida os dois lados por uma incógnita — fatore."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A alternativa d) usa a raiz do **numerador** (−7/3), que é a armadilha da questão."
                 }
               ],
               "resolucao_md": "Analiso **apenas o denominador** — o numerador não interfere na existência da fração.\nx^2 − 4x = 0\nColoco x em evidência (fator comum):\nx(x − 4) = 0\nUm produto é zero quando um dos fatores é zero:\nx = 0 ou x − 4 = 0 → x = 4\n**Atenção:** muita gente “corta” o x e perde a solução x = 0. Nunca divida os dois lados por uma incógnita — fatore.\nA alternativa d) usa a raiz do **numerador** (−7/3), que é a armadilha da questão.",
@@ -1515,6 +2117,29 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Fatoro o numerador como diferença de quadrados:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 − 36 = (x + 6)(x − 6)",
+                    "[(x + 6)(x − 6)]/(x − 6)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como x ≠ 6, o fator (x − 6) pode ser cancelado:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "= x + 6"
+                  ]
+                }
+              ],
               "resolucao_md": "Fatoro o numerador como diferença de quadrados:\nx^2 − 36 = (x + 6)(x − 6)\n[(x + 6)(x − 6)]/(x − 6)\nComo x ≠ 6, o fator (x − 6) pode ser cancelado:\n= x + 6",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1555,6 +2180,20 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x^2 − 49 = 0",
+                    "(x + 7)(x − 7) = 0",
+                    "x = 7 ou x = −7"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A questão pede o **maior** desses valores que seja menor que 10. Entre 7 e −7, o maior é 7 — e 7 < 10 ✔"
+                }
+              ],
               "resolucao_md": "x^2 − 49 = 0\n(x + 7)(x − 7) = 0\nx = 7 ou x = −7\nA questão pede o **maior** desses valores que seja menor que 10. Entre 7 e −7, o maior é 7 — e 7 < 10 ✔",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -1569,7 +2208,7 @@
             "simplificação de frações algébricas"
           ],
           "termos_revisados": true,
-          "hash": "44636509e54d8b0c"
+          "hash": "86369892eb7753a5"
         },
         {
           "codigo_curto": "M9-15",
@@ -1893,6 +2532,20 @@
               "numero": 1,
               "enunciado_md": "Resolva: a) 4x + 7 = 31 b) 9 − 2x = 15 c) 6x − 5 = 4x + 9",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 4x = 31 − 7 → 4x = 24 → **x = 6**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** −2x = 15 − 9 → −2x = 6 → **x = −3**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 6x − 4x = 9 + 5 → 2x = 14 → **x = 7**"
+                }
+              ],
               "resolucao_md": "**a)** 4x = 31 − 7 → 4x = 24 → **x = 6**\n**b)** −2x = 15 − 9 → −2x = 6 → **x = −3**\n**c)** 6x − 4x = 9 + 5 → 2x = 14 → **x = 7**",
               "resposta_md": null
             },
@@ -1900,6 +2553,32 @@
               "numero": 2,
               "enunciado_md": "Resolva: a) 3(x + 2) = 5x − 4 b) 2(3x − 1) − 4(x + 2) = 6",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Distributiva primeiro:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x + 6 = 5x − 4",
+                    "3x − 5x = −4 − 6",
+                    "−2x = −10 → **x = 5**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Cuidado com o sinal do −4 sobre os dois termos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6x − 2 − 4x − 8 = 6",
+                    "2x − 10 = 6",
+                    "2x = 16 → **x = 8**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Distributiva primeiro:\n3x + 6 = 5x − 4\n3x − 5x = −4 − 6\n−2x = −10 → **x = 5**\n**b)** Cuidado com o sinal do −4 sobre os dois termos:\n6x − 2 − 4x − 8 = 6\n2x − 10 = 6\n2x = 16 → **x = 8**",
               "resposta_md": null
             },
@@ -1907,6 +2586,35 @@
               "numero": 3,
               "enunciado_md": "Resolva: a) x/4 + 3 = 7 b) x/2 − x/5 = 3 c) (2x + 1)/3 = (x − 2)/2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x/4 = 4 → **x = 16**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** MMC(2, 5) = 10; multiplico tudo por 10:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5x − 2x = 30",
+                    "3x = 30 → **x = 10**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** MMC(3, 2) = 6; multiplico tudo por 6:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2(2x + 1) = 3(x − 2)",
+                    "4x + 2 = 3x − 6",
+                    "4x − 3x = −6 − 2 → **x = −8**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** x/4 = 4 → **x = 16**\n**b)** MMC(2, 5) = 10; multiplico tudo por 10:\n5x − 2x = 30\n3x = 30 → **x = 10**\n**c)** MMC(3, 2) = 6; multiplico tudo por 6:\n2(2x + 1) = 3(x − 2)\n4x + 2 = 3x − 6\n4x − 3x = −6 − 2 → **x = −8**",
               "resposta_md": null
             },
@@ -1914,6 +2622,24 @@
               "numero": 4,
               "enunciado_md": "A soma de dois números é 45 e um deles é o dobro do outro. Quais são os números?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chamo o menor de x; o outro é 2x."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x + 2x = 45",
+                    "3x = 45",
+                    "x = 15"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O outro é 2 · 15 = 30."
+                }
+              ],
               "resolucao_md": "Chamo o menor de x; o outro é 2x.\nx + 2x = 45\n3x = 45\nx = 15\nO outro é 2 · 15 = 30.",
               "resposta_md": "15 e 30"
             },
@@ -1921,6 +2647,26 @@
               "numero": 5,
               "enunciado_md": "Um número somado com sua terça parte resulta em 48. Qual é esse número?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x + x/3 = 48"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico tudo por 3:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x + x = 144",
+                    "4x = 144",
+                    "x = 36"
+                  ]
+                }
+              ],
               "resolucao_md": "x + x/3 = 48\nMultiplico tudo por 3:\n3x + x = 144\n4x = 144\nx = 36",
               "resposta_md": "36"
             }
@@ -1960,6 +2706,36 @@
                   "texto_md": "36",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chamo de x o número de acertos. Como ele respondeu todas as 40, os erros são **40 − x**."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3·(acertos) − 1·(erros) = 88",
+                    "3x − (40 − x) = 88"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Atenção ao sinal de menos sobre o parênteses inteiro:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x − 40 + x = 88",
+                    "4x = 88 + 40",
+                    "4x = 128",
+                    "x = 32"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 32 acertos valem 96 pontos; 8 erros descontam 8; 96 − 8 = 88 ✔"
                 }
               ],
               "resolucao_md": "Chamo de x o número de acertos. Como ele respondeu todas as 40, os erros são **40 − x**.\n3·(acertos) − 1·(erros) = 88\n3x − (40 − x) = 88\nAtenção ao sinal de menos sobre o parênteses inteiro:\n3x − 40 + x = 88\n4x = 88 + 40\n4x = 128\nx = 32\nConferindo: 32 acertos valem 96 pontos; 8 erros descontam 8; 96 − 8 = 88 ✔",
@@ -2002,6 +2778,36 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chamo de x o número de anos que vão passar. Daqui a x anos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "idade do pai: 42 + x",
+                    "idade do filho: 12 + x"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A condição é que a idade do pai seja o dobro da do filho:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "42 + x = 2(12 + x)",
+                    "42 + x = 24 + 2x",
+                    "42 − 24 = 2x − x",
+                    "18 = x"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: daqui a 18 anos o pai terá 60 e o filho 30 — de fato o dobro ✔"
+                }
+              ],
               "resolucao_md": "Chamo de x o número de anos que vão passar. Daqui a x anos:\nidade do pai: 42 + x\nidade do filho: 12 + x\nA condição é que a idade do pai seja o dobro da do filho:\n42 + x = 2(12 + x)\n42 + x = 24 + 2x\n42 − 24 = 2x − x\n18 = x\nConferindo: daqui a 18 anos o pai terá 60 e o filho 30 — de fato o dobro ✔",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -2042,6 +2848,24 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chamo de x o dinheiro inicial. No mercado gastou x/2, então sobrou x/2. Depois gastou mais 30:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x/2 − 30 = 70",
+                    "x/2 = 100",
+                    "x = 200"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 200 → gasta 100 no mercado (sobram 100) → gasta 30 (sobram 70) ✔"
+                }
+              ],
               "resolucao_md": "Chamo de x o dinheiro inicial. No mercado gastou x/2, então sobrou x/2. Depois gastou mais 30:\nx/2 − 30 = 70\nx/2 = 100\nx = 200\nConferindo: 200 → gasta 100 no mercado (sobram 100) → gasta 30 (sobram 70) ✔",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -2056,7 +2880,7 @@
             "problemas com equação do 1 grau"
           ],
           "termos_revisados": true,
-          "hash": "8d75f2e56c2a912a"
+          "hash": "f09104f81cafe967"
         },
         {
           "codigo_curto": "M9-16",
@@ -2298,6 +3122,31 @@
               "numero": 1,
               "enunciado_md": "Resolva por substituição: a) x + y = 12 e x − y = 4 b) y = 2x e 3x + y = 25",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Da primeira: y = 12 − x. Substituindo na segunda:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x − (12 − x) = 4",
+                    "x − 12 + x = 4 → 2x = 16 → x = 8",
+                    "y = 12 − 8 = 4 → **(8, 4)**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Substituindo y = 2x na segunda:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x + 2x = 25 → 5x = 25 → x = 5",
+                    "y = 2 · 5 = 10 → **(5, 10)**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Da primeira: y = 12 − x. Substituindo na segunda:\nx − (12 − x) = 4\nx − 12 + x = 4 → 2x = 16 → x = 8\ny = 12 − 8 = 4 → **(8, 4)**\n**b)** Substituindo y = 2x na segunda:\n3x + 2x = 25 → 5x = 25 → x = 5\ny = 2 · 5 = 10 → **(5, 10)**",
               "resposta_md": null
             },
@@ -2305,6 +3154,30 @@
               "numero": 2,
               "enunciado_md": "Resolva por adição: a) 3x + y = 14 e 2x − y = 1 b) 5x + 2y = 26 e 3x − 2y = 6",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Coeficientes de y já são opostos (+1 e −1). Somando:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5x = 15 → x = 3",
+                    "3(3) + y = 14 → y = 5 → **(3, 5)**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Coeficientes de y são +2 e −2. Somando:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8x = 32 → x = 4",
+                    "5(4) + 2y = 26 → 2y = 6 → y = 3 → **(4, 3)**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Coeficientes de y já são opostos (+1 e −1). Somando:\n5x = 15 → x = 3\n3(3) + y = 14 → y = 5 → **(3, 5)**\n**b)** Coeficientes de y são +2 e −2. Somando:\n8x = 32 → x = 4\n5(4) + 2y = 26 → 2y = 6 → y = 3 → **(4, 3)**",
               "resposta_md": null
             },
@@ -2312,6 +3185,21 @@
               "numero": 3,
               "enunciado_md": "Resolva: 2x + 3y = 12 e x + y = 5",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Da segunda equação: y = 5 − x. Substituindo na primeira:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x + 3(5 − x) = 12",
+                    "2x + 15 − 3x = 12",
+                    "−x = −3 → x = 3",
+                    "y = 5 − 3 = 2"
+                  ]
+                }
+              ],
               "resolucao_md": "Da segunda equação: y = 5 − x. Substituindo na primeira:\n2x + 3(5 − x) = 12\n2x + 15 − 3x = 12\n−x = −3 → x = 3\ny = 5 − 3 = 2",
               "resposta_md": "(3, 2)"
             },
@@ -2319,6 +3207,26 @@
               "numero": 4,
               "enunciado_md": "A soma de dois números é 50 e a diferença entre eles é 14. Quais são esses números?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x + y = 50",
+                    "x − y = 14"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Somando as duas (o y desaparece):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x = 64 → x = 32",
+                    "32 + y = 50 → y = 18"
+                  ]
+                }
+              ],
               "resolucao_md": "x + y = 50\nx − y = 14\nSomando as duas (o y desaparece):\n2x = 64 → x = 32\n32 + y = 50 → y = 18",
               "resposta_md": "32 e 18"
             },
@@ -2326,6 +3234,30 @@
               "numero": 5,
               "enunciado_md": "Em um estacionamento há carros e motos, totalizando 30 veículos e 100 rodas. Quantos são os carros?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "c = carros, m = motos. Carro tem 4 rodas, moto tem 2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "c + m = 30",
+                    "4c + 2m = 100"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico a primeira por (−2) e somo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "−2c − 2m = −60",
+                    "2c = 40 → c = 20"
+                  ]
+                }
+              ],
               "resolucao_md": "c = carros, m = motos. Carro tem 4 rodas, moto tem 2:\nc + m = 30\n4c + 2m = 100\nMultiplico a primeira por (−2) e somo:\n−2c − 2m = −60\n2c = 40 → c = 20",
               "resposta_md": "20 carros (e 10 motos)"
             }
@@ -2365,6 +3297,37 @@
                   "texto_md": "150",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "i = ingressos inteiros, m = meias-entradas."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "i + m = 200",
+                    "30i + 15m = 4 500"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Da primeira: i = 200 − m. Substituindo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "30(200 − m) + 15m = 4 500",
+                    "6 000 − 30m + 15m = 4 500",
+                    "−15m = 4 500 − 6 000",
+                    "−15m = −1 500",
+                    "m = 100"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 100 inteiros (R$ 3 000) + 100 meias (R$ 1 500) = R$ 4 500 ✔"
                 }
               ],
               "resolucao_md": "i = ingressos inteiros, m = meias-entradas.\ni + m = 200\n30i + 15m = 4 500\nDa primeira: i = 200 − m. Substituindo:\n30(200 − m) + 15m = 4 500\n6 000 − 30m + 15m = 4 500\n−15m = 4 500 − 6 000\n−15m = −1 500\nm = 100\nConferindo: 100 inteiros (R$ 3 000) + 100 meias (R$ 1 500) = R$ 4 500 ✔",
@@ -2407,6 +3370,46 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "v = idade do mais velho hoje, n = idade do mais novo hoje."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "v + n = 36"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Há 4 anos, **cada um** tinha 4 anos a menos, e o mais velho tinha o triplo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "v − 4 = 3(n − 4)",
+                    "v − 4 = 3n − 12",
+                    "v = 3n − 8"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Substituo essa expressão na primeira equação:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(3n − 8) + n = 36",
+                    "4n = 44",
+                    "n = 11"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: o mais velho tem 25 anos. Há 4 anos eles tinham 21 e 7, e de fato 21 = 3 · 7 ✔"
+                }
+              ],
               "resolucao_md": "v = idade do mais velho hoje, n = idade do mais novo hoje.\nv + n = 36\nHá 4 anos, **cada um** tinha 4 anos a menos, e o mais velho tinha o triplo:\nv − 4 = 3(n − 4)\nv − 4 = 3n − 12\nv = 3n − 8\nSubstituo essa expressão na primeira equação:\n(3n − 8) + n = 36\n4n = 44\nn = 11\nConferindo: o mais velho tem 25 anos. Há 4 anos eles tinham 21 e 7, e de fato 21 = 3 · 7 ✔",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2447,6 +3450,35 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "No ponto de encontro, o valor de y é o mesmo nas duas retas. Então igualo as expressões:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x − 1 = −x + 8",
+                    "2x + x = 8 + 1",
+                    "3x = 9",
+                    "x = 3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora substituo em qualquer uma das equações:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "y = 2(3) − 1 = 5"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo na outra: y = −3 + 8 = 5 ✔"
+                }
+              ],
               "resolucao_md": "No ponto de encontro, o valor de y é o mesmo nas duas retas. Então igualo as expressões:\n2x − 1 = −x + 8\n2x + x = 8 + 1\n3x = 9\nx = 3\nAgora substituo em qualquer uma das equações:\ny = 2(3) − 1 = 5\nConferindo na outra: y = −3 + 8 = 5 ✔",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2467,7 +3499,7 @@
             "problemas com sistemas de equações"
           ],
           "termos_revisados": true,
-          "hash": "d501bac891dbfa18"
+          "hash": "87248d0ce754769f"
         },
         {
           "codigo_curto": "M9-17",
@@ -2787,6 +3819,24 @@
               "numero": 1,
               "enunciado_md": "Resolva: a) x^2 − 16 = 0 b) 3x^2 − 27 = 0 c) x^2 + 7x = 0 d) 5x^2 = 20x",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x^2 = 16 → **x = 4 ou x = −4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 3x^2 = 27 → x^2 = 9 → **x = 3 ou x = −3**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** x(x + 7) = 0 → **x = 0 ou x = −7**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 5x^2 − 20x = 0 → 5x(x − 4) = 0 → **x = 0 ou x = 4**"
+                }
+              ],
               "resolucao_md": "**a)** x^2 = 16 → **x = 4 ou x = −4**\n**b)** 3x^2 = 27 → x^2 = 9 → **x = 3 ou x = −3**\n**c)** x(x + 7) = 0 → **x = 0 ou x = −7**\n**d)** 5x^2 − 20x = 0 → 5x(x − 4) = 0 → **x = 0 ou x = 4**",
               "resposta_md": null
             },
@@ -2794,6 +3844,20 @@
               "numero": 2,
               "enunciado_md": "Calcule Δ e diga quantas raízes reais tem cada equação: a) x^2 − 6x + 9 = 0 b) x^2 + 2x + 5 = 0 c) 2x^2 − 7x + 3 = 0",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Δ = 36 − 36 = **0** → uma raiz (duas raízes iguais a 3)."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Δ = 4 − 20 = **−16** → nenhuma raiz real."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Δ = 49 − 24 = **25** → duas raízes diferentes."
+                }
+              ],
               "resolucao_md": "**a)** Δ = 36 − 36 = **0** → uma raiz (duas raízes iguais a 3).\n**b)** Δ = 4 − 20 = **−16** → nenhuma raiz real.\n**c)** Δ = 49 − 24 = **25** → duas raízes diferentes.",
               "resposta_md": null
             },
@@ -2801,6 +3865,38 @@
               "numero": 3,
               "enunciado_md": "Resolva por Bhaskara: a) x^2 − 7x + 10 = 0 b) x^2 + 4x − 21 = 0 c) 2x^2 − 5x − 3 = 0",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Δ = 49 − 40 = 9; √9 = 3:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = (7 ± 3)/2 → **x = 5 ou x = 2**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Δ = 16 + 84 = 100; √100 = 10:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = (−4 ± 10)/2 → **x = 3 ou x = −7**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Δ = 25 + 24 = 49; √49 = 7:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = (5 ± 7)/4 → **x = 3 ou x = −1/2**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Δ = 49 − 40 = 9; √9 = 3:\nx = (7 ± 3)/2 → **x = 5 ou x = 2**\n**b)** Δ = 16 + 84 = 100; √100 = 10:\nx = (−4 ± 10)/2 → **x = 3 ou x = −7**\n**c)** Δ = 25 + 24 = 49; √49 = 7:\nx = (5 ± 7)/4 → **x = 3 ou x = −1/2**",
               "resposta_md": null
             },
@@ -2808,6 +3904,16 @@
               "numero": 4,
               "enunciado_md": "Usando soma e produto, encontre as raízes de: a) x^2 − 8x + 15 = 0 b) x^2 + x − 12 = 0",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Soma 8, produto 15 → 3 e 5 → **x = 3 ou x = 5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Soma −1, produto −12 → −4 e 3 → **x = −4 ou x = 3**"
+                }
+              ],
               "resolucao_md": "**a)** Soma 8, produto 15 → 3 e 5 → **x = 3 ou x = 5**\n**b)** Soma −1, produto −12 → −4 e 3 → **x = −4 ou x = 3**",
               "resposta_md": null
             },
@@ -2815,6 +3921,21 @@
               "numero": 5,
               "enunciado_md": "O produto de dois números inteiros consecutivos é 156. Quais são eles?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x(x + 1) = 156",
+                    "x^2 + x − 156 = 0",
+                    "Δ = 1 + 624 = 625, e √625 = 25",
+                    "x = (−1 ± 25)/2 → x = 12 ou x = −13"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Há duas respostas válidas, pois o enunciado fala em números inteiros: **12 e 13** ou **−13 e −12**."
+                }
+              ],
               "resolucao_md": "x(x + 1) = 156\nx^2 + x − 156 = 0\nΔ = 1 + 624 = 625, e √625 = 25\nx = (−1 ± 25)/2 → x = 12 ou x = −13\nHá duas respostas válidas, pois o enunciado fala em números inteiros: **12 e 13** ou **−13 e −12**.",
               "resposta_md": null
             }
@@ -2854,6 +3975,27 @@
                   "texto_md": "12",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x(x + 5) = 84",
+                    "x^2 + 5x − 84 = 0",
+                    "Δ = 25 − 4·1·(−84) = 25 + 336 = 361",
+                    "√361 = 19",
+                    "x = (−5 ± 19)/2",
+                    "x₁ = 14/2 = 7 x₂ = −24/2 = −12"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como x é uma medida, descarto a raiz negativa."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 7 · 12 = 84 ✔"
                 }
               ],
               "resolucao_md": "x(x + 5) = 84\nx^2 + 5x − 84 = 0\nΔ = 25 − 4·1·(−84) = 25 + 336 = 361\n√361 = 19\nx = (−5 ± 19)/2\nx₁ = 14/2 = 7 x₂ = −24/2 = −12\nComo x é uma medida, descarto a raiz negativa.\nConferindo: 7 · 12 = 84 ✔",
@@ -2896,6 +4038,26 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "“Duas raízes reais e iguais” significa **Δ = 0**."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "Δ = b^2 − 4ac = 0",
+                    "(−6)^2 − 4 · 1 · k = 0",
+                    "36 − 4k = 0",
+                    "4k = 36",
+                    "k = 9"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: x^2 − 6x + 9 = (x − 3)^2, cuja raiz é 3 (duplicada) ✔"
+                }
+              ],
               "resolucao_md": "“Duas raízes reais e iguais” significa **Δ = 0**.\nΔ = b^2 − 4ac = 0\n(−6)^2 − 4 · 1 · k = 0\n36 − 4k = 0\n4k = 36\nk = 9\nConferindo: x^2 − 6x + 9 = (x − 3)^2, cuja raiz é 3 (duplicada) ✔",
               "resposta_md": "alternativa e)",
               "gabarito": "E"
@@ -2936,6 +4098,29 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro encontro as raízes por soma e produto: dois números que somam 11 e multiplicam 24 são **3 e 8**."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Logo os catetos medem 3 cm e 8 cm. Aplico o Teorema de Pitágoras:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "h^2 = 3^2 + 8^2",
+                    "h^2 = 9 + 64",
+                    "h^2 = 73",
+                    "h = √73 cm"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Repare que √73 não é exata (64 < 73 < 81), então a resposta fica com o radical mesmo — aproximadamente 8,5 cm."
+                }
+              ],
               "resolucao_md": "Primeiro encontro as raízes por soma e produto: dois números que somam 11 e multiplicam 24 são **3 e 8**.\nLogo os catetos medem 3 cm e 8 cm. Aplico o Teorema de Pitágoras:\nh^2 = 3^2 + 8^2\nh^2 = 9 + 64\nh^2 = 73\nh = √73 cm\nRepare que √73 não é exata (64 < 73 < 81), então a resposta fica com o radical mesmo — aproximadamente 8,5 cm.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2953,7 +4138,7 @@
             "soma e produto das raízes"
           ],
           "termos_revisados": true,
-          "hash": "7ce626c7cf8bfbf5"
+          "hash": "f86f8f36167e89d4"
         },
         {
           "codigo_curto": "M9-18",
@@ -3139,6 +4324,17 @@
               "numero": 1,
               "enunciado_md": "Dada f(x) = 3x − 5, calcule f(0), f(1), f(−2) e f(10).",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "f(0) = 3(0) − 5 = **−5**",
+                    "f(1) = 3 − 5 = **−2**",
+                    "f(−2) = 3(−2) − 5 = −6 − 5 = **−11**",
+                    "f(10) = 30 − 5 = **25**"
+                  ]
+                }
+              ],
               "resolucao_md": "f(0) = 3(0) − 5 = **−5**\nf(1) = 3 − 5 = **−2**\nf(−2) = 3(−2) − 5 = −6 − 5 = **−11**\nf(10) = 30 − 5 = **25**",
               "resposta_md": null
             },
@@ -3146,6 +4342,16 @@
               "numero": 2,
               "enunciado_md": "Dada g(x) = x^2 + 2x, calcule g(3), g(0) e g(−4).",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "g(3) = 9 + 6 = **15**",
+                    "g(0) = 0 + 0 = **0**",
+                    "g(−4) = (−4)^2 + 2(−4) = 16 − 8 = **8**"
+                  ]
+                }
+              ],
               "resolucao_md": "g(3) = 9 + 6 = **15**\ng(0) = 0 + 0 = **0**\ng(−4) = (−4)^2 + 2(−4) = 16 − 8 = **8**",
               "resposta_md": null
             },
@@ -3153,6 +4359,16 @@
               "numero": 3,
               "enunciado_md": "Se f(x) = 2x + 9, determine x tal que f(x) = 25.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x + 9 = 25",
+                    "2x = 16",
+                    "x = 8"
+                  ]
+                }
+              ],
               "resolucao_md": "2x + 9 = 25\n2x = 16\nx = 8",
               "resposta_md": "x = 8"
             },
@@ -3160,6 +4376,20 @@
               "numero": 4,
               "enunciado_md": "Uma operadora cobra R$ 40,00 fixos por mês mais R$ 0,50 por minuto de ligação. a) Escreva a lei da função que dá o valor da conta em função dos minutos. b) Quanto custa um mês com 60 minutos? c) Com quantos minutos a conta chega a R$ 70,00?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** f(x) = 0,5x + 40, com x em minutos."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** f(60) = 0,5(60) + 40 = 30 + 40 = **R$ 70,00**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 0,5x + 40 = 70 → 0,5x = 30 → **x = 60 minutos** (coerente com o item b)."
+                }
+              ],
               "resolucao_md": "**a)** f(x) = 0,5x + 40, com x em minutos.\n**b)** f(60) = 0,5(60) + 40 = 30 + 40 = **R$ 70,00**\n**c)** 0,5x + 40 = 70 → 0,5x = 30 → **x = 60 minutos** (coerente com o item b).",
               "resposta_md": null
             },
@@ -3167,6 +4397,28 @@
               "numero": 5,
               "enunciado_md": "Observando o gráfico distância × tempo apresentado nesta aula, responda: a) qual a distância percorrida entre 0 e 5 minutos? b) e entre 2 e 5 minutos?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** De 0 a 5 min, a distância caiu de 400 m para 150 m:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "400 − 150 = 250 m"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** De 2 a 5 min o gráfico é horizontal (permanece em 150 m):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "150 − 150 = 0 m — ele ficou parado."
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** De 0 a 5 min, a distância caiu de 400 m para 150 m:\n400 − 150 = 250 m\n**b)** De 2 a 5 min o gráfico é horizontal (permanece em 150 m):\n150 − 150 = 0 m — ele ficou parado.",
               "resposta_md": null
             }
@@ -3206,6 +4458,29 @@
                   "texto_md": "13",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "f(−3) = 5 − 2(−3)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Atenção: menos com menos dá mais."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "f(−3) = 5 + 6",
+                    "f(−3) = 11"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem fez 5 − 6 = −1 errou o sinal e caiu na alternativa b)."
                 }
               ],
               "resolucao_md": "f(−3) = 5 − 2(−3)\nAtenção: menos com menos dá mais.\nf(−3) = 5 + 6\nf(−3) = 11\nQuem fez 5 − 6 = −1 errou o sinal e caiu na alternativa b).",
@@ -3248,6 +4523,36 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A distância percorrida em um intervalo é a **variação** da distância até a casa."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "De 0 a 5 minutos: a distância foi de 400 m para 150 m."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "400 − 150 = 250 m"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "De 2 a 5 minutos: o gráfico é horizontal em 150 m."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "150 − 150 = 0 m"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A armadilha aqui é achar que “trecho horizontal” significa que ele continuou andando a velocidade constante. Não: significa que a distância não mudou, ou seja, ele **parou**."
+                }
+              ],
               "resolucao_md": "A distância percorrida em um intervalo é a **variação** da distância até a casa.\nDe 0 a 5 minutos: a distância foi de 400 m para 150 m.\n400 − 150 = 250 m\nDe 2 a 5 minutos: o gráfico é horizontal em 150 m.\n150 − 150 = 0 m\nA armadilha aqui é achar que “trecho horizontal” significa que ele continuou andando a velocidade constante. Não: significa que a distância não mudou, ou seja, ele **parou**.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3288,6 +4593,20 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A lei da função é f(x) = 3x + 12, com x em quilômetros."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x + 12 = 51",
+                    "3x = 39",
+                    "x = 13 km"
+                  ]
+                }
+              ],
               "resolucao_md": "A lei da função é f(x) = 3x + 12, com x em quilômetros.\n3x + 12 = 51\n3x = 39\nx = 13 km",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -3313,7 +4632,7 @@
             "interpretação de gráficos de função"
           ],
           "termos_revisados": true,
-          "hash": "0acde2d489f2fe59"
+          "hash": "5f0c837a5a87e744"
         },
         {
           "codigo_curto": "M9-19",
@@ -3563,6 +4882,28 @@
               "numero": 1,
               "enunciado_md": "Classifique como crescente ou decrescente: a) f(x) = 4x − 1 b) f(x) = −2x + 7 c) f(x) = 9 − x d) f(x) = x/3",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Basta olhar o sinal de a:"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** a = 4 > 0 → **crescente**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** a = −2 < 0 → **decrescente**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Reescrevendo: f(x) = −x + 9, com a = −1 → **decrescente**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** a = 1/3 > 0 → **crescente**"
+                }
+              ],
               "resolucao_md": "Basta olhar o sinal de a:\n**a)** a = 4 > 0 → **crescente**\n**b)** a = −2 < 0 → **decrescente**\n**c)** Reescrevendo: f(x) = −x + 9, com a = −1 → **decrescente**\n**d)** a = 1/3 > 0 → **crescente**",
               "resposta_md": null
             },
@@ -3570,6 +4911,20 @@
               "numero": 2,
               "enunciado_md": "Determine o zero de cada função: a) f(x) = 2x − 10 b) f(x) = −3x + 12 c) f(x) = 5x + 20",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 2x − 10 = 0 → **x = 5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** −3x + 12 = 0 → −3x = −12 → **x = 4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 5x + 20 = 0 → 5x = −20 → **x = −4**"
+                }
+              ],
               "resolucao_md": "**a)** 2x − 10 = 0 → **x = 5**\n**b)** −3x + 12 = 0 → −3x = −12 → **x = 4**\n**c)** 5x + 20 = 0 → 5x = −20 → **x = −4**",
               "resposta_md": null
             },
@@ -3577,6 +4932,20 @@
               "numero": 3,
               "enunciado_md": "Construa o gráfico de f(x) = −2x + 4, indicando os cortes nos eixos.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Corte no eixo y: f(0) = 4, ponto (0, 4)."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Corte no eixo x: −2x + 4 = 0 → x = 2, ponto (2, 0)."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como a = −2 < 0, a reta desce da esquerda para a direita."
+                }
+              ],
               "resolucao_md": "Corte no eixo y: f(0) = 4, ponto (0, 4).\nCorte no eixo x: −2x + 4 = 0 → x = 2, ponto (2, 0).\nComo a = −2 < 0, a reta desce da esquerda para a direita.",
               "resposta_md": null
             },
@@ -3584,6 +4953,29 @@
               "numero": 4,
               "enunciado_md": "Uma função afim é tal que f(2) = 7 e f(5) = 16. Determine f(x) e f(0).",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Taxa de variação:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "a = (16 − 7)/(5 − 2) = 9/3 = 3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Substituindo o ponto (2, 7):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "7 = 3(2) + b → 7 = 6 + b → b = 1",
+                    "f(x) = 3x + 1 e f(0) = 1"
+                  ]
+                }
+              ],
               "resolucao_md": "Taxa de variação:\na = (16 − 7)/(5 − 2) = 9/3 = 3\nSubstituindo o ponto (2, 7):\n7 = 3(2) + b → 7 = 6 + b → b = 1\nf(x) = 3x + 1 e f(0) = 1",
               "resposta_md": null
             },
@@ -3591,6 +4983,17 @@
               "numero": 5,
               "enunciado_md": "Determine o ponto de interseção das retas y = 3x − 2 e y = x + 6.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3x − 2 = x + 6",
+                    "2x = 8",
+                    "x = 4",
+                    "y = 4 + 6 = 10"
+                  ]
+                }
+              ],
               "resolucao_md": "3x − 2 = x + 6\n2x = 8\nx = 4\ny = 4 + 6 = 10",
               "resposta_md": "(4, 10)"
             }
@@ -3630,6 +5033,40 @@
                   "texto_md": "(7; 10)",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O ponto (0, 4) diz diretamente que **b = 4**, pois é onde a reta corta o eixo y."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Uso o outro ponto para achar a:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0 = a(2) + 4",
+                    "2a = −4",
+                    "a = −2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Logo a reta é y = −2x + 4. Agora encontro onde y = 10:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "−2x + 4 = 10",
+                    "−2x = 6",
+                    "x = −3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O ponto é (−3; 10). Faz sentido: como a reta é decrescente, valores altos de y estão à esquerda."
                 }
               ],
               "resolucao_md": "O ponto (0, 4) diz diretamente que **b = 4**, pois é onde a reta corta o eixo y.\nUso o outro ponto para achar a:\n0 = a(2) + 4\n2a = −4\na = −2\nLogo a reta é y = −2x + 4. Agora encontro onde y = 10:\n−2x + 4 = 10\n−2x = 6\nx = −3\nO ponto é (−3; 10). Faz sentido: como a reta é decrescente, valores altos de y estão à esquerda.",
@@ -3672,6 +5109,25 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "f(0) = −4 dá imediatamente **b = −4**."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "f(3) = 5 → 3a − 4 = 5",
+                    "3a = 9 → a = 3",
+                    "f(x) = 3x − 4",
+                    "f(6) = 3(6) − 4 = 18 − 4 = 14"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*Atalho: de x = 0 a x = 3 a função subiu 9 unidades. De x = 3 a x = 6 ela sobe outras 9: 5 + 9 = 14 ✔*"
+                }
+              ],
               "resolucao_md": "f(0) = −4 dá imediatamente **b = −4**.\nf(3) = 5 → 3a − 4 = 5\n3a = 9 → a = 3\nf(x) = 3x − 4\nf(6) = 3(6) − 4 = 18 − 4 = 14\n*Atalho: de x = 0 a x = 3 a função subiu 9 unidades. De x = 3 a x = 6 ela sobe outras 9: 5 + 9 = 14 ✔*",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -3712,6 +5168,40 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Escrevo as duas funções, com x = gigas excedentes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A(x) = 2x + 60",
+                    "B(x) = 4x + 40"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro encontro onde os planos custam o mesmo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x + 60 = 4x + 40",
+                    "60 − 40 = 4x − 2x",
+                    "20 = 2x",
+                    "x = 10"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Com 10 gigas, os dois custam R$ 80,00. Como B cresce mais rápido (taxa 4 contra 2), acima de 10 gigas o plano A fica mais barato."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo com 12 gigas: A = 84 e B = 88 ✔"
+                }
+              ],
               "resolucao_md": "Escrevo as duas funções, com x = gigas excedentes:\nA(x) = 2x + 60\nB(x) = 4x + 40\nPrimeiro encontro onde os planos custam o mesmo:\n2x + 60 = 4x + 40\n60 − 40 = 4x − 2x\n20 = 2x\nx = 10\nCom 10 gigas, os dois custam R$ 80,00. Como B cresce mais rápido (taxa 4 contra 2), acima de 10 gigas o plano A fica mais barato.\nConferindo com 12 gigas: A = 84 e B = 88 ✔",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3738,7 +5228,7 @@
             "zero da função afim"
           ],
           "termos_revisados": true,
-          "hash": "d2a350eadb3d951e"
+          "hash": "98a6d84cf6d2a453"
         },
         {
           "codigo_curto": "M9-20",
@@ -3956,6 +5446,20 @@
               "numero": 1,
               "enunciado_md": "Determine a concavidade e diga se há máximo ou mínimo: a) f(x) = 2x^2 − 3x + 1 b) f(x) = −x^2 + 6x c) f(x) = 5 − 3x^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** a = 2 > 0 → concavidade para cima → tem **mínimo**."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** a = −1 < 0 → para baixo → tem **máximo**."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Reescrevendo: f(x) = −3x^2 + 5, com a = −3 < 0 → **máximo**."
+                }
+              ],
               "resolucao_md": "**a)** a = 2 > 0 → concavidade para cima → tem **mínimo**.\n**b)** a = −1 < 0 → para baixo → tem **máximo**.\n**c)** Reescrevendo: f(x) = −3x^2 + 5, com a = −3 < 0 → **máximo**.",
               "resposta_md": null
             },
@@ -3963,6 +5467,20 @@
               "numero": 2,
               "enunciado_md": "Determine as raízes: a) f(x) = x^2 − 4 b) f(x) = x^2 + 3x c) f(x) = x^2 − 8x + 12",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x^2 = 4 → **x = 2 ou x = −2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x(x + 3) = 0 → **x = 0 ou x = −3**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Soma 8, produto 12 → **x = 2 ou x = 6**"
+                }
+              ],
               "resolucao_md": "**a)** x^2 = 4 → **x = 2 ou x = −2**\n**b)** x(x + 3) = 0 → **x = 0 ou x = −3**\n**c)** Soma 8, produto 12 → **x = 2 ou x = 6**",
               "resposta_md": null
             },
@@ -3970,6 +5488,16 @@
               "numero": 3,
               "enunciado_md": "Determine o vértice de: a) f(x) = x^2 − 4x + 3 b) f(x) = −x^2 + 2x + 8",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** x_V = 4/2 = 2; y_V = f(2) = 4 − 8 + 3 = −1 → **V(2, −1)**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x_V = −2/(2·(−1)) = 1; y_V = f(1) = −1 + 2 + 8 = 9 → **V(1, 9)**"
+                }
+              ],
               "resolucao_md": "**a)** x_V = 4/2 = 2; y_V = f(2) = 4 − 8 + 3 = −1 → **V(2, −1)**\n**b)** x_V = −2/(2·(−1)) = 1; y_V = f(1) = −1 + 2 + 8 = 9 → **V(1, 9)**",
               "resposta_md": null
             },
@@ -3977,6 +5505,18 @@
               "numero": 4,
               "enunciado_md": "Uma função quadrática tem raízes 2 e 10. Qual é a abscissa do vértice?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O vértice fica no meio das raízes, pela simetria:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x_V = (2 + 10)/2 = 6"
+                  ]
+                }
+              ],
               "resolucao_md": "O vértice fica no meio das raízes, pela simetria:\nx_V = (2 + 10)/2 = 6",
               "resposta_md": "x_V = 6"
             },
@@ -3984,6 +5524,15 @@
               "numero": 5,
               "enunciado_md": "O lucro de uma empresa, em milhares de reais, é dado por L(x) = −x^2 + 12x − 20, em que x é a quantidade vendida. Qual é o lucro máximo e para qual quantidade ele ocorre?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x_V = −12/(2·(−1)) = 6",
+                    "L(6) = −36 + 72 − 20 = 16"
+                  ]
+                }
+              ],
               "resolucao_md": "x_V = −12/(2·(−1)) = 6\nL(6) = −36 + 72 − 20 = 16",
               "resposta_md": "lucro máximo de R$ 16 mil, com 6 unidades vendidas"
             }
@@ -4023,6 +5572,32 @@
                   "texto_md": "f(x) > 0 para todo x",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Se o máximo ocorre em x = 3, o **eixo de simetria** é a reta x = 3."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Pontos à mesma distância desse eixo têm imagens iguais. Testo cada alternativa:"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** x = 2 está 1 unidade à esquerda de 3; x = 4 está 1 unidade à direita. São simétricos → f(2) = f(4) ✔"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** x = 0 está a 3 unidades; x = 3 está a 0 unidade. Não são simétricos."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** x = 1 está a 2 unidades; x = 2 está a 1 unidade. Não são simétricos."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** e **e)** dependem do valor de c, que não foi informado — não são **necessariamente** verdadeiras."
                 }
               ],
               "resolucao_md": "Se o máximo ocorre em x = 3, o **eixo de simetria** é a reta x = 3.\nPontos à mesma distância desse eixo têm imagens iguais. Testo cada alternativa:\n**c)** x = 2 está 1 unidade à esquerda de 3; x = 4 está 1 unidade à direita. São simétricos → f(2) = f(4) ✔\n**b)** x = 0 está a 3 unidades; x = 3 está a 0 unidade. Não são simétricos.\n**d)** x = 1 está a 2 unidades; x = 2 está a 1 unidade. Não são simétricos.\n**a)** e **e)** dependem do valor de c, que não foi informado — não são **necessariamente** verdadeiras.",
@@ -4065,6 +5640,31 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "a = −5, b = 30",
+                    "t_V = −30/(2·(−5)) = −30/(−10) = 3 s"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Substituo na função para obter a altura:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "h(3) = −5(3)^2 + 30(3)",
+                    "h(3) = −45 + 90",
+                    "h(3) = 45 metros"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Atenção:** quem parou em t = 3 e marcou 30 confundiu o instante com a altura."
+                }
+              ],
               "resolucao_md": "a = −5, b = 30\nt_V = −30/(2·(−5)) = −30/(−10) = 3 s\nSubstituo na função para obter a altura:\nh(3) = −5(3)^2 + 30(3)\nh(3) = −45 + 90\nh(3) = 45 metros\n**Atenção:** quem parou em t = 3 e marcou 30 confundiu o instante com a altura.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -4105,6 +5705,45 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chamo os lados de x e y. O perímetro é 40:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2x + 2y = 40",
+                    "x + y = 20 → y = 20 − x"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A área é o produto dos lados:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A(x) = x(20 − x)",
+                    "A(x) = −x^2 + 20x"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como a = −1 < 0, essa função tem um **máximo** no vértice:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x_V = −20/(2·(−1)) = 10",
+                    "A(10) = −100 + 200 = 100 cm²"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O resultado tem um significado bonito: entre todos os retângulos de mesmo perímetro, o de **maior área é o quadrado** (aqui, 10 cm × 10 cm)."
+                }
+              ],
               "resolucao_md": "Chamo os lados de x e y. O perímetro é 40:\n2x + 2y = 40\nx + y = 20 → y = 20 − x\nA área é o produto dos lados:\nA(x) = x(20 − x)\nA(x) = −x^2 + 20x\nComo a = −1 < 0, essa função tem um **máximo** no vértice:\nx_V = −20/(2·(−1)) = 10\nA(10) = −100 + 200 = 100 cm²\nO resultado tem um significado bonito: entre todos os retângulos de mesmo perímetro, o de **maior área é o quadrado** (aqui, 10 cm × 10 cm).",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -4130,7 +5769,7 @@
             "vértice da parábola máximo e mínimo"
           ],
           "termos_revisados": true,
-          "hash": "d425583c398c0e85"
+          "hash": "f76d7190438a7afb"
         }
       ]
     }
@@ -4173,6 +5812,33 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Substituo com parênteses nos negativos:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2(−3)^2 − (−3)(4)"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Resolvo a potência primeiro:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2 · 9 − (−12)",
+              "18 + 12 = 30"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem escreveu −2·9 (esquecendo o parênteses no quadrado) chegou a −30."
+          }
+        ],
         "resolucao_md": "Substituo com parênteses nos negativos:\n2(−3)^2 − (−3)(4)\nResolvo a potência primeiro:\n2 · 9 − (−12)\n18 + 12 = 30\nQuem escreveu −2·9 (esquecendo o parênteses no quadrado) chegou a −30.",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -4211,6 +5877,21 @@
             "texto_md": "6x^2 − 12x + 4",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Quadrado da diferença: quadrado do primeiro, menos duas vezes o primeiro pelo segundo, mais o quadrado do segundo."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(3x)^2 = 9x^2",
+              "2 · 3x · 2 = 12x",
+              "2^2 = 4",
+              "= 9x^2 − 12x + 4"
+            ]
           }
         ],
         "resolucao_md": "Quadrado da diferença: quadrado do primeiro, menos duas vezes o primeiro pelo segundo, mais o quadrado do segundo.\n(3x)^2 = 9x^2\n2 · 3x · 2 = 12x\n2^2 = 4\n= 9x^2 − 12x + 4",
@@ -4253,6 +5934,20 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Reconheço a diferença de quadrados e evito duas potências enormes:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "87^2 − 13^2 = (87 + 13)(87 − 13)",
+              "= 100 · 74",
+              "= 7 400"
+            ]
+          }
+        ],
         "resolucao_md": "Reconheço a diferença de quadrados e evito duas potências enormes:\n87^2 − 13^2 = (87 + 13)(87 − 13)\n= 100 · 74\n= 7 400",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -4291,6 +5986,32 @@
             "texto_md": "3(x − 2)^2",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Primeiro o fator comum 3:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3x^2 − 12 = 3(x^2 − 4)"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "O que sobrou ainda é diferença de quadrados:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "= 3(x + 2)(x − 2)"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A alternativa a) está correta mas **incompleta** — a questão pede a fatoração completa."
           }
         ],
         "resolucao_md": "Primeiro o fator comum 3:\n3x^2 − 12 = 3(x^2 − 4)\nO que sobrou ainda é diferença de quadrados:\n= 3(x + 2)(x − 2)\nA alternativa a) está correta mas **incompleta** — a questão pede a fatoração completa.",
@@ -4333,6 +6054,29 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Analiso somente o denominador:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "x^2 − 2x − 15 = 0"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Soma e produto: dois números que somam 2 e multiplicam −15 são 5 e −3."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(x − 5)(x + 3) = 0",
+              "x = 5 ou x = −3"
+            ]
+          }
+        ],
         "resolucao_md": "Analiso somente o denominador:\nx^2 − 2x − 15 = 0\nSoma e produto: dois números que somam 2 e multiplicam −15 são 5 e −3.\n(x − 5)(x + 3) = 0\nx = 5 ou x = −3",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -4371,6 +6115,16 @@
             "texto_md": "13",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3x − 7 = 26",
+              "3x = 33",
+              "x = 11"
+            ]
           }
         ],
         "resolucao_md": "3x − 7 = 26\n3x = 33\nx = 11",
@@ -4413,6 +6167,47 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "c = preço do caderno, n = preço da caneta."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2c + 3n = 27",
+              "4c + n = 29"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Da segunda equação: n = 29 − 4c. Substituo na primeira:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2c + 3(29 − 4c) = 27",
+              "2c + 87 − 12c = 27",
+              "−10c = 27 − 87",
+              "−10c = −60",
+              "c = 6"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Volto para achar n:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "n = 29 − 4(6) = 29 − 24 = 5"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo: 2(6) + 3(5) = 12 + 15 = 27 ✔"
+          }
+        ],
         "resolucao_md": "c = preço do caderno, n = preço da caneta.\n2c + 3n = 27\n4c + n = 29\nDa segunda equação: n = 29 − 4c. Substituo na primeira:\n2c + 3(29 − 4c) = 27\n2c + 87 − 12c = 27\n−10c = 27 − 87\n−10c = −60\nc = 6\nVolto para achar n:\nn = 29 − 4(6) = 29 − 24 = 5\nConferindo: 2(6) + 3(5) = 12 + 15 = 27 ✔",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4451,6 +6246,20 @@
             "texto_md": "21",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Por soma e produto: dois números que somam 10 e multiplicam 21 são **3 e 7**."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A maior delas é 7."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "*Pela fórmula daria o mesmo: Δ = 100 − 84 = 16, √16 = 4, x = (10 ± 4)/2 → 7 e 3.*"
           }
         ],
         "resolucao_md": "Por soma e produto: dois números que somam 10 e multiplicam 21 são **3 e 7**.\nA maior delas é 7.\n*Pela fórmula daria o mesmo: Δ = 100 − 84 = 16, √16 = 4, x = (10 ± 4)/2 → 7 e 3.*",
@@ -4493,6 +6302,21 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "“Duas raízes reais e iguais” significa Δ = 0:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "8^2 − 4 · 1 · k = 0",
+              "64 − 4k = 0",
+              "4k = 64",
+              "k = 16"
+            ]
+          }
+        ],
         "resolucao_md": "“Duas raízes reais e iguais” significa Δ = 0:\n8^2 − 4 · 1 · k = 0\n64 − 4k = 0\n4k = 64\nk = 16",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -4531,6 +6355,24 @@
             "texto_md": "23",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "f(−2) = −3(−2) + 7"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Menos com menos dá mais:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "f(−2) = 6 + 7 = 13"
+            ]
           }
         ],
         "resolucao_md": "f(−2) = −3(−2) + 7\nMenos com menos dá mais:\nf(−2) = 6 + 7 = 13",
@@ -4573,6 +6415,38 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Calculo a taxa de variação:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "a = (13 − 4)/(4 − 1) = 9/3 = 3"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Substituo o ponto (1, 4) para achar b:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "4 = 3(1) + b → b = 1"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Como b = f(0), a resposta já é 1."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "f(x) = 3x + 1 → f(0) = 1"
+            ]
+          }
+        ],
         "resolucao_md": "Calculo a taxa de variação:\na = (13 − 4)/(4 − 1) = 9/3 = 3\nSubstituo o ponto (1, 4) para achar b:\n4 = 3(1) + b → b = 1\nComo b = f(0), a resposta já é 1.\nf(x) = 3x + 1 → f(0) = 1",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -4611,6 +6485,25 @@
             "texto_md": "(12; 4)",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "No cruzamento, os valores de y coincidem:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "4x − 5 = x + 7",
+              "3x = 12",
+              "x = 4",
+              "y = 4 + 7 = 11"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo na outra reta: 4(4) − 5 = 11 ✔"
           }
         ],
         "resolucao_md": "No cruzamento, os valores de y coincidem:\n4x − 5 = x + 7\n3x = 12\nx = 4\ny = 4 + 7 = 11\nConferindo na outra reta: 4(4) − 5 = 11 ✔",
@@ -4653,6 +6546,24 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Como a = 1 > 0, a parábola tem concavidade para cima e o vértice é o mínimo."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "x_V = −b/(2a) = 8/2 = 4",
+              "y_V = f(4) = 16 − 32 + 7",
+              "y_V = −9"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "**Atenção:** a questão pede o valor mínimo (que é y_V), e não onde ele ocorre (que seria 4, a alternativa d)."
+          }
+        ],
         "resolucao_md": "Como a = 1 > 0, a parábola tem concavidade para cima e o vértice é o mínimo.\nx_V = −b/(2a) = 8/2 = 4\ny_V = f(4) = 16 − 32 + 7\ny_V = −9\n**Atenção:** a questão pede o valor mínimo (que é y_V), e não onde ele ocorre (que seria 4, a alternativa d).",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -4691,6 +6602,18 @@
             "texto_md": "64",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "a = −2, b = 16",
+              "t_V = −16/(2·(−2)) = −16/(−4) = 4 s",
+              "h(4) = −2(4)^2 + 16(4)",
+              "h(4) = −32 + 64",
+              "h(4) = 32 metros"
+            ]
           }
         ],
         "resolucao_md": "a = −2, b = 16\nt_V = −16/(2·(−2)) = −16/(−4) = 4 s\nh(4) = −2(4)^2 + 16(4)\nh(4) = −32 + 64\nh(4) = 32 metros",
@@ -4733,6 +6656,26 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Máximo em x = −1 significa que o eixo de simetria é a reta x = −1."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Pontos equidistantes desse eixo têm a mesma imagem. O ponto 0 está 1 unidade à direita de −1; o ponto −2 está 1 unidade à esquerda."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "f(0) = f(−2)"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "As demais alternativas dependem de informações que não foram dadas."
+          }
+        ],
         "resolucao_md": "Máximo em x = −1 significa que o eixo de simetria é a reta x = −1.\nPontos equidistantes desse eixo têm a mesma imagem. O ponto 0 está 1 unidade à direita de −1; o ponto −2 está 1 unidade à esquerda.\nf(0) = f(−2)\nAs demais alternativas dependem de informações que não foram dadas.",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -4771,6 +6714,24 @@
             "texto_md": "3x + 2",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "O perímetro do retângulo é a soma dos quatro lados:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P = 2(x + 2) + 2(2x − 1)",
+              "P = 2x + 4 + 4x − 2",
+              "P = 6x + 2"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A alternativa c) é a **área**, não o perímetro — leia sempre o que se pede."
           }
         ],
         "resolucao_md": "O perímetro do retângulo é a soma dos quatro lados:\nP = 2(x + 2) + 2(2x − 1)\nP = 2x + 4 + 4x − 2\nP = 6x + 2\nA alternativa c) é a **área**, não o perímetro — leia sempre o que se pede.",
@@ -4813,6 +6774,29 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Fatoro numerador e denominador:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "x^2 − 4 = (x + 2)(x − 2)",
+              "x^2 + 4x + 4 = (x + 2)^2"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Cancelo o fator comum (x + 2):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "= (x − 2)/(x + 2)"
+            ]
+          }
+        ],
         "resolucao_md": "Fatoro numerador e denominador:\nx^2 − 4 = (x + 2)(x − 2)\nx^2 + 4x + 4 = (x + 2)^2\nCancelo o fator comum (x + 2):\n= (x − 2)/(x + 2)",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -4851,6 +6835,25 @@
             "texto_md": "R$ 120,00",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Aumento de 20% → fator 1,20. O valor conhecido é o final:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "preço antigo · 1,20 = 96",
+              "preço antigo = 96 ÷ 1,20",
+              "= 9 600 ÷ 120",
+              "= 80"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo: 20% de 80 = 16, e 80 + 16 = 96 ✔"
           }
         ],
         "resolucao_md": "Aumento de 20% → fator 1,20. O valor conhecido é o final:\npreço antigo · 1,20 = 96\npreço antigo = 96 ÷ 1,20\n= 9 600 ÷ 120\n= 80\nConferindo: 20% de 80 = 16, e 80 + 16 = 96 ✔",
@@ -4893,6 +6896,23 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "x + x^2 = 42",
+              "x^2 + x − 42 = 0",
+              "Δ = 1 − 4(1)(−42) = 1 + 168 = 169",
+              "√169 = 13",
+              "x = (−1 ± 13)/2",
+              "x₁ = 12/2 = 6 x₂ = −14/2 = −7"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "O enunciado pede um inteiro **positivo**, então descarto −7."
+          }
+        ],
         "resolucao_md": "x + x^2 = 42\nx^2 + x − 42 = 0\nΔ = 1 − 4(1)(−42) = 1 + 168 = 169\n√169 = 13\nx = (−1 ± 13)/2\nx₁ = 12/2 = 6 x₂ = −14/2 = −7\nO enunciado pede um inteiro **positivo**, então descarto −7.",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -4931,6 +6951,30 @@
             "texto_md": "32 minutos",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "O volume em função do tempo é uma função afim, com b = 200 (volume inicial) e a = −8 (perda por minuto):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "V(t) = 200 − 8t"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "O tanque fica vazio quando V(t) = 0 — é o **zero da função**:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "200 − 8t = 0",
+              "8t = 200",
+              "t = 25 minutos"
+            ]
           }
         ],
         "resolucao_md": "O volume em função do tempo é uma função afim, com b = 200 (volume inicial) e a = −8 (perda por minuto):\nV(t) = 200 − 8t\nO tanque fica vazio quando V(t) = 0 — é o **zero da função**:\n200 − 8t = 0\n8t = 200\nt = 25 minutos",

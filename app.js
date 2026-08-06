@@ -1,54 +1,82 @@
 "use strict";
 /* =====================================================================
-   PWA DO ALUNO — protótipo do piloto
-   Consome o mesmo JSON canônico que a plataforma definitiva vai consumir.
-   Sem build, sem framework: roda como arquivo estático.
+   DESBUGANDO A MATEMÁTICA — app do aluno
+   A apostila inteira dentro do aplicativo: teoria, exemplos, exercícios
+   com resolução passo a passo, quiz e simulado.
    ===================================================================== */
 
-const APP = {
-  indice: null,
-  volumes: {},          // numero -> json completo
-  porCodigo: {},        // M9-17 -> {conteudo, volume}
-  videos: {},           // M9-17 -> [{youtube_id, ...}]
-  quizAtual: null,
-};
+const APP = { indice:null, volumes:{}, porCodigo:{}, videos:{}, quiz:null };
 
-/* ---------------------------------------------------------------- guarda */
-const Guarda = {          // persistência tolerante a falhas
-  mem: {},
-  ler(chave, padrao){
-    try { const v = localStorage.getItem(chave); return v ? JSON.parse(v) : padrao; }
-    catch(e){ return chave in this.mem ? this.mem[chave] : padrao; }
-  },
-  gravar(chave, valor){
-    this.mem[chave] = valor;
-    try { localStorage.setItem(chave, JSON.stringify(valor)); } catch(e){}
-  }
+const Guarda = {
+  mem:{},
+  ler(k, p){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : p; }
+             catch(e){ return k in this.mem ? this.mem[k] : p; } },
+  gravar(k, v){ this.mem[k] = v; try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 const progresso = () => Guarda.ler('progresso', {});
-function salvarProgresso(codigo, dados){
+function salvar(cod, d){
   const p = progresso();
-  p[codigo] = Object.assign({}, p[codigo], dados);
+  p[cod] = Object.assign({}, p[cod], d);
   Guarda.gravar('progresso', p);
 }
 
-/* ---------------------------------------------------------------- util */
 const $ = s => document.querySelector(s);
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c =>
   ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-/** markdown mínimo: **negrito**, *itálico*, ^2 e _1 */
-function mdHtml(t){
-  if (!t) return '';
+
+function inline(t){
   let s = esc(t);
   s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   s = s.replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<i>$2</i>');
-  s = s.replace(/\^(\d+|\{[^}]+\})/g, (m,g) => `<sup>${g.replace(/[{}]/g,'')}</sup>`);
-  s = s.replace(/_(\d+|\{[^}]+\})/g, (m,g) => `<sub>${g.replace(/[{}]/g,'')}</sub>`);
-  return s.replace(/\n/g, '<br>');
+  s = s.replace(/\^(\d+|\{[^}]+\}|[a-z])/g, (m,g) => '<sup>' + g.replace(/[{}]/g,'') + '</sup>');
+  s = s.replace(/_(\d+|\{[^}]+\})/g, (m,g) => '<sub>' + g.replace(/[{}]/g,'') + '</sub>');
+  return s;
 }
-const mmss = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 
-/* ---------------------------------------------------------------- carga */
+/* Converte o texto da apostila em HTML, montando TABELAS de verdade quando as
+   linhas vêm separadas por barras — antes elas apareciam cruas na tela. */
+function mdHtml(t){
+  if (!t) return '';
+  const linhas = String(t).split('\n');
+  let out = '', tabela = [], lista = [];
+  const fechaTabela = () => {
+    if (!tabela.length) return;
+    const cab = tabela[0], corpo = tabela.slice(1);
+    out += '<div class="rolagem"><table><thead><tr>' +
+      cab.map(c => '<th>' + inline(c) + '</th>').join('') + '</tr></thead><tbody>' +
+      corpo.map(l => '<tr>' + l.map(c => '<td>' + inline(c) + '</td>').join('') + '</tr>').join('') +
+      '</tbody></table></div>';
+    tabela = [];
+  };
+  const fechaLista = () => {
+    if (!lista.length) return;
+    out += '<ul>' + lista.map(i => '<li>' + inline(i) + '</li>').join('') + '</ul>';
+    lista = [];
+  };
+  for (const bruta of linhas){
+    const l = bruta.trim();
+    if (!l){ fechaTabela(); fechaLista(); continue; }
+    if (l.includes(' | ')){ fechaLista(); tabela.push(l.split('|').map(c => c.trim())); continue; }
+    fechaTabela();
+    if (/^[-•]\s+/.test(l)){ lista.push(l.replace(/^[-•]\s+/, '')); continue; }
+    fechaLista();
+    out += '<p>' + inline(l) + '</p>';
+  }
+  fechaTabela(); fechaLista();
+  return out;
+}
+
+const calcHtml = linhas => '<div class="calc">' + linhas.map(inline).join('<br>') + '</div>';
+
+/* Resolução passo a passo: alterna explicação e conta, como na apostila. */
+function resolucaoHtml(item){
+  if (item.resolucao && item.resolucao.length){
+    return item.resolucao.map(b => b.tipo === 'calculo'
+      ? calcHtml(b.linhas) : '<p>' + inline(b.conteudo) + '</p>').join('');
+  }
+  return item.resolucao_md ? calcHtml(String(item.resolucao_md).split('\n')) : '';
+}
+
 async function carregar(){
   APP.indice = await (await fetch('indice.json')).json();
   await Promise.all(APP.indice.volumes.map(async v => {
@@ -56,392 +84,443 @@ async function carregar(){
     APP.volumes[v.numero] = j;
     j.capitulos[0].conteudos.forEach(c => APP.porCodigo[c.codigo_curto] = {c, vol:v.numero});
   }));
-  try {
+  try{
     const r = await fetch('videos-publicados.json');
     if (r.ok){
       const j = await r.json();
-      j.conteudos.forEach(c => APP.videos[c.codigo_curto] =
-        c.videos.filter(v => v.estado === 'publicado' || v.posicao === 1));
+      j.conteudos.forEach(c => APP.videos[c.codigo_curto] = c.videos);
     }
-  } catch(e){ /* catálogo de vídeos ainda não publicado */ }
+  }catch(e){}
 }
 
-/* ---------------------------------------------------------------- rotas */
 function rota(){
-  const h = location.hash.replace(/^#\/?/, '') || '';
-  const p = h.split('/').filter(Boolean);
+  const p = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   if (!p.length) return telaTrilha();
   if (p[0] === 'v') return telaVolume(+p[1]);
-  if (p[0] === 'c' && p[2] === 'quiz') return telaQuiz(p[1]);
-  if (p[0] === 'c') return telaConteudo(p[1]);
+  if (p[0] === 's') return telaSimulado(+p[1]);
+  if (p[0] === 'material') return telaMaterial();
   if (p[0] === 'buscar') return telaBusca();
   if (p[0] === 'progresso') return telaProgresso();
   if (p[0] === 'tutor') return telaTutor();
+  if (p[0] === 'c'){
+    const aba = p[2] || 'aula';
+    if (aba === 'quiz') return telaQuiz(p[1]);
+    return telaConteudo(p[1], aba);
+  }
   return telaTrilha();
 }
-const irPara = h => { location.hash = h; };
 
-function moldura({voltar, migalha, titulo, corpo, aba}){
-  $('#topo').innerHTML = `
-    ${voltar ? `<button class="voltar" onclick="location.hash='${voltar}'" aria-label="Voltar">‹</button>` : ''}
-    <h1>${migalha ? `<span class="migalha">${esc(migalha)}</span>` : ''}${esc(titulo)}</h1>`;
-  $('#main').innerHTML = corpo;
+function moldura(o){
+  $('#topo').innerHTML =
+    (o.voltar ? '<button class="voltar" onclick="location.hash=\'' + o.voltar +
+                '\'" aria-label="Voltar">&lsaquo;</button>' : '') +
+    '<h1>' + (o.migalha ? '<span class="migalha">' + esc(o.migalha) + '</span>' : '') +
+    esc(o.titulo) + '</h1>';
+  $('#main').innerHTML = o.corpo;
   document.querySelectorAll('.abas button').forEach(b =>
-    b.classList.toggle('ativa', b.dataset.aba === aba));
+    b.classList.toggle('ativa', b.dataset.aba === o.aba));
   window.scrollTo(0,0);
 }
 
 /* ---------------------------------------------------------------- trilha */
 function estadoConteudo(cod){
-  const p = progresso()[cod];
-  if (!p) return {rotulo:'', pct:0};
-  if (p.quiz_pct != null) return {rotulo:`quiz ${p.quiz_pct}%`, pct:100};
-  if (p.visto) return {rotulo:'visitado', pct:50};
-  return {rotulo:'', pct:0};
+  const p = progresso()[cod] || {};
+  let n = 0;
+  if (p.leu) n += 40;
+  if (p.exercicios) n += 20;
+  if (p.quiz_pct != null) n += 40;
+  return Math.min(100, n);
 }
-function pctVolume(num){
-  const cs = APP.volumes[num].capitulos[0].conteudos;
-  const soma = cs.reduce((a,c) => a + estadoConteudo(c.codigo_curto).pct, 0);
-  return Math.round(soma / cs.length);
+function pctVolume(n){
+  const cs = APP.volumes[n].capitulos[0].conteudos;
+  return Math.round(cs.reduce((a,c) => a + estadoConteudo(c.codigo_curto), 0) / cs.length);
 }
 
 function telaTrilha(){
-  const p = progresso();
   const ultimo = Guarda.ler('ultimo', null);
   let html = '';
   if (ultimo && APP.porCodigo[ultimo]){
-    const {c, vol} = APP.porCodigo[ultimo];
-    html += `<button class="cartao destaque" onclick="location.hash='#/c/${c.codigo_curto}'">
-      <p>CONTINUAR DE ONDE PAROU</p>
-      <h3>${esc(c.codigo_curto)} — ${esc(c.titulo)}</h3>
-      <p>Volume ${vol} · ${esc(APP.volumes[vol].volume.titulo)}</p></button>`;
+    const r = APP.porCodigo[ultimo];
+    html += '<button class="cartao destaque" onclick="location.hash=\'#/c/' + r.c.codigo_curto + '\'">' +
+      '<p>CONTINUAR DE ONDE PAROU</p><h3>' + esc(r.c.codigo_curto) + ' — ' + esc(r.c.titulo) +
+      '</h3><p>Volume ' + r.vol + ' · ' + esc(APP.volumes[r.vol].volume.titulo) + '</p></button>';
   }
-  html += '<h2 class="secao">Seus volumes</h2>';
+  html += '<h2 class="secao">A apostila completa</h2>';
   APP.indice.volumes.forEach(v => {
     const pct = pctVolume(v.numero);
-    html += `<button class="cartao" onclick="location.hash='#/v/${v.numero}'">
-      <div class="entre"><h3>Volume ${v.numero} — ${esc(v.titulo)}</h3>
-        <span class="pct">${pct}%</span></div>
-      <p>${v.conteudos.length} aulas</p>
-      <div class="barra"><i style="width:${pct}%"></i></div></button>`;
+    html += '<button class="cartao" onclick="location.hash=\'#/v/' + v.numero + '\'">' +
+      '<div class="entre"><h3>Volume ' + v.numero + ' — ' + esc(v.titulo) + '</h3>' +
+      '<span class="pct">' + pct + '%</span></div><p>' + v.conteudos.length +
+      ' aulas · exercícios · quiz · simulado</p>' +
+      '<div class="barra"><i style="width:' + pct + '%"></i></div></button>';
   });
-  const feitos = Object.values(p).filter(x => x.quiz_pct != null).length;
-  html += `<div class="rodape-nota">${feitos} de 50 aulas com quiz respondido</div>`;
+  html += '<button class="cartao" onclick="location.hash=\'#/material\'">' +
+    '<h3>📄 Baixar a apostila em PDF</h3><p>Para imprimir ou estudar sem o celular</p></button>';
   moldura({titulo:'Sua trilha', corpo:html, aba:'trilha'});
 }
 
 function telaVolume(num){
   const v = APP.volumes[num];
-  let html = `<div class="objetivo">${esc(v.volume.descricao)}</div>`;
+  let html = '<div class="objetivo">' + esc(v.volume.descricao) + '</div>';
   v.capitulos[0].conteudos.forEach(c => {
-    const e = estadoConteudo(c.codigo_curto);
-    html += `<button class="cartao" onclick="location.hash='#/c/${c.codigo_curto}'">
-      <div class="entre">
-        <div><span class="codigo">${esc(c.codigo_curto)}</span>
-          <h3 style="margin-top:6px">${esc(c.titulo)}</h3></div>
-        ${e.rotulo ? `<span class="pct">${esc(e.rotulo)}</span>` : ''}
-      </div>
-      <p>${c.subtopicos.length} tópicos · ${c.exemplos.length} exemplos ·
-         ${c.questoes.length} questões · pág. ${c.pagina_pdf}</p></button>`;
+    const pct = estadoConteudo(c.codigo_curto);
+    const temVideo = (APP.videos[c.codigo_curto] || []).length;
+    html += '<button class="cartao" onclick="location.hash=\'#/c/' + c.codigo_curto + '\'">' +
+      '<div class="entre"><div><span class="codigo">' + esc(c.codigo_curto) + '</span>' +
+      '<h3 style="margin-top:6px">' + esc(c.titulo) + '</h3></div>' +
+      '<span class="pct">' + (pct ? pct + '%' : '') + '</span></div><p>' +
+      (temVideo ? '▶ vídeo · ' : '') + c.subtopicos.length + ' tópicos · ' +
+      c.exemplos.length + ' exemplos · ' + (c.exercicios.length + c.questoes.length) +
+      ' questões</p>' + (pct ? '<div class="barra"><i style="width:' + pct + '%"></i></div>' : '') +
+      '</button>';
   });
+  const sim = v.simulado_do_volume;
+  if (sim && sim.questoes.length){
+    const r = progresso()['SIM-' + num] || {};
+    html += '<h2 class="secao">Ao terminar o volume</h2>' +
+      '<button class="cartao destaque" onclick="location.hash=\'#/s/' + num + '\'">' +
+      '<p>SIMULADO DO VOLUME</p><h3>' + sim.questoes.length +
+      ' questões no estilo da prova</h3><p>' +
+      (r.quiz_pct != null ? 'Melhor resultado: ' + r.quiz_pct + '%' : 'Ainda não respondido') +
+      '</p></button>';
+  }
+  html += '<button class="cartao" onclick="location.hash=\'#/material\'">' +
+    '<h3>📄 Baixar este volume em PDF</h3></button>';
   moldura({voltar:'#/', migalha:'Matemática · 9º ano',
-           titulo:`Volume ${num} — ${v.volume.titulo}`, corpo:html, aba:'trilha'});
+           titulo:'Volume ' + num + ' — ' + v.volume.titulo, corpo:html, aba:'trilha'});
 }
 
-/* ---------------------------------------------------------------- conteúdo */
-function telaConteudo(cod){
+/* ---------------------------------------------------------------- aula */
+const ABAS_AULA = [['aula','Aula'],['exemplos','Exemplos'],
+                   ['exercicios','Exercícios'],['quiz','Quiz']];
+
+function barraAbas(cod, atual){
+  return '<div class="subabas">' + ABAS_AULA.map(function(par){
+    const k = par[0], r = par[1];
+    return '<button class="' + (k === atual ? 'on' : '') + '" onclick="location.hash=\'#/c/' +
+      cod + (k === 'aula' ? '' : '/' + k) + '\'">' + r + '</button>';
+  }).join('') + '</div>';
+}
+
+function telaConteudo(cod, aba){
   const reg = APP.porCodigo[cod];
   if (!reg) return telaTrilha();
-  const {c, vol} = reg;
+  const c = reg.c, vol = reg.vol;
   Guarda.gravar('ultimo', cod);
-  salvarProgresso(cod, {visto:true, visto_em:Date.now()});
+  let corpo = barraAbas(cod, aba);
+  if (aba === 'exemplos') corpo += blocoExemplos(c);
+  else if (aba === 'exercicios') corpo += blocoExercicios(c);
+  else corpo += blocoAula(c, vol, cod);
+  moldura({voltar:'#/v/' + vol, migalha:'Volume ' + vol + ' · ' + cod,
+           titulo:c.titulo, corpo:corpo, aba:'trilha'});
+}
 
-  const vids = APP.videos[cod] || [];
+function blocoAula(c, vol, cod){
+  salvar(cod, {leu:true, visto_em:Date.now()});
   let html = '';
-
   if (c.objetivo_aula)
-    html += `<div class="objetivo"><b>Nesta aula:</b> ${mdHtml(c.objetivo_aula)}</div>`;
-
+    html += '<div class="objetivo"><b>Nesta aula:</b> ' + inline(c.objetivo_aula) + '</div>';
+  const vids = APP.videos[cod] || [];
   if (vids.length){
     const v = vids[0];
-    html += `<div class="video" id="video" onclick="tocar('${v.youtube_id}')">
-        <img src="https://i.ytimg.com/vi/${v.youtube_id}/hqdefault.jpg" alt="">
-        <div class="play">▶</div></div>
-      <p class="rodape-nota" style="text-align:left;margin:0 0 14px">
-        ${esc(v.canal || '')} · ${v.duracao_seg ? mmss(v.duracao_seg) : ''}</p>`;
-  } else {
-    html += `<div class="video-vazio">Estamos escolhendo a melhor explicação em vídeo
-             para este assunto.<br>O resumo, os exemplos e o quiz já estão disponíveis.</div>`;
+    html += '<div class="video" id="video" onclick="tocar(\'' + v.youtube_id + '\')">' +
+      '<img src="https://i.ytimg.com/vi/' + v.youtube_id + '/hqdefault.jpg" alt="">' +
+      '<div class="play">▶</div></div><p class="legenda">' +
+      esc(v.titulo || 'Videoaula') + (v.canal ? ' · ' + esc(v.canal) : '') + '</p>';
+    if (vids.length > 1)
+      html += '<details class="mini"><summary>Outra explicação (' + (vids.length - 1) +
+        ')</summary><div class="conteudo">' + vids.slice(1).map(o =>
+          '<button class="linkvid" onclick="tocar(\'' + o.youtube_id + '\')">▶ ' +
+          esc(o.titulo || o.youtube_id) + '</button>').join('') + '</div></details>';
   }
+  if (c.introducao_md) html += '<div class="texto">' + mdHtml(c.introducao_md) + '</div>';
+  c.subtopicos.forEach(s => {
+    const t = (s.texto_md || []).join('\n\n');
+    if (!t) return;
+    html += '<section class="topico' + (s.nivel === 2 ? ' n2' : '') + '"><h3>' +
+      esc(s.titulo) + '</h3><div class="texto">' + mdHtml(t) + '</div></section>';
+  });
+  (c.formulas || []).forEach(f =>
+    html += '<div class="formula">' + f.map(inline).join('<br>') + '</div>');
+  (c.destaques || []).forEach(d => {
+    const rot = {dica:'DICA', erro:'ERRO COMUM', obs:'OBSERVAÇÃO',
+                 def:'DEFINIÇÃO', resumo:'RESUMO'}[d.tipo] || 'ATENÇÃO';
+    html += '<div class="caixa ' + d.tipo + '"><b class="rotulo">' +
+      (d.titulo ? esc(d.titulo) : rot) + '</b>' +
+      d.linhas_md.map(l => '<p>' + inline(l) + '</p>').join('') + '</div>';
+  });
+  html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
+    cod + '/exemplos\'">Ver os ' + c.exemplos.length + ' exemplos resolvidos</button>' +
+    '<button class="btn btn-sec" onclick="location.hash=\'#/material\'">' +
+    '📄 Esta aula na apostila — Volume ' + vol + ', pág. ' + c.pagina_pdf + '</button></div>';
+  return html;
+}
 
-  if (c.subtopicos.length){
-    html += '<h2 class="secao">Resumo da aula</h2>';
-    c.subtopicos.forEach(s => {
-      const texto = (s.texto_md || []).join('\n\n');
-      if (!texto) return;
-      html += `<details><summary>${esc(s.titulo)}</summary>
-        <div class="conteudo">${mdHtml(texto)}</div></details>`;
+function blocoExemplos(c){
+  if (!c.exemplos.length) return '<div class="vazio">Esta aula não tem exemplos resolvidos.</div>';
+  let html = '<p class="nota">Os exemplos já vêm resolvidos — acompanhe cada passo.</p>';
+  c.exemplos.forEach(ex => {
+    let passos = '';
+    ex.passos.forEach(p => {
+      passos += '<div class="passo">';
+      if (p.titulo) passos += '<div class="rot">' + esc(p.titulo) + '</div>';
+      if (p.comentario_md) passos += '<p>' + inline(p.comentario_md) + '</p>';
+      if (p.linhas_md && p.linhas_md.length) passos += calcHtml(p.linhas_md);
+      passos += '</div>';
     });
-  }
+    html += '<details class="cartao-det"><summary>Exemplo ' + ex.numero + '</summary>' +
+      '<div class="conteudo"><div class="enunciado-in">' + mdHtml(ex.enunciado_md) + '</div>' +
+      passos + (ex.resposta_md ? '<div class="resposta">' + inline(ex.resposta_md) + '</div>' : '') +
+      '</div></details>';
+  });
+  html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
+    c.codigo_curto + '/exercicios\'">Agora tente sozinho →</button></div>';
+  return html;
+}
 
-  (c.formulas || []).slice(0,4).forEach(f =>
-    html += `<div class="formula">${mdHtml(f.join('\n'))}</div>`);
+/* Exercícios: a resolução só aparece DEPOIS que o aluno declara ter tentado. */
+function blocoExercicios(c){
+  if (!c.exercicios.length) return '<div class="vazio">Esta aula não tem exercícios.</div>';
+  let html = '<p class="nota">Resolva no caderno. Só depois toque em <b>ver a resolução</b> — ' +
+             'é assim que se aprende.</p>';
+  c.exercicios.forEach(ex => {
+    html += '<div class="cartao-ex"><span class="numero">' + ex.numero + '</span>' +
+      '<div class="enunciado-in">' + mdHtml(ex.enunciado_md) + '</div>' +
+      '<button class="btn btn-sec" onclick="verResolucao(\'' + c.codigo_curto + '\',' +
+      ex.numero + ')">Já tentei — ver a resolução</button>' +
+      '<div class="res" id="res-' + c.codigo_curto + '-' + ex.numero + '" hidden></div></div>';
+  });
+  html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
+    c.codigo_curto + '/quiz\'">Fazer o quiz →</button></div>';
+  return html;
+}
 
-  const caixas = (c.destaques || []).filter(d => ['dica','erro','obs','def'].includes(d.tipo));
-  if (caixas.length){
-    html += '<h2 class="secao">Fique atento</h2>';
-    caixas.slice(0,4).forEach(d => {
-      const rot = {dica:'DICA', erro:'ERRO COMUM', obs:'OBSERVAÇÃO', def:'DEFINIÇÃO'}[d.tipo];
-      html += `<div class="caixa ${d.tipo}"><b class="rotulo">${d.titulo ? esc(d.titulo) : rot}</b>
-        ${d.linhas_md.map(l => mdHtml(l)).join('<br>')}</div>`;
-    });
-  }
-
-  if (c.exemplos.length){
-    html += '<h2 class="secao">Exemplos resolvidos</h2>';
-    c.exemplos.forEach(ex => {
-      let passos = '';
-      ex.passos.forEach(p => {
-        passos += '<div class="passo">';
-        if (p.titulo) passos += `<div class="rot">${esc(p.titulo)}</div>`;
-        if (p.comentario_md) passos += `<div>${mdHtml(p.comentario_md)}</div>`;
-        if (p.linhas_md && p.linhas_md.length)
-          passos += `<div class="calc">${p.linhas_md.map(mdHtml).join('\n')}</div>`;
-        passos += '</div>';
-      });
-      html += `<details><summary>Exemplo ${ex.numero}</summary><div class="conteudo">
-        <div>${mdHtml(ex.enunciado_md)}</div>${passos}
-        ${ex.resposta_md ? `<div class="resposta">${mdHtml(ex.resposta_md)}</div>` : ''}
-        </div></details>`;
-    });
-  }
-
-  if (c.exercicios.length){
-    html += '<h2 class="secao">Exercícios</h2>';
-    c.exercicios.forEach(ex => {
-      html += `<details><summary>Exercício ${ex.numero}</summary><div class="conteudo">
-        <div>${mdHtml(ex.enunciado_md)}</div>
-        <div class="rot" style="color:var(--orange);margin-top:12px">Resolução</div>
-        <div class="calc">${mdHtml(ex.resolucao_md || '')}</div>
-        ${ex.resposta_md ? `<div class="resposta">${mdHtml(ex.resposta_md)}</div>` : ''}
-        </div></details>`;
-    });
-  }
-
-  html += '<h2 class="secao">Testar o que aprendi</h2>';
-  html += `<button class="btn btn-principal" onclick="location.hash='#/c/${cod}/quiz'">
-             Fazer o quiz (${c.questoes.length} questões)</button>`;
-  html += `<button class="btn btn-sec">↩ Voltar à apostila — Volume ${vol}, pág. ${c.pagina_pdf}</button>`;
-
-  moldura({voltar:`#/v/${vol}`, migalha:`Volume ${vol} · ${c.codigo_curto}`,
-           titulo:c.titulo, corpo:html, aba:'trilha'});
+function verResolucao(cod, num){
+  const c = APP.porCodigo[cod].c;
+  const ex = c.exercicios.find(e => e.numero === num);
+  const alvo = document.getElementById('res-' + cod + '-' + num);
+  alvo.innerHTML = '<div class="rot">Resolução passo a passo</div>' + resolucaoHtml(ex) +
+    (ex.resposta_md ? '<div class="resposta">' + inline(ex.resposta_md) + '</div>' : '');
+  alvo.hidden = false;
+  const botao = alvo.previousElementSibling;
+  botao.textContent = 'Resolução aberta';
+  botao.disabled = true;
+  const vistos = new Set((progresso()[cod] || {}).exercicios_vistos || []);
+  vistos.add(num);
+  salvar(cod, {exercicios:true, exercicios_vistos:Array.from(vistos)});
 }
 
 function tocar(id){
-  $('#video').innerHTML =
-    `<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0&autoplay=1"
-      allow="accelerometer;autoplay;encrypted-media;picture-in-picture" allowfullscreen></iframe>`;
-  $('#video').onclick = null;
+  const alvo = $('#video');
+  alvo.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
+    '?rel=0&autoplay=1" allow="accelerometer;autoplay;encrypted-media;picture-in-picture" ' +
+    'allowfullscreen></iframe>';
+  alvo.onclick = null;
+  alvo.scrollIntoView({behavior:'smooth', block:'center'});
 }
 
 /* ---------------------------------------------------------------- quiz */
 function telaQuiz(cod){
-  const {c, vol} = APP.porCodigo[cod];
-  APP.quizAtual = {cod, vol, i:0, acertos:0, respostas:[], questoes:c.questoes};
+  const reg = APP.porCodigo[cod];
+  const c = reg.c;
+  if (!c.questoes.length)
+    return moldura({voltar:'#/c/' + cod, titulo:'Quiz', aba:'trilha',
+      corpo:'<div class="vazio">Esta aula ainda não tem questões de múltipla escolha.</div>'});
+  APP.quiz = {chave:cod, voltar:'#/c/' + cod, titulo:c.titulo, vol:reg.vol,
+              i:0, acertos:0, respostas:[], questoes:c.questoes};
+  desenharQuestao();
+}
+
+function telaSimulado(num){
+  const v = APP.volumes[num];
+  const qs = (v.simulado_do_volume || {}).questoes || [];
+  if (!qs.length) return telaVolume(num);
+  APP.quiz = {chave:'SIM-' + num, voltar:'#/v/' + num,
+              titulo:'Simulado — Volume ' + num, vol:num,
+              i:0, acertos:0, respostas:[], questoes:qs};
   desenharQuestao();
 }
 
 function desenharQuestao(){
-  const q = APP.quizAtual;
-  const questao = q.questoes[q.i];
-  let alts = '';
-  questao.alternativas.forEach((a, k) => {
-    alts += `<button class="alt" id="alt${k}" onclick="responder(${k})">
-      <span class="letra">${a.letra})</span><span>${mdHtml(a.texto_md)}</span></button>`;
-  });
-  moldura({
-    voltar:`#/c/${q.cod}`, migalha:`${q.cod} · quiz`,
-    titulo:`Questão ${q.i+1} de ${q.questoes.length}`,
-    corpo:`<div class="progresso-quiz">Acertos até aqui: ${q.acertos}</div>
-      <div class="barra" style="margin-bottom:14px"><i style="width:${100*q.i/q.questoes.length}%"></i></div>
-      <div class="enunciado">${mdHtml(questao.enunciado_md)}</div>
-      ${alts}<div id="feedback"></div>`,
-    aba:'trilha'
-  });
+  const q = APP.quiz, questao = q.questoes[q.i];
+  const alts = questao.alternativas.map((a, k) =>
+    '<button class="alt" id="alt' + k + '" onclick="responder(' + k + ')">' +
+    '<span class="letra">' + a.letra + ')</span><span>' + inline(a.texto_md) +
+    '</span></button>').join('');
+  moldura({voltar:q.voltar, migalha:q.titulo,
+    titulo:'Questão ' + (q.i + 1) + ' de ' + q.questoes.length,
+    corpo:'<div class="barra" style="margin-bottom:14px"><i style="width:' +
+      (100*q.i/q.questoes.length) + '%"></i></div><div class="enunciado">' +
+      mdHtml(questao.enunciado_md) + '</div>' + alts + '<div id="feedback"></div>',
+    aba:'trilha'});
 }
 
 function responder(k){
-  const q = APP.quizAtual;
-  const questao = q.questoes[q.i];
+  const q = APP.quiz, questao = q.questoes[q.i];
   const certa = questao.alternativas.findIndex(a => a.correta);
   const acertou = k === certa;
   if (acertou) q.acertos++;
-  q.respostas.push({numero:questao.numero, escolha:k, acertou});
-
+  q.respostas.push({numero:questao.numero, acertou:acertou});
   questao.alternativas.forEach((a, n) => {
     const b = document.getElementById('alt' + n);
     b.disabled = true;
     if (n === certa) b.classList.add('certa');
     else if (n === k) b.classList.add('errada');
   });
-
-  const explicacao = questao.resolucao_md || '';
-  $('#feedback').innerHTML = `
-    <div class="explica ${acertou ? 'ok' : 'nao'}">
-      <b>${acertou ? '✓ Isso mesmo!' : '✗ Não é essa.'}</b><br><br>
-      ${mdHtml(explicacao)}
-      ${questao.resposta_md ? `<br><br><b>${mdHtml(questao.resposta_md)}</b>` : ''}
-    </div>
-    <button class="btn btn-principal" onclick="proxima()">
-      ${q.i + 1 < q.questoes.length ? 'Próxima questão' : 'Ver resultado'}</button>`;
+  $('#feedback').innerHTML =
+    '<div class="explica ' + (acertou ? 'ok' : 'nao') + '"><b>' +
+    (acertou ? '✓ Isso mesmo!' : '✗ Não é essa. Veja onde o raciocínio muda:') + '</b>' +
+    '<div class="rot" style="margin-top:10px">Resolução passo a passo</div>' +
+    resolucaoHtml(questao) +
+    (questao.resposta_md ? '<div class="resposta">' + inline(questao.resposta_md) + '</div>' : '') +
+    '</div><button class="btn btn-principal" onclick="proxima()">' +
+    (q.i + 1 < q.questoes.length ? 'Próxima questão' : 'Ver resultado') + '</button>';
   $('#feedback').scrollIntoView({behavior:'smooth', block:'nearest'});
 }
 
 function proxima(){
-  const q = APP.quizAtual;
+  const q = APP.quiz;
   q.i++;
-  if (q.i < q.questoes.length) desenharQuestao();
-  else telaResultado();
+  if (q.i < q.questoes.length) desenharQuestao(); else telaResultado();
 }
 
 function telaResultado(){
-  const q = APP.quizAtual;
-  const pct = Math.round(100 * q.acertos / q.questoes.length);
-  const anterior = (progresso()[q.cod] || {}).quiz_pct;
-  salvarProgresso(q.cod, {
-    quiz_pct: anterior != null ? Math.max(anterior, pct) : pct,
-    quiz_ultimo: pct, quiz_em: Date.now(),
-    tentativas: ((progresso()[q.cod] || {}).tentativas || 0) + 1
-  });
-  const msg = pct === 100 ? 'Gabaritou! Pode seguir para a próxima aula.'
-            : pct >= 60  ? 'Bom resultado. Revise o que errou e siga.'
-            : 'Vale reassistir ao vídeo e refazer os exemplos antes de tentar de novo.';
-  const erradas = q.respostas.filter(r => !r.acertou).map(r => r.numero);
-  moldura({
-    voltar:`#/c/${q.cod}`, migalha:q.cod, titulo:'Resultado',
-    corpo:`<div class="placar">${q.acertos}/${q.questoes.length}</div>
-      <p style="text-align:center;color:var(--gray);margin-bottom:6px">${pct}% de acerto</p>
-      ${anterior != null && pct > anterior
-        ? `<p style="text-align:center;color:var(--green);font-weight:700">
-             melhorou ${pct - anterior} pontos desde a última vez</p>` : ''}
-      <div class="objetivo" style="margin-top:16px">${msg}</div>
-      ${erradas.length ? `<p class="rodape-nota" style="text-align:left">
-         Errou as questões: ${erradas.join(', ')}</p>` : ''}
-      <button class="btn btn-principal" onclick="telaQuiz('${q.cod}')">Refazer o quiz</button>
-      <button class="btn btn-sec" onclick="location.hash='#/c/${q.cod}'">Voltar à aula</button>
-      <button class="btn btn-sec" onclick="location.hash='#/v/${q.vol}'">Escolher outra aula</button>`,
-    aba:'trilha'
-  });
+  const q = APP.quiz;
+  const pct = Math.round(100*q.acertos/q.questoes.length);
+  const antes = (progresso()[q.chave] || {}).quiz_pct;
+  salvar(q.chave, {quiz_pct: antes != null ? Math.max(antes, pct) : pct,
+                   quiz_ultimo:pct, quiz_em:Date.now()});
+  const msg = pct === 100 ? 'Gabaritou! Pode seguir em frente.'
+            : pct >= 60 ? 'Bom resultado. Reveja o que errou e siga.'
+            : 'Vale reler a aula e refazer os exemplos antes de tentar de novo.';
+  const err = q.respostas.filter(r => !r.acertou).map(r => r.numero);
+  moldura({voltar:q.voltar, migalha:q.titulo, titulo:'Resultado', aba:'trilha',
+    corpo:'<div class="placar">' + q.acertos + '/' + q.questoes.length + '</div>' +
+      '<p class="centro">' + pct + '% de acerto</p>' +
+      (antes != null && pct > antes ? '<p class="centro melhora">melhorou ' + (pct - antes) +
+        ' pontos desde a última vez</p>' : '') +
+      '<div class="objetivo" style="margin-top:16px">' + msg + '</div>' +
+      (err.length ? '<p class="nota">Errou as questões: ' + err.join(', ') + '</p>' : '') +
+      '<button class="btn btn-principal" onclick="refazer()">Refazer</button>' +
+      '<button class="btn btn-sec" onclick="location.hash=\'' + q.voltar + '\'">Voltar</button>'});
+}
+function refazer(){
+  APP.quiz = Object.assign({}, APP.quiz, {i:0, acertos:0, respostas:[]});
+  desenharQuestao();
+}
+
+/* ---------------------------------------------------------------- material */
+const PDFS = [
+  ['apostila-vol1.pdf','Volume 1 — Números','106 páginas'],
+  ['apostila-vol2.pdf','Volume 2 — Álgebra','94 páginas'],
+  ['apostila-vol3.pdf','Volume 3 — Geometria','82 páginas'],
+  ['apostila-vol4.pdf','Volume 4 — Grandezas e Medidas','74 páginas'],
+  ['apostila-vol5.pdf','Volume 5 — Probabilidade e Estatística','77 páginas'],
+  ['simulado-final.pdf','Simulado Final — Caderno de Provas','40 questões · 28 páginas']
+];
+function telaMaterial(){
+  moldura({voltar:'#/', titulo:'Baixar a apostila', aba:'trilha',
+    corpo:'<p class="nota">Todo o conteúdo já está aqui no aplicativo. Estes arquivos servem ' +
+      'para imprimir ou estudar longe do celular.</p>' +
+      PDFS.map(function(p){
+        return '<a class="cartao" href="' + p[0] + '" download><div class="entre"><div>' +
+          '<h3>📄 ' + esc(p[1]) + '</h3><p>' + esc(p[2]) + '</p></div>' +
+          '<span class="pct">baixar</span></div></a>';
+      }).join('') +
+      '<p class="nota">Baixar consome internet. Depois, o arquivo fica salvo no aparelho.</p>'});
 }
 
 /* ---------------------------------------------------------------- busca */
-function telaBusca(){
-  moldura({titulo:'Buscar', aba:'buscar', corpo:`
-    <input class="campo" id="q" placeholder="assunto, código da aula (M9-17)…"
-           oninput="buscar(this.value)" autocomplete="off">
-    <div id="resultados"><div class="vazio">
-      Digite um assunto — “Bhaskara”, “porcentagem”, “Pitágoras” —
-      ou o código impresso no cabeçalho da aula.</div></div>`});
-  setTimeout(() => $('#q') && $('#q').focus(), 60);
-}
+const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 
-function normalizar(t){
-  return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function telaBusca(){
+  moldura({titulo:'Buscar', aba:'buscar',
+    corpo:'<input class="campo" id="q" placeholder="assunto ou código da aula (M9-17)" ' +
+      'oninput="buscar(this.value)" autocomplete="off"><div id="resultados">' +
+      '<div class="vazio">Digite um assunto — “Bhaskara”, “porcentagem”, “Pitágoras” — ' +
+      'ou o código que aparece no topo de cada aula.</div></div>'});
+  setTimeout(() => { const e = $('#q'); if (e) e.focus(); }, 60);
 }
 
 function buscar(termo){
-  const t = normalizar(termo.trim());
+  const t = norm(termo.trim());
   if (t.length < 2){ $('#resultados').innerHTML = ''; return; }
   const achados = [];
-  Object.values(APP.porCodigo).forEach(({c, vol}) => {
-    let pontos = 0, onde = [];
-    if (normalizar(c.codigo_curto).includes(t)) pontos += 100;
-    if (normalizar(c.titulo).includes(t)) { pontos += 50; onde.push('título'); }
-    if (normalizar(c.tema || '').includes(t)) pontos += 30;
+  Object.values(APP.porCodigo).forEach(function(reg){
+    const c = reg.c;
+    let p = 0, onde = [];
+    if (norm(c.codigo_curto).includes(t)) p += 100;
+    if (norm(c.titulo).includes(t)){ p += 50; onde.push('título da aula'); }
+    if (norm(c.tema || '').includes(t)) p += 30;
     (c.subtopicos || []).forEach(s => {
-      if (normalizar(s.titulo).includes(t)) { pontos += 20; onde.push(s.titulo); }
-    });
-    (c.termos_busca_video || []).forEach(x => { if (normalizar(x).includes(t)) pontos += 10; });
-    if (pontos) achados.push({c, vol, pontos, onde:[...new Set(onde)].slice(0,2)});
+      if (norm(s.titulo).includes(t)){ p += 20; onde.push(s.titulo); } });
+    (c.exemplos || []).forEach(e => {
+      if (norm(e.enunciado_md || '').includes(t)) p += 6; });
+    if (p) achados.push({c:c, vol:reg.vol, p:p, onde:Array.from(new Set(onde)).slice(0,2)});
   });
-  achados.sort((a,b) => b.pontos - a.pontos);
+  achados.sort((a,b) => b.p - a.p);
   $('#resultados').innerHTML = achados.length
-    ? achados.slice(0,20).map(({c, vol, onde}) => `
-        <button class="cartao" onclick="location.hash='#/c/${c.codigo_curto}'">
-          <div class="entre"><div>
-            <span class="codigo">${esc(c.codigo_curto)}</span>
-            <h3 style="margin-top:6px">${esc(c.titulo)}</h3></div></div>
-          <p>Volume ${vol} · pág. ${c.pagina_pdf}${onde.length
-            ? ' · ' + onde.map(esc).join(' · ') : ''}</p></button>`).join('')
-    : `<div class="vazio">Nada encontrado para “${esc(termo)}”.</div>`;
+    ? achados.slice(0,20).map(function(a){
+        return '<button class="cartao" onclick="location.hash=\'#/c/' + a.c.codigo_curto +
+          '\'"><span class="codigo">' + esc(a.c.codigo_curto) + '</span>' +
+          '<h3 style="margin-top:6px">' + esc(a.c.titulo) + '</h3><p>Volume ' + a.vol +
+          (a.onde.length ? ' · ' + a.onde.map(esc).join(' · ') : '') + '</p></button>';
+      }).join('')
+    : '<div class="vazio">Nada encontrado para “' + esc(termo) + '”.</div>';
 }
 
 /* ---------------------------------------------------------------- progresso */
 function telaProgresso(){
   const p = progresso();
-  const feitos = Object.entries(p).filter(([,x]) => x.quiz_pct != null);
-  const visitados = Object.keys(p).length;
-  const media = feitos.length
-    ? Math.round(feitos.reduce((a,[,x]) => a + x.quiz_pct, 0) / feitos.length) : 0;
-
-  let porVolume = '';
-  APP.indice.volumes.forEach(v => {
-    const pct = pctVolume(v.numero);
-    porVolume += `<div class="cartao"><div class="entre">
-        <h3>Volume ${v.numero} — ${esc(v.titulo)}</h3><span class="pct">${pct}%</span></div>
-      <div class="barra"><i style="width:${pct}%"></i></div></div>`;
-  });
-
-  const fracos = feitos.filter(([,x]) => x.quiz_pct < 60)
+  const quizzes = Object.entries(p).filter(e => e[1].quiz_pct != null && !e[0].startsWith('SIM-'));
+  const lidas = Object.values(p).filter(x => x.leu).length;
+  const media = quizzes.length
+    ? Math.round(quizzes.reduce((a,e) => a + e[1].quiz_pct, 0) / quizzes.length) : 0;
+  const fracos = quizzes.filter(e => e[1].quiz_pct < 60)
     .sort((a,b) => a[1].quiz_pct - b[1].quiz_pct).slice(0,5);
-
-  moldura({titulo:'Seu progresso', aba:'progresso', corpo:`
-    <div class="cartao destaque">
-      <p>DESEMPENHO GERAL</p>
-      <h3 style="font-size:30px;margin:6px 0">${media}%</h3>
-      <p>${feitos.length} quizzes respondidos · ${visitados} aulas visitadas</p></div>
-    <h2 class="secao">Por volume</h2>${porVolume}
-    ${fracos.length ? `<h2 class="secao">Vale reforçar</h2>` + fracos.map(([cod, x]) => {
-      const r = APP.porCodigo[cod]; if (!r) return '';
-      return `<button class="cartao" onclick="location.hash='#/c/${cod}'">
-        <div class="entre"><div><span class="codigo">${esc(cod)}</span>
-          <h3 style="margin-top:6px">${esc(r.c.titulo)}</h3></div>
-          <span class="pct" style="color:var(--red)">${x.quiz_pct}%</span></div></button>`;
-    }).join('') : ''}
-    <div class="rodape-nota">Os dados ficam neste aparelho. Nada é enviado para fora.</div>`});
+  moldura({titulo:'Seu progresso', aba:'progresso',
+    corpo:'<div class="cartao destaque"><p>DESEMPENHO NOS QUIZZES</p>' +
+      '<h3 style="font-size:30px;margin:6px 0">' + media + '%</h3><p>' + quizzes.length +
+      ' quizzes · ' + lidas + ' aulas lidas</p></div><h2 class="secao">Por volume</h2>' +
+      APP.indice.volumes.map(function(v){
+        const pct = pctVolume(v.numero), sim = p['SIM-' + v.numero];
+        return '<div class="cartao"><div class="entre"><h3>Volume ' + v.numero + ' — ' +
+          esc(v.titulo) + '</h3><span class="pct">' + pct + '%</span></div>' +
+          '<div class="barra"><i style="width:' + pct + '%"></i></div>' +
+          (sim ? '<p style="margin-top:8px">Simulado: <b>' + sim.quiz_pct + '%</b></p>' : '') +
+          '</div>';
+      }).join('') +
+      (fracos.length ? '<h2 class="secao">Vale reforçar</h2>' + fracos.map(function(e){
+        const r = APP.porCodigo[e[0]]; if (!r) return '';
+        return '<button class="cartao" onclick="location.hash=\'#/c/' + e[0] + '\'">' +
+          '<div class="entre"><div><span class="codigo">' + esc(e[0]) + '</span>' +
+          '<h3 style="margin-top:6px">' + esc(r.c.titulo) + '</h3></div>' +
+          '<span class="pct" style="color:var(--red)">' + e[1].quiz_pct + '%</span></div></button>';
+      }).join('') : '') +
+      '<p class="nota">Seus dados ficam neste aparelho. Nada é enviado para fora.</p>'});
 }
 
-/* ---------------------------------------------------------------- tutor */
 function telaTutor(){
-  moldura({titulo:'Tutor', aba:'tutor', corpo:`
-    <div class="vazio" style="padding-top:26px">
-      <div style="font-size:44px">💬</div>
-      <h3 style="color:var(--navy);margin:10px 0">Tutor de dúvidas</h3>
-      <p>Ainda não está disponível neste protótipo: ele precisa da plataforma
-         completa no ar, porque as respostas são geradas no servidor a partir do
-         texto da própria apostila.</p>
-      <p style="margin-top:14px">Por enquanto, use a busca para achar o assunto e
-         reveja o resumo, os exemplos e o vídeo da aula.</p>
-      <button class="btn btn-sec" style="margin-top:20px"
-              onclick="location.hash='#/buscar'">Ir para a busca</button>
-    </div>`});
+  moldura({titulo:'Tutor', aba:'tutor',
+    corpo:'<div class="vazio" style="padding-top:24px"><div style="font-size:42px">💬</div>' +
+      '<h3 style="margin:10px 0">Tutor de dúvidas</h3><p>Ainda não está disponível. ' +
+      'Por enquanto, use a busca para achar o assunto e reveja a aula, os exemplos e o vídeo.</p>' +
+      '<button class="btn btn-sec" style="margin-top:20px" onclick="location.hash=\'#/buscar\'">' +
+      'Ir para a busca</button></div>'});
 }
 
-/* ---------------------------------------------------------------- início */
 window.addEventListener('hashchange', rota);
 window.addEventListener('online',  () => $('#offline').hidden = true);
 window.addEventListener('offline', () => $('#offline').hidden = false);
 
-(async function inicio(){
-  try {
-    await carregar();
-  } catch(e){
-    $('#main').innerHTML = `<div class="vazio">Não conseguimos carregar o conteúdo.
-      <br><br><button class="btn btn-sec" onclick="location.reload()">Tentar de novo</button></div>`;
+(async function(){
+  try{ await carregar(); }
+  catch(e){
+    $('#main').innerHTML = '<div class="vazio">Não conseguimos carregar o conteúdo.<br><br>' +
+      '<button class="btn btn-sec" onclick="location.reload()">Tentar de novo</button></div>';
     return;
   }
   $('#offline').hidden = navigator.onLine;
   rota();
-  if ('serviceWorker' in navigator)
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

@@ -334,6 +334,32 @@
               "numero": 1,
               "enunciado_md": "Classifique cada número em racional ou irracional: a) 3/7 b) √49 c) √8 d) 0,090909… e) 2,7182818284590… (número de Euler) f) −√100",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a) 3/7 — racional.** Já está na forma de fração de inteiros."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b) √49 = 7 — racional.** Raiz exata, pois 49 é quadrado perfeito."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c) √8 — irracional.** 4 < 8 < 9, então 2 < √8 < 3: não existe inteiro cujo quadrado seja 8."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d) 0,090909… — racional.** É dízima periódica de período 09, logo vale 9/99 = 1/11."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**e) 2,7182818284590… — irracional.** É infinito e não repete bloco algum em ciclo."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**f) −√100 = −10 — racional.**"
+                }
+              ],
               "resolucao_md": "**a) 3/7 — racional.** Já está na forma de fração de inteiros.\n**b) √49 = 7 — racional.** Raiz exata, pois 49 é quadrado perfeito.\n**c) √8 — irracional.** 4 < 8 < 9, então 2 < √8 < 3: não existe inteiro cujo quadrado seja 8.\n**d) 0,090909… — racional.** É dízima periódica de período 09, logo vale 9/99 = 1/11.\n**e) 2,7182818284590… — irracional.** É infinito e não repete bloco algum em ciclo.\n**f) −√100 = −10 — racional.**",
               "resposta_md": null
             },
@@ -341,6 +367,38 @@
               "numero": 2,
               "enunciado_md": "Escreva na forma de fração irredutível: a) 0,444… b) 0,151515… c) 1,666…",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Período de um algarismo (4), então numerador 4 e denominador 9:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,444… = 4/9"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Período de dois algarismos (15), então denominador 99:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,151515… = 15/99 = 5/33 (dividindo tudo por 3)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** A parte inteira fica de fora e depois somamos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1,666… = 1 + 6/9 = 1 + 2/3 = 3/3 + 2/3 = 5/3"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Período de um algarismo (4), então numerador 4 e denominador 9:\n0,444… = 4/9\n**b)** Período de dois algarismos (15), então denominador 99:\n0,151515… = 15/99 = 5/33 (dividindo tudo por 3)\n**c)** A parte inteira fica de fora e depois somamos:\n1,666… = 1 + 6/9 = 1 + 2/3 = 3/3 + 2/3 = 5/3",
               "resposta_md": null
             },
@@ -348,6 +406,21 @@
               "numero": 3,
               "enunciado_md": "Entre quais dois números inteiros consecutivos está cada raiz? a) √11 b) √30 c) √72 d) √150",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Basta encontrar os quadrados perfeitos vizinhos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "a) 9 < 11 < 16 → **3 < √11 < 4**",
+                    "b) 25 < 30 < 36 → **5 < √30 < 6**",
+                    "c) 64 < 72 < 81 → **8 < √72 < 9**",
+                    "d) 144 < 150 < 169 → **12 < √150 < 13**"
+                  ]
+                }
+              ],
               "resolucao_md": "Basta encontrar os quadrados perfeitos vizinhos:\na) 9 < 11 < 16 → **3 < √11 < 4**\nb) 25 < 30 < 36 → **5 < √30 < 6**\nc) 64 < 72 < 81 → **8 < √72 < 9**\nd) 144 < 150 < 169 → **12 < √150 < 13**",
               "resposta_md": null
             },
@@ -355,6 +428,18 @@
               "numero": 4,
               "enunciado_md": "Coloque em ordem crescente: 1,5 · √2 · −3/4 · 0 · −1,2 · √9",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Transformando tudo em decimal: −3/4 = −0,75 · √2 ≈ 1,4 · √9 = 3."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "−1,2 < −0,75 < 0 < 1,4 < 1,5 < 3"
+                  ]
+                }
+              ],
               "resolucao_md": "Transformando tudo em decimal: −3/4 = −0,75 · √2 ≈ 1,4 · √9 = 3.\n−1,2 < −0,75 < 0 < 1,4 < 1,5 < 3",
               "resposta_md": "−1,2 < −3/4 < 0 < √2 < 1,5 < √9"
             },
@@ -362,6 +447,24 @@
               "numero": 5,
               "enunciado_md": "Verdadeiro ou falso? Justifique cada resposta. a) Todo número inteiro é racional. b) Todo número racional é inteiro. c) A soma de dois irracionais é sempre irracional. d) √2 · √2 é irracional.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a) Verdadeiro.** Qualquer inteiro n pode ser escrito como n/1."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b) Falso.** 1/2 é racional, mas não é inteiro."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c) Falso.** Contraexemplo: √2 e −√2 são irracionais, mas √2 + (−√2) = 0, que é racional."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d) Falso.** √2 · √2 = 2, que é racional. Multiplicar irracionais pode dar racional."
+                }
+              ],
               "resolucao_md": "**a) Verdadeiro.** Qualquer inteiro n pode ser escrito como n/1.\n**b) Falso.** 1/2 é racional, mas não é inteiro.\n**c) Falso.** Contraexemplo: √2 e −√2 são irracionais, mas √2 + (−√2) = 0, que é racional.\n**d) Falso.** √2 · √2 = 2, que é racional. Multiplicar irracionais pode dar racional.",
               "resposta_md": null
             }
@@ -401,6 +504,33 @@
                   "texto_md": "0,2 e 1,8",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O centro está em x = 1 e o raio é √10. Os pontos de encontro com a reta ficam a uma distância de √10 do centro, um para cada lado."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro estimamos √10 prendendo entre quadrados perfeitos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "9 < 10 < 16 → 3 < √10 < 4, e como 10 está muito perto de 9, √10 ≈ 3,2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora andamos 3,2 para a esquerda e 3,2 para a direita a partir de 1:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "à esquerda: 1 − 3,2 = −2,2",
+                    "à direita: 1 + 3,2 = 4,2"
+                  ]
                 }
               ],
               "resolucao_md": "O centro está em x = 1 e o raio é √10. Os pontos de encontro com a reta ficam a uma distância de √10 do centro, um para cada lado.\nPrimeiro estimamos √10 prendendo entre quadrados perfeitos:\n9 < 10 < 16 → 3 < √10 < 4, e como 10 está muito perto de 9, √10 ≈ 3,2\nAgora andamos 3,2 para a esquerda e 3,2 para a direita a partir de 1:\nà esquerda: 1 − 3,2 = −2,2\nà direita: 1 + 3,2 = 4,2",
@@ -443,6 +573,24 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Analisando um por um:"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "√64 = 8 → racional. 0,272727… = 27/99 → racional (dízima periódica). −7/2 → racional (já é fração)."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "π → irracional. √27 → 25 < 27 < 36, raiz não exata → irracional."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Portanto são **dois** irracionais."
+                }
+              ],
               "resolucao_md": "Analisando um por um:\n√64 = 8 → racional. 0,272727… = 27/99 → racional (dízima periódica). −7/2 → racional (já é fração).\nπ → irracional. √27 → 25 < 27 < 36, raiz não exata → irracional.\nPortanto são **dois** irracionais.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -483,6 +631,60 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aqui a dízima é **composta**: o 8 não se repete, só o 3 se repete. Vamos pelo método do x, que funciona sempre."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = 0,8333…"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico por 10 para “passar” a parte que não se repete:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "10x = 8,333…"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico por 100 para passar também um algarismo do período:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100x = 83,333…"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Subtraio as duas últimas linhas — as caudas infinitas se cancelam:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100x − 10x = 83,333… − 8,333…",
+                    "90x = 75",
+                    "x = 75/90"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Simplificando por 15 (que é o máximo divisor comum de 75 e 90):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "x = 5/6"
+                  ]
+                }
+              ],
               "resolucao_md": "Aqui a dízima é **composta**: o 8 não se repete, só o 3 se repete. Vamos pelo método do x, que funciona sempre.\nx = 0,8333…\nMultiplico por 10 para “passar” a parte que não se repete:\n10x = 8,333…\nMultiplico por 100 para passar também um algarismo do período:\n100x = 83,333…\nSubtraio as duas últimas linhas — as caudas infinitas se cancelam:\n100x − 10x = 83,333… − 8,333…\n90x = 75\nx = 75/90\nSimplificando por 15 (que é o máximo divisor comum de 75 e 90):\nx = 5/6",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -501,7 +703,7 @@
             "localizar raiz quadrada na reta numérica"
           ],
           "termos_revisados": true,
-          "hash": "5e39e42a58dd5b7a"
+          "hash": "b624b87e85e26815"
         },
         {
           "codigo_curto": "M9-02",
@@ -811,6 +1013,48 @@
               "numero": 1,
               "enunciado_md": "Calcule: a) 3/5 + 1/2 b) 7/8 − 1/6 c) 2/9 · 3/4 d) (5/6) ÷ (10/3)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** MMC(5, 2) = 10:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3/5 = 6/10 e 1/2 = 5/10 → 6/10 + 5/10 = **11/10**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** MMC(8, 6) = 24:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "7/8 = 21/24 e 1/6 = 4/24 → 21/24 − 4/24 = **17/24**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Multiplicação direta, simplificando antes (3 com 9):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2/9 · 3/4 = (2 · 1)/(3 · 4) = 2/12 = **1/6**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** Divisão vira multiplicação pelo inverso:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(5/6) · (3/10) = 15/60 = **1/4**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** MMC(5, 2) = 10:\n3/5 = 6/10 e 1/2 = 5/10 → 6/10 + 5/10 = **11/10**\n**b)** MMC(8, 6) = 24:\n7/8 = 21/24 e 1/6 = 4/24 → 21/24 − 4/24 = **17/24**\n**c)** Multiplicação direta, simplificando antes (3 com 9):\n2/9 · 3/4 = (2 · 1)/(3 · 4) = 2/12 = **1/6**\n**d)** Divisão vira multiplicação pelo inverso:\n(5/6) · (3/10) = 15/60 = **1/4**",
               "resposta_md": null
             },
@@ -818,6 +1062,20 @@
               "numero": 2,
               "enunciado_md": "Simplifique até a forma irredutível: a) 45/60 b) 84/126 c) 250/1000",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 45 e 60 dividem por 15: 45 ÷ 15 = 3 e 60 ÷ 15 = 4 → **3/4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 84 e 126 dividem por 42: 84 ÷ 42 = 2 e 126 ÷ 42 = 3 → **2/3**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 250 e 1000 dividem por 250 → **1/4**"
+                }
+              ],
               "resolucao_md": "**a)** 45 e 60 dividem por 15: 45 ÷ 15 = 3 e 60 ÷ 15 = 4 → **3/4**\n**b)** 84 e 126 dividem por 42: 84 ÷ 42 = 2 e 126 ÷ 42 = 3 → **2/3**\n**c)** 250 e 1000 dividem por 250 → **1/4**",
               "resposta_md": null
             },
@@ -825,6 +1083,22 @@
               "numero": 3,
               "enunciado_md": "Coloque em ordem crescente: 3/4, 5/8, 2/3, 7/12.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "MMC(4, 8, 3, 12) = 24. Transformando todas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3/4 = 18/24 · 5/8 = 15/24 · 2/3 = 16/24 · 7/12 = 14/24"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora basta olhar os numeradores: 14 < 15 < 16 < 18."
+                }
+              ],
               "resolucao_md": "MMC(4, 8, 3, 12) = 24. Transformando todas:\n3/4 = 18/24 · 5/8 = 15/24 · 2/3 = 16/24 · 7/12 = 14/24\nAgora basta olhar os numeradores: 14 < 15 < 16 < 18.",
               "resposta_md": "7/12 < 5/8 < 2/3 < 3/4"
             },
@@ -832,6 +1106,28 @@
               "numero": 4,
               "enunciado_md": "Calcule o valor de: (1/2 + 1/3) ÷ (5/6)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro o que está dentro dos parênteses. MMC(2, 3) = 6:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1/2 + 1/3 = 3/6 + 2/6 = 5/6"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora a divisão:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(5/6) ÷ (5/6) = (5/6) · (6/5) = 30/30 = 1"
+                  ]
+                }
+              ],
               "resolucao_md": "Primeiro o que está dentro dos parênteses. MMC(2, 3) = 6:\n1/2 + 1/3 = 3/6 + 2/6 = 5/6\nAgora a divisão:\n(5/6) ÷ (5/6) = (5/6) · (6/5) = 30/30 = 1",
               "resposta_md": "1"
             },
@@ -839,6 +1135,29 @@
               "numero": 5,
               "enunciado_md": "Uma pessoa gastou 2/5 do seu salário com aluguel e 1/4 do salário com alimentação. Que fração do salário sobrou?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Gastos somados — MMC(5, 4) = 20:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2/5 = 8/20 e 1/4 = 5/20",
+                    "8/20 + 5/20 = 13/20 gastos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O salário inteiro é 20/20. Então sobrou:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "20/20 − 13/20 = 7/20"
+                  ]
+                }
+              ],
               "resolucao_md": "Gastos somados — MMC(5, 4) = 20:\n2/5 = 8/20 e 1/4 = 5/20\n8/20 + 5/20 = 13/20 gastos\nO salário inteiro é 20/20. Então sobrou:\n20/20 − 13/20 = 7/20",
               "resposta_md": "sobrou 7/20 do salário"
             }
@@ -878,6 +1197,33 @@
                   "texto_md": "1 500",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O que já está no reservatório é 5/8 do total. Falta encher a parte que resta:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8/8 − 5/8 = 3/8 do reservatório"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Calculando 3/8 de 2 400 (divido por 8 e multiplico por 3):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2 400 ÷ 8 = 300",
+                    "300 · 3 = 900"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Atenção:** a pergunta é quanto **falta**, não quanto já tem. Quem calculou 5/8 chegou a 1 500 e caiu na pegadinha da alternativa e)."
                 }
               ],
               "resolucao_md": "O que já está no reservatório é 5/8 do total. Falta encher a parte que resta:\n8/8 − 5/8 = 3/8 do reservatório\nCalculando 3/8 de 2 400 (divido por 8 e multiplico por 3):\n2 400 ÷ 8 = 300\n300 · 3 = 900\n**Atenção:** a pergunta é quanto **falta**, não quanto já tem. Quem calculou 5/8 chegou a 1 500 e caiu na pegadinha da alternativa e).",
@@ -920,6 +1266,35 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Vamos chamar o total de estudantes de **T** e caminhar de trás para frente."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os que jogam vôlei são 1/3 dos praticantes, e são 8 pessoas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1/3) · P = 8",
+                    "P = 8 · 3 = 24 praticantes"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os praticantes são 3/5 do total:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(3/5) · T = 24",
+                    "T = 24 ÷ (3/5) = 24 · (5/3)",
+                    "T = 120/3 = 40"
+                  ]
+                }
+              ],
               "resolucao_md": "Vamos chamar o total de estudantes de **T** e caminhar de trás para frente.\nOs que jogam vôlei são 1/3 dos praticantes, e são 8 pessoas:\n(1/3) · P = 8\nP = 8 · 3 = 24 praticantes\nOs praticantes são 3/5 do total:\n(3/5) · T = 24\nT = 24 ÷ (3/5) = 24 · (5/3)\nT = 120/3 = 40",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -960,6 +1335,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Manter a proporção significa que açúcar e fatias crescem na mesma razão. De 8 para 12 fatias, o fator é:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "12 ÷ 8 = 3/2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Então o açúcar também é multiplicado por 3/2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(3/4) · (3/2) = 9/8 de xícara"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo em decimal: 3/4 = 0,75 e 9/8 = 1,125 — faz sentido, é mais que antes."
+                }
+              ],
               "resolucao_md": "Manter a proporção significa que açúcar e fatias crescem na mesma razão. De 8 para 12 fatias, o fator é:\n12 ÷ 8 = 3/2\nEntão o açúcar também é multiplicado por 3/2:\n(3/4) · (3/2) = 9/8 de xícara\nConferindo em decimal: 3/4 = 0,75 e 9/8 = 1,125 — faz sentido, é mais que antes.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -975,7 +1376,7 @@
             "fração de uma quantidade"
           ],
           "termos_revisados": true,
-          "hash": "23cb965818b091bd"
+          "hash": "023054b94a795bc4"
         },
         {
           "codigo_curto": "M9-03",
@@ -1261,6 +1662,28 @@
               "numero": 1,
               "enunciado_md": "Calcule: a) 2^6 b) (−4)^3 c) −4^2 d) (−1)^100 e) 10^0",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 2^6 = 2·2·2·2·2·2 = **64**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (−4)^3 = (−4)·(−4)·(−4) = 16 · (−4) = **−64** (expoente ímpar mantém o negativo)"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** −4^2 = −(4 · 4) = **−16** (o sinal está fora)"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** (−1)^100 = **1** (expoente par)"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**e)** 10^0 = **1**"
+                }
+              ],
               "resolucao_md": "**a)** 2^6 = 2·2·2·2·2·2 = **64**\n**b)** (−4)^3 = (−4)·(−4)·(−4) = 16 · (−4) = **−64** (expoente ímpar mantém o negativo)\n**c)** −4^2 = −(4 · 4) = **−16** (o sinal está fora)\n**d)** (−1)^100 = **1** (expoente par)\n**e)** 10^0 = **1**",
               "resposta_md": null
             },
@@ -1268,6 +1691,24 @@
               "numero": 2,
               "enunciado_md": "Escreva na forma de uma única potência: a) 5^7 · 5^−3 b) x^9 ÷ x^4 c) (3^2)^5 d) (2^4 · 2^−1) ÷ 2^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Mesma base, produto → soma: 5^7+(−3) = **5^4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Mesma base, quociente → subtração: **x^5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Potência de potência → produto: 3^2·5 = **3^10**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** Primeiro o parênteses: 2^4+(−1) = 2^3. Depois: 2^3−2 = **2^1 = 2**"
+                }
+              ],
               "resolucao_md": "**a)** Mesma base, produto → soma: 5^7+(−3) = **5^4**\n**b)** Mesma base, quociente → subtração: **x^5**\n**c)** Potência de potência → produto: 3^2·5 = **3^10**\n**d)** Primeiro o parênteses: 2^4+(−1) = 2^3. Depois: 2^3−2 = **2^1 = 2**",
               "resposta_md": null
             },
@@ -1275,6 +1716,24 @@
               "numero": 3,
               "enunciado_md": "Calcule: a) 3^−2 b) (1/2)^−4 c) (2/3)^−3 d) (0,1)^−2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 3^−2 = 1/3^2 = **1/9**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (1/2)^−4 = (2/1)^4 = **16**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** (2/3)^−3 = (3/2)^3 = 27/8 = **3,375**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 0,1 = 1/10, então (1/10)^−2 = 10^2 = **100**"
+                }
+              ],
               "resolucao_md": "**a)** 3^−2 = 1/3^2 = **1/9**\n**b)** (1/2)^−4 = (2/1)^4 = **16**\n**c)** (2/3)^−3 = (3/2)^3 = 27/8 = **3,375**\n**d)** 0,1 = 1/10, então (1/10)^−2 = 10^2 = **100**",
               "resposta_md": null
             },
@@ -1282,6 +1741,25 @@
               "numero": 4,
               "enunciado_md": "Calcule o valor da expressão: 2^−1 + 2^0 + 2^1 + 2^2",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Calcule cada parcela separadamente:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2^−1 = 1/2 = 0,5",
+                    "2^0 = 1",
+                    "2^1 = 2",
+                    "2^2 = 4"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Somando: 0,5 + 1 + 2 + 4 = 7,5"
+                }
+              ],
               "resolucao_md": "Calcule cada parcela separadamente:\n2^−1 = 1/2 = 0,5\n2^0 = 1\n2^1 = 2\n2^2 = 4\nSomando: 0,5 + 1 + 2 + 4 = 7,5",
               "resposta_md": "7,5 (ou 15/2)"
             },
@@ -1289,6 +1767,16 @@
               "numero": 5,
               "enunciado_md": "Escreva 64 como potência de base 2, de base 4 e de base 8.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "64 = 2 · 2 · 2 · 2 · 2 · 2 = **2^6**",
+                    "64 = 4 · 4 · 4 = **4^3**",
+                    "64 = 8 · 8 = **8^2**"
+                  ]
+                }
+              ],
               "resolucao_md": "64 = 2 · 2 · 2 · 2 · 2 · 2 = **2^6**\n64 = 4 · 4 · 4 = **4^3**\n64 = 8 · 8 = **8^2**",
               "resposta_md": null
             }
@@ -1328,6 +1816,31 @@
                   "texto_md": "2^20 = 1 048 576",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro, quantas divisões acontecem em 4 horas?"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 horas = 4 · 60 = 240 minutos",
+                    "240 ÷ 20 = 12 divisões"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A cada divisão a quantidade **dobra**. Começando com 1 bactéria:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "após 1 divisão: 1 · 2 = 2^1",
+                    "após 2 divisões: 2 · 2 = 2^2",
+                    "após 12 divisões: 2^12 = 4 096"
+                  ]
                 }
               ],
               "resolucao_md": "Primeiro, quantas divisões acontecem em 4 horas?\n4 horas = 4 · 60 = 240 minutos\n240 ÷ 20 = 12 divisões\nA cada divisão a quantidade **dobra**. Começando com 1 bactéria:\napós 1 divisão: 1 · 2 = 2^1\napós 2 divisões: 2 · 2 = 2^2\napós 12 divisões: 2^12 = 4 096",
@@ -1370,6 +1883,30 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Começando pelo colchete. Como 0,5 = 1/2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(0,5)^−2 = (1/2)^−2 = (2/1)^2 = 4",
+                    "3^0 = 1",
+                    "4 − 1 = 3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora a multiplicação, lembrando que 2^−1 = 1/2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 · (1/2) = 1,5"
+                  ]
+                }
+              ],
               "resolucao_md": "Começando pelo colchete. Como 0,5 = 1/2:\n(0,5)^−2 = (1/2)^−2 = (2/1)^2 = 4\n3^0 = 1\n4 − 1 = 3\nAgora a multiplicação, lembrando que 2^−1 = 1/2:\n3 · (1/2) = 1,5",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1410,6 +1947,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Não é preciso descobrir o valor de x. Use a propriedade do quociente ao contrário:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2^x−3 = 2^x ÷ 2^3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como o enunciado diz que 2^x = 32:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2^x−3 = 32 ÷ 8 = 4"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*(Se quiser conferir: 2^x = 32 = 2^5, logo x = 5 e 2^5−3 = 2^2 = 4 ✔)*"
+                }
+              ],
               "resolucao_md": "Não é preciso descobrir o valor de x. Use a propriedade do quociente ao contrário:\n2^x−3 = 2^x ÷ 2^3\nComo o enunciado diz que 2^x = 32:\n2^x−3 = 32 ÷ 8 = 4\n*(Se quiser conferir: 2^x = 32 = 2^5, logo x = 5 e 2^5−3 = 2^2 = 4 ✔)*",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1427,7 +1990,7 @@
             "potência com expoente fracionário"
           ],
           "termos_revisados": true,
-          "hash": "1214c82aa63f3ce0"
+          "hash": "5f444e466fd597fc"
         },
         {
           "codigo_curto": "M9-04",
@@ -1728,6 +2291,28 @@
               "numero": 1,
               "enunciado_md": "Calcule: a) √121 b) √0,04 c) ∛64 d) ∛(−27) e) √(9/25)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** √121 = **11**, pois 11^2 = 121."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 0,04 = 4/100, então √(4/100) = √4/√100 = 2/10 = **0,2**."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** ∛64 = **4**, pois 4^3 = 64."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** ∛(−27) = **−3**, pois (−3)^3 = −27. Raiz de índice ímpar aceita radicando negativo."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**e)** √(9/25) = √9/√25 = **3/5** = 0,6."
+                }
+              ],
               "resolucao_md": "**a)** √121 = **11**, pois 11^2 = 121.\n**b)** 0,04 = 4/100, então √(4/100) = √4/√100 = 2/10 = **0,2**.\n**c)** ∛64 = **4**, pois 4^3 = 64.\n**d)** ∛(−27) = **−3**, pois (−3)^3 = −27. Raiz de índice ímpar aceita radicando negativo.\n**e)** √(9/25) = √9/√25 = **3/5** = 0,6.",
               "resposta_md": null
             },
@@ -1735,6 +2320,24 @@
               "numero": 2,
               "enunciado_md": "Simplifique: a) √32 b) √98 c) √180 d) √500",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 32 = 16 · 2 → √32 = √16 · √2 = **4√2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 98 = 49 · 2 → √98 = **7√2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 180 = 36 · 5 → √180 = **6√5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 500 = 100 · 5 → √500 = **10√5**"
+                }
+              ],
               "resolucao_md": "**a)** 32 = 16 · 2 → √32 = √16 · √2 = **4√2**\n**b)** 98 = 49 · 2 → √98 = **7√2**\n**c)** 180 = 36 · 5 → √180 = **6√5**\n**d)** 500 = 100 · 5 → √500 = **10√5**",
               "resposta_md": null
             },
@@ -1742,6 +2345,37 @@
               "numero": 3,
               "enunciado_md": "Calcule: a) √27 + √48 b) √45 − √20 c) √8 · √2 d) √54 ÷ √6",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Simplifique cada um antes de somar:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "√27 = √(9·3) = 3√3 e √48 = √(16·3) = 4√3",
+                    "3√3 + 4√3 = **7√3**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** √45 = √(9·5) = 3√5 e √20 = √(4·5) = 2√5:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3√5 − 2√5 = **√5**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** √8 · √2 = √16 = **4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** √54 ÷ √6 = √(54/6) = √9 = **3**"
+                }
+              ],
               "resolucao_md": "**a)** Simplifique cada um antes de somar:\n√27 = √(9·3) = 3√3 e √48 = √(16·3) = 4√3\n3√3 + 4√3 = **7√3**\n**b)** √45 = √(9·5) = 3√5 e √20 = √(4·5) = 2√5:\n3√5 − 2√5 = **√5**\n**c)** √8 · √2 = √16 = **4**\n**d)** √54 ÷ √6 = √(54/6) = √9 = **3**",
               "resposta_md": null
             },
@@ -1749,6 +2383,20 @@
               "numero": 4,
               "enunciado_md": "Racionalize: a) 5/√5 b) 4/√2 c) 3/(2√3)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 5/√5 · √5/√5 = 5√5/5 = **√5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 4/√2 · √2/√2 = 4√2/2 = **2√2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 3/(2√3) · √3/√3 = 3√3/(2·3) = 3√3/6 = **√3/2**"
+                }
+              ],
               "resolucao_md": "**a)** 5/√5 · √5/√5 = 5√5/5 = **√5**\n**b)** 4/√2 · √2/√2 = 4√2/2 = **2√2**\n**c)** 3/(2√3) · √3/√3 = 3√3/(2·3) = 3√3/6 = **√3/2**",
               "resposta_md": null
             },
@@ -1756,6 +2404,20 @@
               "numero": 5,
               "enunciado_md": "Entre quais inteiros consecutivos está cada raiz? a) √58 b) √115 c) √250",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 49 < 58 < 64 → **7 < √58 < 8**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 100 < 115 < 121 → **10 < √115 < 11**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 225 < 250 < 256 → **15 < √250 < 16**"
+                }
+              ],
               "resolucao_md": "**a)** 49 < 58 < 64 → **7 < √58 < 8**\n**b)** 100 < 115 < 121 → **10 < √115 < 11**\n**c)** 225 < 250 < 256 → **15 < √250 < 16**",
               "resposta_md": null
             }
@@ -1795,6 +2457,35 @@
                   "texto_md": "90√2",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Num quadrado, área = lado · lado = ℓ^2. Então:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "ℓ^2 = 1 800",
+                    "ℓ = √1800"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora simplificamos, procurando o maior quadrado perfeito que divide 1 800. Como 1 800 = 900 · 2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "ℓ = √(900 · 2)",
+                    "ℓ = √900 · √2",
+                    "ℓ = 30√2 metros"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 30√2 ≈ 30 · 1,41 = 42,3 m, e 42,3^2 ≈ 1 789 ✔"
                 }
               ],
               "resolucao_md": "Num quadrado, área = lado · lado = ℓ^2. Então:\nℓ^2 = 1 800\nℓ = √1800\nAgora simplificamos, procurando o maior quadrado perfeito que divide 1 800. Como 1 800 = 900 · 2:\nℓ = √(900 · 2)\nℓ = √900 · √2\nℓ = 30√2 metros\nConferindo: 30√2 ≈ 30 · 1,41 = 42,3 m, e 42,3^2 ≈ 1 789 ✔",
@@ -1837,6 +2528,24 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Basta prender 45 entre dois quadrados perfeitos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "36 < 45 < 49",
+                    "√36 < √45 < √49",
+                    "6 < √45 < 7"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como 45 está bem perto de 49, √45 ≈ 6,7."
+                }
+              ],
               "resolucao_md": "Basta prender 45 entre dois quadrados perfeitos:\n36 < 45 < 49\n√36 < √45 < √49\n6 < √45 < 7\nComo 45 está bem perto de 49, √45 ≈ 6,7.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1877,6 +2586,34 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Nunca some ou subtraia radicandos direto. Simplifique cada radical primeiro:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "√50 = √(25 · 2) = 5√2",
+                    "√18 = √(9 · 2) = 3√2",
+                    "√2 = 1√2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora todos têm o mesmo radicando, então basta operar os coeficientes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5√2 − 3√2 + 1√2 = (5 − 3 + 1)√2 = 3√2"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Cuidado:** quem fez 50 − 18 + 2 = 34 e marcou √34 caiu exatamente na armadilha da alternativa a)."
+                }
+              ],
               "resolucao_md": "Nunca some ou subtraia radicandos direto. Simplifique cada radical primeiro:\n√50 = √(25 · 2) = 5√2\n√18 = √(9 · 2) = 3√2\n√2 = 1√2\nAgora todos têm o mesmo radicando, então basta operar os coeficientes:\n5√2 − 3√2 + 1√2 = (5 − 3 + 1)√2 = 3√2\n**Cuidado:** quem fez 50 − 18 + 2 = 34 e marcou √34 caiu exatamente na armadilha da alternativa a).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1895,7 +2632,7 @@
             "racionalização de denominadores"
           ],
           "termos_revisados": true,
-          "hash": "e18e56e1acda79ec"
+          "hash": "01eb3c2757f300f4"
         },
         {
           "codigo_curto": "M9-05",
@@ -2119,6 +2856,24 @@
               "numero": 1,
               "enunciado_md": "Escreva em notação científica: a) 320 000 b) 0,0000058 c) 7 200 000 000 d) 0,00104",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 320 000 → 3,2 e a vírgula andou 5 casas para a esquerda → **3,2 × 10^5**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 0,0000058 → 5,8 e a vírgula andou 6 casas para a direita → **5,8 × 10^−6**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** **7,2 × 10^9**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** **1,04 × 10^−3**"
+                }
+              ],
               "resolucao_md": "**a)** 320 000 → 3,2 e a vírgula andou 5 casas para a esquerda → **3,2 × 10^5**\n**b)** 0,0000058 → 5,8 e a vírgula andou 6 casas para a direita → **5,8 × 10^−6**\n**c)** **7,2 × 10^9**\n**d)** **1,04 × 10^−3**",
               "resposta_md": null
             },
@@ -2126,6 +2881,20 @@
               "numero": 2,
               "enunciado_md": "Escreva na forma decimal: a) 6,3 × 10^4 b) 2,5 × 10^−3 c) 1,08 × 10^6",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Expoente +4: vírgula anda 4 casas para a direita → **63 000**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Expoente −3: vírgula anda 3 casas para a esquerda → **0,0025**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** **1 080 000**"
+                }
+              ],
               "resolucao_md": "**a)** Expoente +4: vírgula anda 4 casas para a direita → **63 000**\n**b)** Expoente −3: vírgula anda 3 casas para a esquerda → **0,0025**\n**c)** **1 080 000**",
               "resposta_md": null
             },
@@ -2133,6 +2902,39 @@
               "numero": 3,
               "enunciado_md": "Efetue e dê a resposta em notação científica: a) (2 × 10^3) · (4 × 10^5) b) (9 × 10^6) ÷ (3 × 10^2) c) (5 × 10^4) · (6 × 10^−7)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Multiplico os números e somo os expoentes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2 · 4 = 8 e 10^3 · 10^5 = 10^8",
+                    "= **8 × 10^8**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Divido os números e subtraio os expoentes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "9 ÷ 3 = 3 e 10^6−2 = 10^4 → **3 × 10^4**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 5 · 6 = 30 e 10^4+(−7) = 10^−3:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "30 × 10^−3 = **3,0 × 10^−2** (ajuste final!)"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Multiplico os números e somo os expoentes:\n2 · 4 = 8 e 10^3 · 10^5 = 10^8\n= **8 × 10^8**\n**b)** Divido os números e subtraio os expoentes:\n9 ÷ 3 = 3 e 10^6−2 = 10^4 → **3 × 10^4**\n**c)** 5 · 6 = 30 e 10^4+(−7) = 10^−3:\n30 × 10^−3 = **3,0 × 10^−2** (ajuste final!)",
               "resposta_md": null
             },
@@ -2140,6 +2942,16 @@
               "numero": 4,
               "enunciado_md": "Coloque em ordem crescente: 3,1 × 10^−2; 8,4 × 10^−3; 1,5 × 10^−2; 2,0 × 10^−1",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Olho primeiro os expoentes: −3 < −2 < −1."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como há dois números com expoente −2, comparo a parte numérica: 1,5 < 3,1."
+                }
+              ],
               "resolucao_md": "Olho primeiro os expoentes: −3 < −2 < −1.\nComo há dois números com expoente −2, comparo a parte numérica: 1,5 < 3,1.",
               "resposta_md": "8,4×10⁻³ < 1,5×10⁻² < 3,1×10⁻² < 2,0×10⁻¹"
             },
@@ -2147,6 +2959,19 @@
               "numero": 5,
               "enunciado_md": "Converta 250 000 cm³ para metros cúbicos e escreva em notação científica.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como 1 m³ = 1 000 000 cm³ = 10^6 cm³, dividimos por 10^6:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "250 000 ÷ 1 000 000 = 0,25 m³",
+                    "0,25 = **2,5 × 10^−1 m³**"
+                  ]
+                }
+              ],
               "resolucao_md": "Como 1 m³ = 1 000 000 cm³ = 10^6 cm³, dividimos por 10^6:\n250 000 ÷ 1 000 000 = 0,25 m³\n0,25 = **2,5 × 10^−1 m³**",
               "resposta_md": null
             }
@@ -2186,6 +3011,30 @@
                   "texto_md": "6 000 kg",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Basta dividir o total pelo número de habitantes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1,8 × 10^6) ÷ (3 × 10^5)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Separo em duas divisões:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1,8 ÷ 3 = 0,6",
+                    "10^6 ÷ 10^5 = 10^6−5 = 10^1 = 10",
+                    "0,6 × 10 = 6"
+                  ]
                 }
               ],
               "resolucao_md": "Basta dividir o total pelo número de habitantes:\n(1,8 × 10^6) ÷ (3 × 10^5)\nSeparo em duas divisões:\n1,8 ÷ 3 = 0,6\n10^6 ÷ 10^5 = 10^6−5 = 10^1 = 10\n0,6 × 10 = 6",
@@ -2228,6 +3077,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O primeiro algarismo diferente de zero é o 2, então a parte numérica é 2,5."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,00025 → 2,5"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Contando as casas: 0 **,** 0-0-0-2 … a vírgula andou **4** casas para a direita."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,00025 = 2,5 × 10^−4"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "As alternativas a) e e) até valem o mesmo número, mas **não estão em notação científica**, pois 25 e 0,25 não estão entre 1 e 10."
+                }
+              ],
               "resolucao_md": "O primeiro algarismo diferente de zero é o 2, então a parte numérica é 2,5.\n0,00025 → 2,5\nContando as casas: 0 **,** 0-0-0-2 … a vírgula andou **4** casas para a direita.\n0,00025 = 2,5 × 10^−4\nAs alternativas a) e e) até valem o mesmo número, mas **não estão em notação científica**, pois 25 e 0,25 não estão entre 1 e 10.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -2268,6 +3143,44 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro converto a aresta para metros:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "20 cm = 0,2 m"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O volume do cubo é aresta ao cubo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "V = 0,2 · 0,2 · 0,2",
+                    "V = 0,04 · 0,2",
+                    "V = 0,008 m³"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Passando para notação científica (a vírgula anda 3 casas para a direita):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "V = 8,0 × 10^−3 m³"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*Conferindo por outro caminho: 20³ = 8 000 cm³ e 1 m³ = 10^6 cm³, logo 8 000 ÷ 1 000 000 = 0,008 ✔*"
+                }
+              ],
               "resolucao_md": "Primeiro converto a aresta para metros:\n20 cm = 0,2 m\nO volume do cubo é aresta ao cubo:\nV = 0,2 · 0,2 · 0,2\nV = 0,04 · 0,2\nV = 0,008 m³\nPassando para notação científica (a vírgula anda 3 casas para a direita):\nV = 8,0 × 10^−3 m³\n*Conferindo por outro caminho: 20³ = 8 000 cm³ e 1 m³ = 10^6 cm³, logo 8 000 ÷ 1 000 000 = 0,008 ✔*",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2285,7 +3198,7 @@
             "potências de dez conversão"
           ],
           "termos_revisados": true,
-          "hash": "622e74040390f1df"
+          "hash": "5d58f4fd3024568c"
         },
         {
           "codigo_curto": "M9-06",
@@ -2559,6 +3472,24 @@
               "numero": 1,
               "enunciado_md": "Calcule: a) 30% de 450 b) 8% de 2 500 c) 125% de 60 d) 2,5% de 800",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 0,30 · 450 = **135**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 0,08 · 2 500 = **200**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 1,25 · 60 = **75** (mais de 100% dá resultado maior que o próprio valor)"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 0,025 · 800 = **20**"
+                }
+              ],
               "resolucao_md": "**a)** 0,30 · 450 = **135**\n**b)** 0,08 · 2 500 = **200**\n**c)** 1,25 · 60 = **75** (mais de 100% dá resultado maior que o próprio valor)\n**d)** 0,025 · 800 = **20**",
               "resposta_md": null
             },
@@ -2566,6 +3497,24 @@
               "numero": 2,
               "enunciado_md": "Escreva na forma percentual: a) 0,07 b) 3/5 c) 7/20 d) 1,4",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 0,07 · 100 = **7%**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 3 ÷ 5 = 0,6 → **60%**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 7 ÷ 20 = 0,35 → **35%**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 1,4 · 100 = **140%**"
+                }
+              ],
               "resolucao_md": "**a)** 0,07 · 100 = **7%**\n**b)** 3 ÷ 5 = 0,6 → **60%**\n**c)** 7 ÷ 20 = 0,35 → **35%**\n**d)** 1,4 · 100 = **140%**",
               "resposta_md": null
             },
@@ -2573,6 +3522,18 @@
               "numero": 3,
               "enunciado_md": "Um produto de R$ 180,00 sofreu um aumento de 15%. Qual é o novo preço?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aumento de 15% → fator 1,15:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "180 · 1,15 = 207"
+                  ]
+                }
+              ],
               "resolucao_md": "Aumento de 15% → fator 1,15:\n180 · 1,15 = 207",
               "resposta_md": "R$ 207,00"
             },
@@ -2580,6 +3541,16 @@
               "numero": 4,
               "enunciado_md": "O número de assinantes de um serviço passou de 2 500 para 3 000. Qual foi a variação percentual?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "variação = (3 000 − 2 500)/2 500",
+                    "= 500/2 500",
+                    "= 0,2 = 20%"
+                  ]
+                }
+              ],
               "resolucao_md": "variação = (3 000 − 2 500)/2 500\n= 500/2 500\n= 0,2 = 20%",
               "resposta_md": "aumento de 20%"
             },
@@ -2587,6 +3558,26 @@
               "numero": 5,
               "enunciado_md": "Um valor sofreu dois aumentos sucessivos de 10% e 20%. Qual foi o aumento percentual total?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico os fatores:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1,10 · 1,20 = 1,32"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O fator 1,32 significa 132% do valor inicial, ou seja, 32% a mais."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*Note que não é 30%!*"
+                }
+              ],
               "resolucao_md": "Multiplico os fatores:\n1,10 · 1,20 = 1,32\nO fator 1,32 significa 132% do valor inicial, ou seja, 32% a mais.\n*Note que não é 30%!*",
               "resposta_md": "aumento de 32%"
             }
@@ -2626,6 +3617,36 @@
                   "texto_md": "Acima de 160 km/h.",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A infração grave começa **acima** de 20% de excesso e vai **até** 50% de excesso."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Limite inferior — 20% acima de 80:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "80 · 1,20 = 96 km/h"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Limite superior — 50% acima de 80:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "80 · 1,50 = 120 km/h"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Portanto a velocidade deve estar entre 96 km/h e 120 km/h."
                 }
               ],
               "resolucao_md": "A infração grave começa **acima** de 20% de excesso e vai **até** 50% de excesso.\nLimite inferior — 20% acima de 80:\n80 · 1,20 = 96 km/h\nLimite superior — 50% acima de 80:\n80 · 1,50 = 120 km/h\nPortanto a velocidade deve estar entre 96 km/h e 120 km/h.",
@@ -2668,6 +3689,33 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Chame o preço original de P. Aumento de 25% → fator 1,25. Desconto de 25% → fator 0,75."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "preço final = P · 1,25 · 0,75",
+                    "= P · 0,9375"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O fator 0,9375 corresponde a 93,75% do preço original. A queda foi de:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − 93,75% = 6,25%"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Esse resultado tem uma explicação: o aumento de 25% foi calculado sobre o preço pequeno (o original) e o desconto de 25% foi calculado sobre o preço grande (o já aumentado). Por isso o desconto “pesa” mais."
+                }
+              ],
               "resolucao_md": "Chame o preço original de P. Aumento de 25% → fator 1,25. Desconto de 25% → fator 0,75.\npreço final = P · 1,25 · 0,75\n= P · 0,9375\nO fator 0,9375 corresponde a 93,75% do preço original. A queda foi de:\n100% − 93,75% = 6,25%\nEsse resultado tem uma explicação: o aumento de 25% foi calculado sobre o preço pequeno (o original) e o desconto de 25% foi calculado sobre o preço grande (o já aumentado). Por isso o desconto “pesa” mais.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2708,6 +3756,37 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Cuidado com a base de cada percentual — é aqui que a banca pega o candidato."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os 45% que **não** mudaram são calculados sobre os 1 200. Logo, mudaram:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − 45% = 55%",
+                    "0,55 · 1 200 = 660 jovens mudaram os hábitos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os 40% por motivo de saúde incidem **sobre os que mudaram** (660), e não sobre os 1 200:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,40 · 660 = 264 jovens"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem calculou 40% de 1 200 chegou a 480 e caiu na alternativa d)."
+                }
+              ],
               "resolucao_md": "Cuidado com a base de cada percentual — é aqui que a banca pega o candidato.\nOs 45% que **não** mudaram são calculados sobre os 1 200. Logo, mudaram:\n100% − 45% = 55%\n0,55 · 1 200 = 660 jovens mudaram os hábitos\nOs 40% por motivo de saúde incidem **sobre os que mudaram** (660), e não sobre os 1 200:\n0,40 · 660 = 264 jovens\nQuem calculou 40% de 1 200 chegou a 480 e caiu na alternativa d).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2725,7 +3804,7 @@
             "variação percentual"
           ],
           "termos_revisados": true,
-          "hash": "98d7732ca0963b69"
+          "hash": "1e0236e7bd4e296b"
         },
         {
           "codigo_curto": "M9-07",
@@ -2963,6 +4042,28 @@
               "numero": 1,
               "enunciado_md": "Calcule a média aritmética de: a) 12, 15, 18 e 19 b) 4,5; 7,0; 6,5",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** Soma: 12 + 15 + 18 + 19 = 64. São 4 valores:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "64 ÷ 4 = **16**"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Soma: 4,5 + 7,0 + 6,5 = 18. São 3 valores:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "18 ÷ 3 = **6,0**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** Soma: 12 + 15 + 18 + 19 = 64. São 4 valores:\n64 ÷ 4 = **16**\n**b)** Soma: 4,5 + 7,0 + 6,5 = 18. São 3 valores:\n18 ÷ 3 = **6,0**",
               "resposta_md": null
             },
@@ -2970,6 +4071,20 @@
               "numero": 2,
               "enunciado_md": "Calcule a média geométrica entre: a) 2 e 8 b) 3 e 27 c) 5 e 20",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** √(2 · 8) = √16 = **4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** √(3 · 27) = √81 = **9**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** √(5 · 20) = √100 = **10**"
+                }
+              ],
               "resolucao_md": "**a)** √(2 · 8) = √16 = **4**\n**b)** √(3 · 27) = √81 = **9**\n**c)** √(5 · 20) = √100 = **10**",
               "resposta_md": null
             },
@@ -2977,6 +4092,30 @@
               "numero": 3,
               "enunciado_md": "Em uma avaliação, o trabalho tem peso 2, a prova tem peso 5 e a participação tem peso 3. Um aluno obteve 9,0 no trabalho, 6,0 na prova e 8,0 na participação. Qual é sua média final?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico cada nota pelo peso:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "9,0 · 2 = 18 · 6,0 · 5 = 30 · 8,0 · 3 = 24"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Somo os produtos e a soma dos pesos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "18 + 30 + 24 = 72",
+                    "2 + 5 + 3 = 10",
+                    "72 ÷ 10 = 7,2"
+                  ]
+                }
+              ],
               "resolucao_md": "Multiplico cada nota pelo peso:\n9,0 · 2 = 18 · 6,0 · 5 = 30 · 8,0 · 3 = 24\nSomo os produtos e a soma dos pesos:\n18 + 30 + 24 = 72\n2 + 5 + 3 = 10\n72 ÷ 10 = 7,2",
               "resposta_md": "média final 7,2"
             },
@@ -2984,6 +4123,38 @@
               "numero": 4,
               "enunciado_md": "A média de 8 números é 12. Retirando-se o número 19 do conjunto, qual passa a ser a média dos 7 números restantes?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma dos 8 números:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "12 · 8 = 96"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Tirando o 19:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "96 − 19 = 77"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora são 7 números:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "77 ÷ 7 = 11"
+                  ]
+                }
+              ],
               "resolucao_md": "Soma dos 8 números:\n12 · 8 = 96\nTirando o 19:\n96 − 19 = 77\nAgora são 7 números:\n77 ÷ 7 = 11",
               "resposta_md": "média 11"
             },
@@ -2991,6 +4162,25 @@
               "numero": 5,
               "enunciado_md": "Em uma turma de 40 alunos, 25 tiraram média 6,0 e os demais tiraram média 8,0. Qual é a média da turma inteira?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os “demais” são 40 − 25 = 15 alunos. Trabalho com as **somas** de pontos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "25 · 6,0 = 150",
+                    "15 · 8,0 = 120",
+                    "150 + 120 = 270 pontos no total",
+                    "270 ÷ 40 = 6,75"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Note que não é 7,0 (a média das médias): o grupo maior puxa o resultado para o lado dele."
+                }
+              ],
               "resolucao_md": "Os “demais” são 40 − 25 = 15 alunos. Trabalho com as **somas** de pontos:\n25 · 6,0 = 150\n15 · 8,0 = 120\n150 + 120 = 270 pontos no total\n270 ÷ 40 = 6,75\nNote que não é 7,0 (a média das médias): o grupo maior puxa o resultado para o lado dele.",
               "resposta_md": "média 6,75"
             }
@@ -3030,6 +4220,38 @@
                   "texto_md": "9,0",
                   "correta": true,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma necessária para média 7,0 em 4 unidades:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "7,0 · 4 = 28 pontos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma já obtida nas três primeiras:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5,5 + 6,0 + 7,5 = 19 pontos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Falta:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "28 − 19 = 9,0"
+                  ]
                 }
               ],
               "resolucao_md": "Soma necessária para média 7,0 em 4 unidades:\n7,0 · 4 = 28 pontos\nSoma já obtida nas três primeiras:\n5,5 + 6,0 + 7,5 = 19 pontos\nFalta:\n28 − 19 = 9,0",
@@ -3072,6 +4294,29 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aqui cada valor se repete várias vezes, então usamos a **média ponderada**, em que o peso é o número de partidas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(0·2) + (1·3) + (2·3) + (3·1) + (4·1)",
+                    "= 0 + 3 + 6 + 3 + 4 = 16 gols"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Total de partidas: 2 + 3 + 3 + 1 + 1 = 10"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "16 ÷ 10 = 1,6 gol por partida"
+                  ]
+                }
+              ],
               "resolucao_md": "Aqui cada valor se repete várias vezes, então usamos a **média ponderada**, em que o peso é o número de partidas:\n(0·2) + (1·3) + (2·3) + (3·1) + (4·1)\n= 0 + 3 + 6 + 3 + 4 = 16 gols\nTotal de partidas: 2 + 3 + 3 + 1 + 1 = 10\n16 ÷ 10 = 1,6 gol por partida",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3112,6 +4357,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A média geométrica entre dois valores é a raiz quadrada do produto:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "M_G = √(1 000 000 · 4 000 000)",
+                    "= √(4 000 000 000 000)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Para facilitar, uso notação científica:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "= √(4 × 10^12)",
+                    "= √4 · √(10^12)",
+                    "= 2 · 10^6",
+                    "= 2 000 000"
+                  ]
+                }
+              ],
               "resolucao_md": "A média geométrica entre dois valores é a raiz quadrada do produto:\nM_G = √(1 000 000 · 4 000 000)\n= √(4 000 000 000 000)\nPara facilitar, uso notação científica:\n= √(4 × 10^12)\n= √4 · √(10^12)\n= 2 · 10^6\n= 2 000 000",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3126,7 +4397,7 @@
             "média ponderada exercícios"
           ],
           "termos_revisados": true,
-          "hash": "63f8977903846dfe"
+          "hash": "89c19e8b7ac55914"
         },
         {
           "codigo_curto": "M9-08",
@@ -3357,6 +4628,17 @@
               "numero": 1,
               "enunciado_md": "Calcule os juros simples de um capital de R$ 4 000,00 aplicado a 2% ao mês durante 9 meses.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "J = C · i · t",
+                    "J = 4 000 · 0,02 · 9",
+                    "J = 80 · 9",
+                    "J = 720"
+                  ]
+                }
+              ],
               "resolucao_md": "J = C · i · t\nJ = 4 000 · 0,02 · 9\nJ = 80 · 9\nJ = 720",
               "resposta_md": "R$ 720,00 de juros"
             },
@@ -3364,6 +4646,20 @@
               "numero": 2,
               "enunciado_md": "Qual é o montante de R$ 800,00 aplicados a juros simples de 1,5% ao mês durante 1 ano?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro ajusto o tempo: 1 ano = 12 meses (a taxa é mensal)."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "J = 800 · 0,015 · 12",
+                    "J = 12 · 12 = 144",
+                    "M = 800 + 144 = 944"
+                  ]
+                }
+              ],
               "resolucao_md": "Primeiro ajusto o tempo: 1 ano = 12 meses (a taxa é mensal).\nJ = 800 · 0,015 · 12\nJ = 12 · 12 = 144\nM = 800 + 144 = 944",
               "resposta_md": "montante de R$ 944,00"
             },
@@ -3371,6 +4667,17 @@
               "numero": 3,
               "enunciado_md": "Calcule o montante de R$ 5 000,00 aplicados a juros compostos de 10% ao ano durante 2 anos.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "M = C · (1 + i)^t",
+                    "M = 5 000 · (1,10)^2",
+                    "M = 5 000 · 1,21",
+                    "M = 6 050"
+                  ]
+                }
+              ],
               "resolucao_md": "M = C · (1 + i)^t\nM = 5 000 · (1,10)^2\nM = 5 000 · 1,21\nM = 6 050",
               "resposta_md": "montante de R$ 6 050,00"
             },
@@ -3378,6 +4685,17 @@
               "numero": 4,
               "enunciado_md": "Um capital de R$ 1 500,00 rendeu R$ 270,00 de juros simples em 6 meses. Qual foi a taxa mensal?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "270 = 1 500 · i · 6",
+                    "270 = 9 000 · i",
+                    "i = 270 ÷ 9 000",
+                    "i = 0,03 = 3% ao mês"
+                  ]
+                }
+              ],
               "resolucao_md": "270 = 1 500 · i · 6\n270 = 9 000 · i\ni = 270 ÷ 9 000\ni = 0,03 = 3% ao mês",
               "resposta_md": "3% ao mês"
             },
@@ -3385,6 +4703,29 @@
               "numero": 5,
               "enunciado_md": "Qual regime rende mais em 4 meses, para R$ 1 000,00 a 10% ao mês: simples ou composto? De quanto é a diferença? (Use 1,1⁴ = 1,4641)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Juros simples:**"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "J = 1 000 · 0,10 · 4 = 400 → M = 1 400,00"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Juros compostos:**"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "M = 1 000 · (1,1)^4 = 1 000 · 1,4641 = 1 464,10",
+                    "diferença = 1 464,10 − 1 400,00 = 64,10"
+                  ]
+                }
+              ],
               "resolucao_md": "**Juros simples:**\nJ = 1 000 · 0,10 · 4 = 400 → M = 1 400,00\n**Juros compostos:**\nM = 1 000 · (1,1)^4 = 1 000 · 1,4641 = 1 464,10\ndiferença = 1 464,10 − 1 400,00 = 64,10",
               "resposta_md": "o composto rende mais, com diferença de R$ 64,10"
             }
@@ -3424,6 +4765,33 @@
                   "texto_md": "R$ 2 890,00",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Regime composto, então cada mês a dívida é multiplicada por 1,15."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1º mês: 2 000 · 1,15 = 2 300,00",
+                    "2º mês: 2 300 · 1,15 = 2 645,00"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Pela fórmula dá no mesmo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "M = 2 000 · (1,15)^2 = 2 000 · 1,3225 = 2 645,00"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem marcou 2 300 respondeu apenas o primeiro mês; quem marcou 2 600 usou juros simples."
                 }
               ],
               "resolucao_md": "Regime composto, então cada mês a dívida é multiplicada por 1,15.\n1º mês: 2 000 · 1,15 = 2 300,00\n2º mês: 2 300 · 1,15 = 2 645,00\nPela fórmula dá no mesmo:\nM = 2 000 · (1,15)^2 = 2 000 · 1,3225 = 2 645,00\nQuem marcou 2 300 respondeu apenas o primeiro mês; quem marcou 2 600 usou juros simples.",
@@ -3466,6 +4834,31 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro descubro quanto foi de juros:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "J = M − C = 7 200 − 6 000 = 1 200"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora aplico a fórmula dos juros simples:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1 200 = 6 000 · i · 8",
+                    "1 200 = 48 000 · i",
+                    "i = 1 200 ÷ 48 000",
+                    "i = 0,025 = 2,5% ao mês"
+                  ]
+                }
+              ],
               "resolucao_md": "Primeiro descubro quanto foi de juros:\nJ = M − C = 7 200 − 6 000 = 1 200\nAgora aplico a fórmula dos juros simples:\n1 200 = 6 000 · i · 8\n1 200 = 48 000 · i\ni = 1 200 ÷ 48 000\ni = 0,025 = 2,5% ao mês",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -3506,6 +4899,27 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "M = C · (1 + i)^t",
+                    "8 640 = C · (1,2)^3",
+                    "8 640 = C · 1,728",
+                    "C = 8 640 ÷ 1,728"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Para facilitar, multiplico os dois números por 1000 e simplifico:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "C = 8 640 000 ÷ 1 728 = 5 000"
+                  ]
+                }
+              ],
               "resolucao_md": "M = C · (1 + i)^t\n8 640 = C · (1,2)^3\n8 640 = C · 1,728\nC = 8 640 ÷ 1,728\nPara facilitar, multiplico os dois números por 1000 e simplifico:\nC = 8 640 000 ÷ 1 728 = 5 000",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3522,7 +4936,7 @@
             "juros compostos montante"
           ],
           "termos_revisados": true,
-          "hash": "0ce8a84a85f0eb87"
+          "hash": "73777ed691157178"
         },
         {
           "codigo_curto": "M9-09",
@@ -3829,6 +5243,26 @@
               "numero": 1,
               "enunciado_md": "Calcule a razão entre: a) 45 e 15 b) 0,8 e 0,2 c) 2 horas e 30 minutos (atenção às unidades!)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 45/15 = **3**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 0,8/0,2 = 8/2 = **4**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** Primeiro igualo as unidades: 2 horas = 120 minutos."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "120/30 = **4**"
+                  ]
+                }
+              ],
               "resolucao_md": "**a)** 45/15 = **3**\n**b)** 0,8/0,2 = 8/2 = **4**\n**c)** Primeiro igualo as unidades: 2 horas = 120 minutos.\n120/30 = **4**",
               "resposta_md": null
             },
@@ -3836,6 +5270,20 @@
               "numero": 2,
               "enunciado_md": "Determine x: a) x/8 = 9/12 b) 5/x = 15/21 c) (x+1)/4 = 6/8",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 12x = 8 · 9 → 12x = 72 → **x = 6**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 15x = 5 · 21 → 15x = 105 → **x = 7**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 8(x + 1) = 4 · 6 → 8x + 8 = 24 → 8x = 16 → **x = 2**"
+                }
+              ],
               "resolucao_md": "**a)** 12x = 8 · 9 → 12x = 72 → **x = 6**\n**b)** 15x = 5 · 21 → 15x = 105 → **x = 7**\n**c)** 8(x + 1) = 4 · 6 → 8x + 8 = 24 → 8x = 16 → **x = 2**",
               "resposta_md": null
             },
@@ -3843,6 +5291,20 @@
               "numero": 3,
               "enunciado_md": "Um bloco de metal tem massa de 810 g e volume de 300 cm³. Qual é sua densidade?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "d = massa ÷ volume",
+                    "d = 810 ÷ 300",
+                    "d = 2,7 g/cm³"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*(É a densidade do alumínio.)*"
+                }
+              ],
               "resolucao_md": "d = massa ÷ volume\nd = 810 ÷ 300\nd = 2,7 g/cm³\n*(É a densidade do alumínio.)*",
               "resposta_md": "2,7 g/cm³"
             },
@@ -3850,6 +5312,25 @@
               "numero": 4,
               "enunciado_md": "Em um mapa de escala 1 : 500 000, duas cidades distam 6 cm. Qual é a distância real em quilômetros?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1/500 000 = 6/d",
+                    "d = 6 · 500 000 = 3 000 000 cm"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Convertendo (1 km = 100 000 cm):"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 000 000 ÷ 100 000 = 30 km"
+                  ]
+                }
+              ],
               "resolucao_md": "1/500 000 = 6/d\nd = 6 · 500 000 = 3 000 000 cm\nConvertendo (1 km = 100 000 cm):\n3 000 000 ÷ 100 000 = 30 km",
               "resposta_md": "30 km"
             },
@@ -3857,6 +5338,21 @@
               "numero": 5,
               "enunciado_md": "A razão entre o número de meninas e meninos de uma turma é 4 : 3. Se a turma tem 42 alunos, quantas meninas há?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Escrevo meninas = 4k e meninos = 3k:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4k + 3k = 42",
+                    "7k = 42",
+                    "k = 6",
+                    "meninas = 4 · 6 = 24"
+                  ]
+                }
+              ],
               "resolucao_md": "Escrevo meninas = 4k e meninos = 3k:\n4k + 3k = 42\n7k = 42\nk = 6\nmeninas = 4 · 6 = 24",
               "resposta_md": "24 meninas"
             }
@@ -3896,6 +5392,24 @@
                   "texto_md": "300",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A densidade é pedida em g/cm³, mas a massa está em kg. Converto primeiro:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4,5 kg = 4,5 · 1 000 = 4 500 g",
+                    "d = 4 500 ÷ 150",
+                    "d = 30 g/cm³"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem esqueceu de converter dividiu 4,5 por 150 e chegou a 0,03 — a alternativa a), que é justamente a armadilha."
                 }
               ],
               "resolucao_md": "A densidade é pedida em g/cm³, mas a massa está em kg. Converto primeiro:\n4,5 kg = 4,5 · 1 000 = 4 500 g\nd = 4 500 ÷ 150\nd = 30 g/cm³\nQuem esqueceu de converter dividiu 4,5 por 150 e chegou a 0,03 — a alternativa a), que é justamente a armadilha.",
@@ -3938,6 +5452,28 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Densidade demográfica é a razão entre população e área:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "d = 84 000 ÷ 350"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Simplificando: divido os dois por 10 → 8 400 ÷ 35. Divido por 5 → 1 680 ÷ 7."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1 680 ÷ 7 = 240 hab/km²"
+                  ]
+                }
+              ],
               "resolucao_md": "Densidade demográfica é a razão entre população e área:\nd = 84 000 ÷ 350\nSimplificando: divido os dois por 10 → 8 400 ÷ 35. Divido por 5 → 1 680 ÷ 7.\n1 680 ÷ 7 = 240 hab/km²",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -3978,6 +5514,34 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Uso o método das partes: os sócios recebem 2k e 7k."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2k + 7k = 27 000",
+                    "9k = 27 000",
+                    "k = 3 000"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O sócio que investiu menos é o da parte 2:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2k = 2 · 3 000 = 6 000"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: o outro recebe 7 · 3 000 = 21 000, e 6 000 + 21 000 = 27 000 ✔"
+                }
+              ],
               "resolucao_md": "Uso o método das partes: os sócios recebem 2k e 7k.\n2k + 7k = 27 000\n9k = 27 000\nk = 3 000\nO sócio que investiu menos é o da parte 2:\n2k = 2 · 3 000 = 6 000\nConferindo: o outro recebe 7 · 3 000 = 21 000, e 6 000 + 21 000 = 27 000 ✔",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3995,7 +5559,7 @@
             "densidade e velocidade média razão"
           ],
           "termos_revisados": true,
-          "hash": "69459a0ad1f690f2"
+          "hash": "e689cccafb1f33ad"
         },
         {
           "codigo_curto": "M9-10",
@@ -4334,6 +5898,21 @@
               "numero": 1,
               "enunciado_md": "Se 3 kg de um produto custam R$ 25,50, quanto custarão 7 kg?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mais quilos, mais caro → grandezas **diretamente** proporcionais."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3/7 = 25,50/x",
+                    "3x = 7 · 25,50",
+                    "3x = 178,50",
+                    "x = 59,50"
+                  ]
+                }
+              ],
               "resolucao_md": "Mais quilos, mais caro → grandezas **diretamente** proporcionais.\n3/7 = 25,50/x\n3x = 7 · 25,50\n3x = 178,50\nx = 59,50",
               "resposta_md": "R$ 59,50"
             },
@@ -4341,6 +5920,20 @@
               "numero": 2,
               "enunciado_md": "Com velocidade média de 60 km/h, um ônibus faz um trajeto em 4 horas. Quanto tempo levaria a 80 km/h?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mais velocidade, menos tempo → **inversamente** proporcionais. Por isso inverto:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "60 · 4 = 80 · t",
+                    "240 = 80t",
+                    "t = 3 horas"
+                  ]
+                }
+              ],
               "resolucao_md": "Mais velocidade, menos tempo → **inversamente** proporcionais. Por isso inverto:\n60 · 4 = 80 · t\n240 = 80t\nt = 3 horas",
               "resposta_md": "3 horas"
             },
@@ -4348,6 +5941,20 @@
               "numero": 3,
               "enunciado_md": "Doze pedreiros levantam um muro em 10 dias. Quantos dias levariam 8 pedreiros?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Menos pedreiros, mais dias → **inversa**:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "12 · 10 = 8 · x",
+                    "120 = 8x",
+                    "x = 15 dias"
+                  ]
+                }
+              ],
               "resolucao_md": "Menos pedreiros, mais dias → **inversa**:\n12 · 10 = 8 · x\n120 = 8x\nx = 15 dias",
               "resposta_md": "15 dias"
             },
@@ -4355,6 +5962,20 @@
               "numero": 4,
               "enunciado_md": "Cinco torneiras enchem um tanque em 12 horas. Em quanto tempo 4 torneiras iguais encheriam o mesmo tanque?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Menos torneiras, mais tempo → **inversa**:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5 · 12 = 4 · t",
+                    "60 = 4t",
+                    "t = 15 horas"
+                  ]
+                }
+              ],
               "resolucao_md": "Menos torneiras, mais tempo → **inversa**:\n5 · 12 = 4 · t\n60 = 4t\nt = 15 horas",
               "resposta_md": "15 horas"
             },
@@ -4362,6 +5983,21 @@
               "numero": 5,
               "enunciado_md": "Divida R$ 4 200,00 em partes diretamente proporcionais a 3, 5 e 6.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3k + 5k + 6k = 4 200",
+                    "14k = 4 200",
+                    "k = 300",
+                    "partes: 3·300 = 900 · 5·300 = 1 500 · 6·300 = 1 800"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 900 + 1 500 + 1 800 = 4 200 ✔"
+                }
+              ],
               "resolucao_md": "3k + 5k + 6k = 4 200\n14k = 4 200\nk = 300\npartes: 3·300 = 900 · 5·300 = 1 500 · 6·300 = 1 800\nConferindo: 900 + 1 500 + 1 800 = 4 200 ✔",
               "resposta_md": "R$ 900,00, R$ 1 500,00 e R$ 1 800,00"
             }
@@ -4401,6 +6037,37 @@
                   "texto_md": "6 horas",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mais água, mais tempo → relação **direta**."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "15 litros ———— 2 minutos",
+                    "1 800 litros ———— t minutos",
+                    "15/1 800 = 2/t",
+                    "15 · t = 1 800 · 2",
+                    "15t = 3 600",
+                    "t = 240 minutos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "A pergunta pede em horas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "240 ÷ 60 = 4 horas"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**Atenção:** quem parou em 240 e procurou esse número nas alternativas se perdeu. Sempre confira a unidade pedida."
                 }
               ],
               "resolucao_md": "Mais água, mais tempo → relação **direta**.\n15 litros ———— 2 minutos\n1 800 litros ———— t minutos\n15/1 800 = 2/t\n15 · t = 1 800 · 2\n15t = 3 600\nt = 240 minutos\nA pergunta pede em horas:\n240 ÷ 60 = 4 horas\n**Atenção:** quem parou em 240 e procurou esse número nas alternativas se perdeu. Sempre confira a unidade pedida.",
@@ -4443,6 +6110,34 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mais pessoas, menos dias → **inversamente** proporcionais. Logo o produto pessoas × dias é constante:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6 · 20 = x · 15",
+                    "120 = 15x",
+                    "x = 8 pessoas"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mas cuidado com o que a questão pede! Ela não quer o total, e sim **quantas a mais**:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8 − 6 = 2 pessoas"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem marcou 8 respondeu o total e caiu na alternativa e)."
+                }
+              ],
               "resolucao_md": "Mais pessoas, menos dias → **inversamente** proporcionais. Logo o produto pessoas × dias é constante:\n6 · 20 = x · 15\n120 = 15x\nx = 8 pessoas\nMas cuidado com o que a questão pede! Ela não quer o total, e sim **quantas a mais**:\n8 − 6 = 2 pessoas\nQuem marcou 8 respondeu o total e caiu na alternativa e).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -4483,6 +6178,44 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Inversamente proporcional a 2, 3 e 6 → diretamente proporcional a 1/2, 1/3 e 1/6."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1/2)k + (1/3)k + (1/6)k = 9 900"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "MMC(2, 3, 6) = 6:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(3/6)k + (2/6)k + (1/6)k = 9 900",
+                    "(6/6)k = 9 900",
+                    "k = 9 900"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O amigo que faltou 6 vezes recebe a parte 1/6:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1/6) · 9 900 = 1 650"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Faz sentido: quem mais faltou recebeu a menor parte."
+                }
+              ],
               "resolucao_md": "Inversamente proporcional a 2, 3 e 6 → diretamente proporcional a 1/2, 1/3 e 1/6.\n(1/2)k + (1/3)k + (1/6)k = 9 900\nMMC(2, 3, 6) = 6:\n(3/6)k + (2/6)k + (1/6)k = 9 900\n(6/6)k = 9 900\nk = 9 900\nO amigo que faltou 6 vezes recebe a parte 1/6:\n(1/6) · 9 900 = 1 650\nFaz sentido: quem mais faltou recebeu a menor parte.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -4499,7 +6232,7 @@
             "divisão em partes proporcionais"
           ],
           "termos_revisados": true,
-          "hash": "0157da8fab5c8b72"
+          "hash": "3ccdd3491daaeea1"
         }
       ]
     }
@@ -4542,6 +6275,16 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "√81 = 9 → racional. 0,4444… é dízima periódica (= 4/9) → racional. 7/11 já é fração de inteiros → racional. 3,25 é decimal exato → racional."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Resta √24. Como 16 < 24 < 25, temos 4 < √24 < 5: a raiz não é exata, logo o número é irracional."
+          }
+        ],
         "resolucao_md": "√81 = 9 → racional. 0,4444… é dízima periódica (= 4/9) → racional. 7/11 já é fração de inteiros → racional. 3,25 é decimal exato → racional.\nResta √24. Como 16 < 24 < 25, temos 4 < √24 < 5: a raiz não é exata, logo o número é irracional.",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4580,6 +6323,32 @@
             "texto_md": "5/18",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Dízima composta (o 2 não se repete; só o 5 repete). Uso o método do x:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "x = 0,2555…",
+              "10x = 2,555…",
+              "100x = 25,555…"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Subtraio as duas últimas linhas para cancelar a cauda infinita:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "100x − 10x = 25,555… − 2,555…",
+              "90x = 23",
+              "x = 23/90"
+            ]
           }
         ],
         "resolucao_md": "Dízima composta (o 2 não se repete; só o 5 repete). Uso o método do x:\nx = 0,2555…\n10x = 2,555…\n100x = 25,555…\nSubtraio as duas últimas linhas para cancelar a cauda infinita:\n100x − 10x = 25,555… − 2,555…\n90x = 23\nx = 23/90",
@@ -4622,6 +6391,38 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Primeira parcela — base negativa com expoente ímpar:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(−2)^3 = (−2)·(−2)·(−2) = −8"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Segunda parcela — mesma base, produto, soma dos expoentes:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2^−2 · 2^4 = 2^−2+4 = 2^2 = 4"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Somando:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "−8 + 4 = −4"
+            ]
+          }
+        ],
         "resolucao_md": "Primeira parcela — base negativa com expoente ímpar:\n(−2)^3 = (−2)·(−2)·(−2) = −8\nSegunda parcela — mesma base, produto, soma dos expoentes:\n2^−2 · 2^4 = 2^−2+4 = 2^2 = 4\nSomando:\n−8 + 4 = −4",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4660,6 +6461,30 @@
             "texto_md": "11√5",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Nunca se soma ou subtrai radicando. Simplifico cada raiz primeiro:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "√180 = √(36 · 5) = 6√5",
+              "√45 = √(9 · 5) = 3√5",
+              "√20 = √(4 · 5) = 2√5"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Agora todos têm o mesmo radicando:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "6√5 − 3√5 + 2√5 = (6 − 3 + 2)√5 = 5√5"
+            ]
           }
         ],
         "resolucao_md": "Nunca se soma ou subtrai radicando. Simplifico cada raiz primeiro:\n√180 = √(36 · 5) = 6√5\n√45 = √(9 · 5) = 3√5\n√20 = √(4 · 5) = 2√5\nAgora todos têm o mesmo radicando:\n6√5 − 3√5 + 2√5 = (6 − 3 + 2)√5 = 5√5",
@@ -4702,6 +6527,26 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "O primeiro algarismo diferente de zero é o 4, então a parte numérica é 4,5."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Contando quantas casas a vírgula anda para a direita em 0,000 000 045: são **8**."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "0,000000045 = 4,5 × 10^−8 g"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A alternativa a) vale o mesmo número, mas **não** está em notação científica, pois 45 não está entre 1 e 10."
+          }
+        ],
         "resolucao_md": "O primeiro algarismo diferente de zero é o 4, então a parte numérica é 4,5.\nContando quantas casas a vírgula anda para a direita em 0,000 000 045: são **8**.\n0,000000045 = 4,5 × 10^−8 g\nA alternativa a) vale o mesmo número, mas **não** está em notação científica, pois 45 não está entre 1 e 10.",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4740,6 +6585,25 @@
             "texto_md": "R$ 300,00",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Uso os fatores multiplicativos, um de cada vez:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "aumento de 20% → fator 1,20",
+              "250 · 1,20 = 300",
+              "desconto de 10% sobre o novo preço → fator 0,90",
+              "300 · 0,90 = 270"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem somou “+20% −10% = +10%” chegou a 275 e errou: os percentuais incidem sobre bases diferentes."
           }
         ],
         "resolucao_md": "Uso os fatores multiplicativos, um de cada vez:\naumento de 20% → fator 1,20\n250 · 1,20 = 300\ndesconto de 10% sobre o novo preço → fator 0,90\n300 · 0,90 = 270\nQuem somou “+20% −10% = +10%” chegou a 275 e errou: os percentuais incidem sobre bases diferentes.",
@@ -4782,6 +6646,25 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Não se faz média de médias. Trabalho com as **somas de pontos**:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "20 · 6,5 = 130",
+              "5 · 8,0 = 40",
+              "130 + 40 = 170 pontos no total",
+              "170 ÷ 25 = 6,8"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem fez (6,5 + 8,0) ÷ 2 = 7,25 caiu na alternativa d)."
+          }
+        ],
         "resolucao_md": "Não se faz média de médias. Trabalho com as **somas de pontos**:\n20 · 6,5 = 130\n5 · 8,0 = 40\n130 + 40 = 170 pontos no total\n170 ÷ 25 = 6,8\nQuem fez (6,5 + 8,0) ÷ 2 = 7,25 caiu na alternativa d).",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -4820,6 +6703,33 @@
             "texto_md": "R$ 1 500,00",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Juros compostos: cada mês a dívida é multiplicada pelo fator 1,10."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "1º mês: 1 200 · 1,10 = 1 320,00",
+              "2º mês: 1 320 · 1,10 = 1 452,00"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Pela fórmula:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "M = 1 200 · (1,1)^2 = 1 200 · 1,21 = 1 452,00"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem usou juros simples obteve 1 440 (alternativa b)."
           }
         ],
         "resolucao_md": "Juros compostos: cada mês a dívida é multiplicada pelo fator 1,10.\n1º mês: 1 200 · 1,10 = 1 320,00\n2º mês: 1 320 · 1,10 = 1 452,00\nPela fórmula:\nM = 1 200 · (1,1)^2 = 1 200 · 1,21 = 1 452,00\nQuem usou juros simples obteve 1 440 (alternativa b).",
@@ -4862,6 +6772,21 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "A densidade é pedida em g/cm³, mas a massa está em quilogramas. Converto:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "1,2 kg = 1,2 · 1 000 = 1 200 g",
+              "d = massa ÷ volume",
+              "d = 1 200 ÷ 400",
+              "d = 3 g/cm³"
+            ]
+          }
+        ],
         "resolucao_md": "A densidade é pedida em g/cm³, mas a massa está em quilogramas. Converto:\n1,2 kg = 1,2 · 1 000 = 1 200 g\nd = massa ÷ volume\nd = 1 200 ÷ 400\nd = 3 g/cm³",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4900,6 +6825,36 @@
             "texto_md": "3 000",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Regra de três composta. Analiso cada grandeza em relação às peças:"
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "mais máquinas → mais peças (**direta**); mais horas por dia → mais peças (**direta**); mais dias → mais peças (**direta**)."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "600/x = (4/6) · (5/8) · (3/5)"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Simplificando o lado direito, passo a passo:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(4/6) · (5/8) = 20/48 = 5/12",
+              "(5/12) · (3/5) = 15/60 = 1/4",
+              "600/x = 1/4",
+              "1 · x = 600 · 4",
+              "x = 2 400 peças"
+            ]
           }
         ],
         "resolucao_md": "Regra de três composta. Analiso cada grandeza em relação às peças:\nmais máquinas → mais peças (**direta**); mais horas por dia → mais peças (**direta**); mais dias → mais peças (**direta**).\n600/x = (4/6) · (5/8) · (3/5)\nSimplificando o lado direito, passo a passo:\n(4/6) · (5/8) = 20/48 = 5/12\n(5/12) · (3/5) = 15/60 = 1/4\n600/x = 1/4\n1 · x = 600 · 4\nx = 2 400 peças",
@@ -4942,6 +6897,26 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "1/250 000 = 12/d",
+              "d = 12 · 250 000",
+              "d = 3 000 000 cm"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Convertendo, lembrando que 1 km = 100 000 cm:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3 000 000 ÷ 100 000 = 30 km"
+            ]
+          }
+        ],
         "resolucao_md": "1/250 000 = 12/d\nd = 12 · 250 000\nd = 3 000 000 cm\nConvertendo, lembrando que 1 km = 100 000 cm:\n3 000 000 ÷ 100 000 = 30 km",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -4980,6 +6955,25 @@
             "texto_md": "R$ 425,00",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Cuidado: o valor conhecido é o **final**. Somar 15% a 340 daria errado."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "preço antigo · 0,85 = 340",
+              "preço antigo = 340 ÷ 0,85",
+              "= 34 000 ÷ 85",
+              "= 400"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo: 15% de 400 = 60, e 400 − 60 = 340 ✔"
           }
         ],
         "resolucao_md": "Cuidado: o valor conhecido é o **final**. Somar 15% a 340 daria errado.\npreço antigo · 0,85 = 340\npreço antigo = 340 ÷ 0,85\n= 34 000 ÷ 85\n= 400\nConferindo: 15% de 400 = 60, e 400 − 60 = 340 ✔",
@@ -5022,6 +7016,23 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Média ponderada — multiplico cada nota pelo peso:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "7,0 · 4 = 28",
+              "5,0 · 3 = 15",
+              "9,0 · 3 = 27",
+              "soma dos produtos = 28 + 15 + 27 = 70",
+              "soma dos pesos = 4 + 3 + 3 = 10",
+              "70 ÷ 10 = 7,0"
+            ]
+          }
+        ],
         "resolucao_md": "Média ponderada — multiplico cada nota pelo peso:\n7,0 · 4 = 28\n5,0 · 3 = 15\n9,0 · 3 = 27\nsoma dos produtos = 28 + 15 + 27 = 70\nsoma dos pesos = 4 + 3 + 3 = 10\n70 ÷ 10 = 7,0",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -5060,6 +7071,30 @@
             "texto_md": "1,2 × 10^−10",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Multiplico as partes numéricas e somo os expoentes:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3 · 4 = 12",
+              "10^5 · 10^−2 = 10^5+(−2) = 10^3",
+              "= 12 × 10^3"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Como 12 não está entre 1 e 10, faço o ajuste final (a vírgula anda uma casa para a esquerda e o expoente aumenta 1):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "12 × 10^3 = 1,2 × 10^4"
+            ]
           }
         ],
         "resolucao_md": "Multiplico as partes numéricas e somo os expoentes:\n3 · 4 = 12\n10^5 · 10^−2 = 10^5+(−2) = 10^3\n= 12 × 10^3\nComo 12 não está entre 1 e 10, faço o ajuste final (a vírgula anda uma casa para a esquerda e o expoente aumenta 1):\n12 × 10^3 = 1,2 × 10^4",
@@ -5102,6 +7137,45 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Inversamente proporcional a 2, 3 e 4 significa diretamente proporcional a 1/2, 1/3 e 1/4:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(1/2)k + (1/3)k + (1/4)k = 3 900"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "MMC(2, 3, 4) = 12:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(6/12)k + (4/12)k + (3/12)k = 3 900",
+              "(13/12)k = 3 900",
+              "k = 3 900 · (12/13)",
+              "k = 300 · 12 = 3 600"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A **maior** parte é a de quem faltou menos (2 faltas), ou seja, a fração 1/2:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(1/2) · 3 600 = 1 800"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "*Conferindo: 1 800 + 1 200 + 900 = 3 900 ✔*"
+          }
+        ],
         "resolucao_md": "Inversamente proporcional a 2, 3 e 4 significa diretamente proporcional a 1/2, 1/3 e 1/4:\n(1/2)k + (1/3)k + (1/4)k = 3 900\nMMC(2, 3, 4) = 12:\n(6/12)k + (4/12)k + (3/12)k = 3 900\n(13/12)k = 3 900\nk = 3 900 · (12/13)\nk = 300 · 12 = 3 600\nA **maior** parte é a de quem faltou menos (2 faltas), ou seja, a fração 1/2:\n(1/2) · 3 600 = 1 800\n*Conferindo: 1 800 + 1 200 + 900 = 3 900 ✔*",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -5140,6 +7214,24 @@
             "texto_md": "240",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "0,17 · 1 200"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Um caminho mental: 1% de 1 200 é 12, então 17% é 17 · 12."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "17 · 12 = 204 jovens"
+            ]
           }
         ],
         "resolucao_md": "0,17 · 1 200\nUm caminho mental: 1% de 1 200 é 12, então 17% é 17 · 12.\n17 · 12 = 204 jovens",
@@ -5182,6 +7274,34 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Em um quadrado, área = lado^2:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "ℓ^2 = 128",
+              "ℓ = √128"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Procuro o maior quadrado perfeito que divide 128. Como 128 = 64 · 2:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "ℓ = √64 · √2",
+              "ℓ = 8√2 metros"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo: 8√2 ≈ 8 · 1,41 = 11,3 e 11,3^2 ≈ 128 ✔"
+          }
+        ],
         "resolucao_md": "Em um quadrado, área = lado^2:\nℓ^2 = 128\nℓ = √128\nProcuro o maior quadrado perfeito que divide 128. Como 128 = 64 · 2:\nℓ = √64 · √2\nℓ = 8√2 metros\nConferindo: 8√2 ≈ 8 · 1,41 = 11,3 e 11,3^2 ≈ 128 ✔",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -5220,6 +7340,37 @@
             "texto_md": "−3,5 e 5,5",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Os pontos de encontro ficam a uma distância igual ao raio, um para cada lado do centro."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Estimo o raio:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "16 < 20 < 25 → 4 < √20 < 5"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Como 20 está mais perto de 16, √20 ≈ 4,5. (De fato, √20 = 2√5 ≈ 4,47.)"
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Andando 4,5 para cada lado a partir de −1:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "à esquerda: −1 − 4,5 = −5,5",
+              "à direita: −1 + 4,5 = 3,5"
+            ]
           }
         ],
         "resolucao_md": "Os pontos de encontro ficam a uma distância igual ao raio, um para cada lado do centro.\nEstimo o raio:\n16 < 20 < 25 → 4 < √20 < 5\nComo 20 está mais perto de 16, √20 ≈ 4,5. (De fato, √20 = 2√5 ≈ 4,47.)\nAndando 4,5 para cada lado a partir de −1:\nà esquerda: −1 − 4,5 = −5,5\nà direita: −1 + 4,5 = 3,5",
@@ -5262,6 +7413,31 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "J = C · i · t",
+              "J = 3 000 · 0,015 · 10",
+              "J = 45 · 10",
+              "J = 450"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A pergunta pede o **montante**, não os juros:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "M = C + J = 3 000 + 450 = 3 450"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem parou nos juros e marcou algo próximo de 450 leu a pergunta pela metade."
+          }
+        ],
         "resolucao_md": "J = C · i · t\nJ = 3 000 · 0,015 · 10\nJ = 45 · 10\nJ = 450\nA pergunta pede o **montante**, não os juros:\nM = C + J = 3 000 + 450 = 3 450\nQuem parou nos juros e marcou algo próximo de 450 leu a pergunta pela metade.",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -5300,6 +7476,58 @@
             "texto_md": "R$ 3 000,00",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Chamo o salário de **S** e avanço por etapas."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Depois do aluguel (1/3 de S), restou:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "S − (1/3)S = (2/3)S"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "A alimentação consumiu 2/5 **do que restou**, e não do salário:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(2/5) · (2/3)S = (4/15)S"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "O que sobrou é o que restou menos a alimentação. MMC(3, 15) = 15:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(2/3)S − (4/15)S = (10/15)S − (4/15)S = (6/15)S = (2/5)S"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "E esse valor é R$ 800,00:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(2/5) · S = 800",
+              "S = 800 · (5/2)",
+              "S = 4 000/2 = 2 000"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Conferindo: 1/3 de 2 000 ≈ 666,67 de aluguel; restaram 1 333,33; a alimentação levou 2/5 de 1 333,33 = 533,33; sobraram 800,00 ✔"
           }
         ],
         "resolucao_md": "Chamo o salário de **S** e avanço por etapas.\nDepois do aluguel (1/3 de S), restou:\nS − (1/3)S = (2/3)S\nA alimentação consumiu 2/5 **do que restou**, e não do salário:\n(2/5) · (2/3)S = (4/15)S\nO que sobrou é o que restou menos a alimentação. MMC(3, 15) = 15:\n(2/3)S − (4/15)S = (10/15)S − (4/15)S = (6/15)S = (2/5)S\nE esse valor é R$ 800,00:\n(2/5) · S = 800\nS = 800 · (5/2)\nS = 4 000/2 = 2 000\nConferindo: 1/3 de 2 000 ≈ 666,67 de aluguel; restaram 1 333,33; a alimentação levou 2/5 de 1 333,33 = 533,33; sobraram 800,00 ✔",

@@ -169,6 +169,14 @@
               "numero": 1,
               "enunciado_md": "Uma pessoa tem 4 camisas, 3 calças e 2 pares de sapatos. De quantas maneiras ela pode se vestir?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 · 3 · 2 = 24 maneiras"
+                  ]
+                }
+              ],
               "resolucao_md": "4 · 3 · 2 = 24 maneiras",
               "resposta_md": "24"
             },
@@ -176,6 +184,14 @@
               "numero": 2,
               "enunciado_md": "Quantos números de 3 algarismos podem ser formados com os algarismos 1, 2, 3, 4 e 5, se a repetição for permitida?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5 · 5 · 5 = 5^3 = 125 números"
+                  ]
+                }
+              ],
               "resolucao_md": "5 · 5 · 5 = 5^3 = 125 números",
               "resposta_md": "125"
             },
@@ -183,6 +199,15 @@
               "numero": 3,
               "enunciado_md": "Uma senha é formada por 2 letras (do alfabeto de 26 letras) seguidas de 3 algarismos, com repetição permitida. Quantas senhas existem?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "26 · 26 · 10 · 10 · 10",
+                    "= 676 · 1 000 = 676 000 senhas"
+                  ]
+                }
+              ],
               "resolucao_md": "26 · 26 · 10 · 10 · 10\n= 676 · 1 000 = 676 000 senhas",
               "resposta_md": "676 000"
             },
@@ -190,6 +215,14 @@
               "numero": 4,
               "enunciado_md": "Para ir de A a B há 4 caminhos; de B a C há 3 caminhos. De quantas maneiras se vai de A a C passando por B?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 · 3 = 12 maneiras"
+                  ]
+                }
+              ],
               "resolucao_md": "4 · 3 = 12 maneiras",
               "resposta_md": "12"
             },
@@ -197,6 +230,14 @@
               "numero": 5,
               "enunciado_md": "Um código é formado por 5 posições, cada uma podendo ser 0 ou 1. Quantos códigos diferentes existem?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2^5 = 32 códigos"
+                  ]
+                }
+              ],
               "resolucao_md": "2^5 = 32 códigos",
               "resposta_md": "32"
             }
@@ -236,6 +277,20 @@
                   "texto_md": "1 152",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Três posições de letra, com 4 letras disponíveis, e duas de algarismo, com 3 algarismos disponíveis:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 · 4 · 4 · 3 · 3",
+                    "4^3 = 64 e 3^2 = 9",
+                    "64 · 9 = 576"
+                  ]
                 }
               ],
               "resolucao_md": "Três posições de letra, com 4 letras disponíveis, e duas de algarismo, com 3 algarismos disponíveis:\n4 · 4 · 4 · 3 · 3\n4^3 = 64 e 3^2 = 9\n64 · 9 = 576",
@@ -278,6 +333,22 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "São três etapas sucessivas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 · 5 · 3 = 60 sanduíches"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem somou (4 + 5 + 3 = 12) respondeu quantos **itens** existem, não quantas combinações."
+                }
+              ],
               "resolucao_md": "São três etapas sucessivas:\n4 · 5 · 3 = 60 sanduíches\nQuem somou (4 + 5 + 3 = 12) respondeu quantos **itens** existem, não quantas combinações.",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -318,6 +389,16 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 · 3 · 4 · 4 · 4",
+                    "3^2 = 9 e 4^3 = 64",
+                    "9 · 64 = 576"
+                  ]
+                }
+              ],
               "resolucao_md": "3 · 3 · 4 · 4 · 4\n3^2 = 9 e 4^3 = 64\n9 · 64 = 576",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -337,7 +418,7 @@
             "diagrama de árvore contagem"
           ],
           "termos_revisados": true,
-          "hash": "4f32e958f5bc4757"
+          "hash": "3555138b8583fcdf"
         },
         {
           "codigo_curto": "M9-42",
@@ -545,6 +626,14 @@
               "numero": 1,
               "enunciado_md": "Quantos números de 3 algarismos distintos podem ser formados com 1, 2, 3, 4, 5 e 6?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6 · 5 · 4 = 120 números"
+                  ]
+                }
+              ],
               "resolucao_md": "6 · 5 · 4 = 120 números",
               "resposta_md": "120"
             },
@@ -552,6 +641,18 @@
               "numero": 2,
               "enunciado_md": "Quantos números de 4 algarismos distintos existem usando 0, 1, 2, 3, 4 e 5, sabendo que o primeiro algarismo não pode ser 0?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Começo pela posição restrita (a primeira), onde o 0 não pode entrar:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5 · 5 · 4 · 3 = 300 números"
+                  ]
+                }
+              ],
               "resolucao_md": "Começo pela posição restrita (a primeira), onde o 0 não pode entrar:\n5 · 5 · 4 · 3 = 300 números",
               "resposta_md": "300"
             },
@@ -559,6 +660,18 @@
               "numero": 3,
               "enunciado_md": "Quantos números ímpares de 3 algarismos distintos podem ser formados com 1, 2, 3, 4 e 5?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Para ser ímpar, a última posição deve ser 1, 3 ou 5 → 3 opções. Depois sobram 4 e 3:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 · 4 · 3 = 36 números"
+                  ]
+                }
+              ],
               "resolucao_md": "Para ser ímpar, a última posição deve ser 1, 3 ou 5 → 3 opções. Depois sobram 4 e 3:\n3 · 4 · 3 = 36 números",
               "resposta_md": "36"
             },
@@ -566,6 +679,16 @@
               "numero": 4,
               "enunciado_md": "Uma pessoa tem 5 camisas (uma delas azul) e 4 calças (uma delas azul). De quantas maneiras ela pode se vestir usando pelo menos uma peça azul?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "total: 5 · 4 = 20",
+                    "sem azul: 4 · 3 = 12",
+                    "com pelo menos uma azul: 20 − 12 = 8"
+                  ]
+                }
+              ],
               "resolucao_md": "total: 5 · 4 = 20\nsem azul: 4 · 3 = 12\ncom pelo menos uma azul: 20 − 12 = 8",
               "resposta_md": "8 maneiras"
             },
@@ -573,6 +696,14 @@
               "numero": 5,
               "enunciado_md": "De quantas maneiras 4 pessoas podem sentar-se em 4 cadeiras enfileiradas?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 · 3 · 2 · 1 = 24 maneiras"
+                  ]
+                }
+              ],
               "resolucao_md": "4 · 3 · 2 · 1 = 24 maneiras",
               "resposta_md": "24"
             }
@@ -612,6 +743,43 @@
                   "texto_md": "18",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Total sem restrição:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 · 3 · 2 = 18 maneiras"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Agora os casos sem **nenhuma** peça amarela:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "blusas: 3 − 1 = 2 · saias: 3 − 1 = 2 · bolsas: 2 − 1 = 1",
+                    "2 · 2 · 1 = 4 maneiras sem amarelo"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Subtraindo:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "18 − 4 = 14"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem contou diretamente “as amarelas” chegou a 4 e caiu na alternativa a)."
                 }
               ],
               "resolucao_md": "Total sem restrição:\n3 · 3 · 2 = 18 maneiras\nAgora os casos sem **nenhuma** peça amarela:\nblusas: 3 − 1 = 2 · saias: 3 − 1 = 2 · bolsas: 2 − 1 = 1\n2 · 2 · 1 = 4 maneiras sem amarelo\nSubtraindo:\n18 − 4 = 14\nQuem contou diretamente “as amarelas” chegou a 4 e caiu na alternativa a).",
@@ -654,6 +822,23 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como os algarismos são distintos, as opções diminuem a cada posição:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "7 · 6 · 5 · 4",
+                    "= 42 · 20 = 840"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem permitiu repetição chegou a 7^4 = 2 401 (alternativa e)."
+                }
+              ],
               "resolucao_md": "Como os algarismos são distintos, as opções diminuem a cada posição:\n7 · 6 · 5 · 4\n= 42 · 20 = 840\nQuem permitiu repetição chegou a 7^4 = 2 401 (alternativa e).",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -694,6 +879,21 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Começo pela restrição: o primeiro algarismo não pode ser 0, então há 5 opções."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1ª posição: 5",
+                    "2ª posição: 5 (o 0 volta a valer, mas um algarismo já foi usado)",
+                    "3ª posição: 4",
+                    "5 · 5 · 4 = 100"
+                  ]
+                }
+              ],
               "resolucao_md": "Começo pela restrição: o primeiro algarismo não pode ser 0, então há 5 opções.\n1ª posição: 5\n2ª posição: 5 (o 0 volta a valer, mas um algarismo já foi usado)\n3ª posição: 4\n5 · 5 · 4 = 100",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -708,7 +908,7 @@
             "contagem com algarismos distintos"
           ],
           "termos_revisados": true,
-          "hash": "802da37e6dfe6656"
+          "hash": "b086cbae59ab4c40"
         },
         {
           "codigo_curto": "M9-43",
@@ -913,6 +1113,24 @@
               "numero": 1,
               "enunciado_md": "Calcule: a) 6! b) 8!/6! c) 0! + 1! d) 7!/(5!·2!)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** 6! = **720**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** 8!/6! = 8 · 7 = **56**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** 1 + 1 = **2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** 7!/(120 · 2) = 5 040/240 = **21**"
+                }
+              ],
               "resolucao_md": "**a)** 6! = **720**\n**b)** 8!/6! = 8 · 7 = **56**\n**c)** 1 + 1 = **2**\n**d)** 7!/(120 · 2) = 5 040/240 = **21**",
               "resposta_md": null
             },
@@ -920,6 +1138,20 @@
               "numero": 2,
               "enunciado_md": "Quantos anagramas têm as palavras: a) LIVRO b) CASA c) ARARA?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** LIVRO tem 5 letras distintas → 5! = **120**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** CASA tem 4 letras, com A repetido 2 vezes → 4!/2! = 24/2 = **12**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** ARARA tem 5 letras, com A 3 vezes e R 2 vezes → 5!/(3!·2!) = 120/12 = **10**"
+                }
+              ],
               "resolucao_md": "**a)** LIVRO tem 5 letras distintas → 5! = **120**\n**b)** CASA tem 4 letras, com A repetido 2 vezes → 4!/2! = 24/2 = **12**\n**c)** ARARA tem 5 letras, com A 3 vezes e R 2 vezes → 5!/(3!·2!) = 120/12 = **10**",
               "resposta_md": null
             },
@@ -927,6 +1159,14 @@
               "numero": 3,
               "enunciado_md": "De quantas maneiras 6 pessoas podem formar uma fila?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "6! = 720 maneiras"
+                  ]
+                }
+              ],
               "resolucao_md": "6! = 720 maneiras",
               "resposta_md": "720"
             },
@@ -934,6 +1174,20 @@
               "numero": 4,
               "enunciado_md": "Calcule: a) C(6, 2) b) C(8, 3) c) C(5, 5)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** (6 · 5)/2 = **15**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** (8 · 7 · 6)/(3 · 2 · 1) = 336/6 = **56**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** C(5, 5) = **1** (só há um jeito de escolher todos)"
+                }
+              ],
               "resolucao_md": "**a)** (6 · 5)/2 = **15**\n**b)** (8 · 7 · 6)/(3 · 2 · 1) = 336/6 = **56**\n**c)** C(5, 5) = **1** (só há um jeito de escolher todos)",
               "resposta_md": null
             },
@@ -941,6 +1195,15 @@
               "numero": 5,
               "enunciado_md": "Em uma turma de 12 alunos, quantas comissões de 3 alunos podem ser formadas?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "C(12, 3) = (12 · 11 · 10)/(3 · 2 · 1)",
+                    "= 1 320/6 = 220 comissões"
+                  ]
+                }
+              ],
               "resolucao_md": "C(12, 3) = (12 · 11 · 10)/(3 · 2 · 1)\n= 1 320/6 = 220 comissões",
               "resposta_md": "220"
             }
@@ -980,6 +1243,24 @@
                   "texto_md": "720",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A palavra tem 6 letras, com **A** repetido 3 vezes e **N** repetido 2 vezes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 6!/(3! · 2!)",
+                    "= 720/(6 · 2)",
+                    "= 720/12 = 60"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem esqueceu de dividir pelas repetições respondeu 720 (alternativa e)."
                 }
               ],
               "resolucao_md": "A palavra tem 6 letras, com **A** repetido 3 vezes e **N** repetido 2 vezes:\nP = 6!/(3! · 2!)\n= 720/(6 · 2)\n= 720/12 = 60\nQuem esqueceu de dividir pelas repetições respondeu 720 (alternativa e).",
@@ -1022,6 +1303,23 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Cada jogo envolve **dois** times, e a ordem não importa (A contra B é o mesmo jogo que B contra A). Logo é combinação:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "C(8, 2) = (8 · 7)/2",
+                    "= 56/2 = 28 jogos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem não dividiu por 2 respondeu 56 (alternativa d)."
+                }
+              ],
               "resolucao_md": "Cada jogo envolve **dois** times, e a ordem não importa (A contra B é o mesmo jogo que B contra A). Logo é combinação:\nC(8, 2) = (8 · 7)/2\n= 56/2 = 28 jogos\nQuem não dividiu por 2 respondeu 56 (alternativa d).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1062,6 +1360,24 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A ordem não importa, então é combinação:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "C(7, 3) = 7!/(3! · 4!)",
+                    "= (7 · 6 · 5)/(3 · 2 · 1)",
+                    "= 210/6 = 35 comissões"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem usou arranjo (7 · 6 · 5 = 210) considerou a ordem e caiu na alternativa e)."
+                }
+              ],
               "resolucao_md": "A ordem não importa, então é combinação:\nC(7, 3) = 7!/(3! · 4!)\n= (7 · 6 · 5)/(3 · 2 · 1)\n= 210/6 = 35 comissões\nQuem usou arranjo (7 · 6 · 5 = 210) considerou a ordem e caiu na alternativa e).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1076,7 +1392,7 @@
             "combinação simples exercícios"
           ],
           "termos_revisados": true,
-          "hash": "98259d0d20c1cecc"
+          "hash": "0f04760c8d340924"
         },
         {
           "codigo_curto": "M9-44",
@@ -1256,6 +1572,20 @@
               "numero": 1,
               "enunciado_md": "Ao lançar um dado, qual é a probabilidade de sair: a) um número par b) um número primo c) um número menor que 3?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** pares {2, 4, 6} → 3/6 = **1/2**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** primos {2, 3, 5} → 3/6 = **1/2** (lembre: 1 não é primo)"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** menores que 3 {1, 2} → 2/6 = **1/3**"
+                }
+              ],
               "resolucao_md": "**a)** pares {2, 4, 6} → 3/6 = **1/2**\n**b)** primos {2, 3, 5} → 3/6 = **1/2** (lembre: 1 não é primo)\n**c)** menores que 3 {1, 2} → 2/6 = **1/3**",
               "resposta_md": null
             },
@@ -1263,6 +1593,15 @@
               "numero": 2,
               "enunciado_md": "Em uma urna há 5 bolas vermelhas, 3 azuis e 2 brancas. Retirando uma bola ao acaso, qual é a probabilidade de ela ser azul?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "total de bolas: 5 + 3 + 2 = 10",
+                    "P = 3/10 = 0,3 = 30%"
+                  ]
+                }
+              ],
               "resolucao_md": "total de bolas: 5 + 3 + 2 = 10\nP = 3/10 = 0,3 = 30%",
               "resposta_md": "3/10 = 30%"
             },
@@ -1270,6 +1609,18 @@
               "numero": 3,
               "enunciado_md": "Dois dados são lançados. Qual é a probabilidade de a soma ser 5?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos favoráveis: (1,4), (2,3), (3,2), (4,1) → 4 casos."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 4/36 = 1/9"
+                  ]
+                }
+              ],
               "resolucao_md": "Casos favoráveis: (1,4), (2,3), (3,2), (4,1) → 4 casos.\nP = 4/36 = 1/9",
               "resposta_md": "1/9"
             },
@@ -1277,6 +1628,18 @@
               "numero": 4,
               "enunciado_md": "De um baralho de 52 cartas, retira-se uma carta. Qual é a probabilidade de ela ser de copas?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O baralho tem 4 naipes com 13 cartas cada:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 13/52 = 1/4 = 25%"
+                  ]
+                }
+              ],
               "resolucao_md": "O baralho tem 4 naipes com 13 cartas cada:\nP = 13/52 = 1/4 = 25%",
               "resposta_md": "1/4 = 25%"
             },
@@ -1284,6 +1647,18 @@
               "numero": 5,
               "enunciado_md": "Uma peça de dominó é retirada ao acaso do jogo completo. Qual é a probabilidade de ela ser uma “carroça” (as duas metades iguais)?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "As carroças são 0-0, 1-1, 2-2, 3-3, 4-4, 5-5 e 6-6 → 7 peças."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 7/28 = 1/4 = 25%"
+                  ]
+                }
+              ],
               "resolucao_md": "As carroças são 0-0, 1-1, 2-2, 3-3, 4-4, 5-5 e 6-6 → 7 peças.\nP = 7/28 = 1/4 = 25%",
               "resposta_md": "1/4 = 25%"
             }
@@ -1323,6 +1698,24 @@
                   "texto_md": "32,14%",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Listo as peças com soma 10 ou mais:"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "soma 10: 4-6 e 5-5 · soma 11: 5-6 · soma 12: 6-6"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "são 4 peças favoráveis",
+                    "P = 4/28 = 1/7",
+                    "P ≈ 0,1429 = 14,29%"
+                  ]
                 }
               ],
               "resolucao_md": "Listo as peças com soma 10 ou mais:\nsoma 10: 4-6 e 5-5 · soma 11: 5-6 · soma 12: 6-6\nsão 4 peças favoráveis\nP = 4/28 = 1/7\nP ≈ 0,1429 = 14,29%",
@@ -1365,6 +1758,19 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os múltiplos de 5 entre 1 e 40 são 5, 10, 15, 20, 25, 30, 35 e 40:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "são 8 números (40 ÷ 5 = 8)",
+                    "P = 8/40 = 0,2 = 20%"
+                  ]
+                }
+              ],
               "resolucao_md": "Os múltiplos de 5 entre 1 e 40 são 5, 10, 15, 20, 25, 30, 35 e 40:\nsão 8 números (40 ÷ 5 = 8)\nP = 8/40 = 0,2 = 20%",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -1405,6 +1811,26 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos possíveis: 6 · 6 = 36."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos favoráveis (soma 9): (3,6), (4,5), (5,4), (6,3) → 4 casos."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 4/36 = 1/9"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem contou apenas (3,6) e (4,5), esquecendo que a ordem dos dados importa, chegou a 2/36 = 1/18."
+                }
+              ],
               "resolucao_md": "Casos possíveis: 6 · 6 = 36.\nCasos favoráveis (soma 9): (3,6), (4,5), (5,4), (6,3) → 4 casos.\nP = 4/36 = 1/9\nQuem contou apenas (3,6) e (4,5), esquecendo que a ordem dos dados importa, chegou a 2/36 = 1/18.",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -1419,7 +1845,7 @@
             "probabilidade com dois dados"
           ],
           "termos_revisados": true,
-          "hash": "30d01d701b476f26"
+          "hash": "7c6cbeae1e0479dc"
         },
         {
           "codigo_curto": "M9-45",
@@ -1576,6 +2002,15 @@
               "numero": 1,
               "enunciado_md": "Em uma turma de 30 alunos, 18 são meninas. Qual é a probabilidade de sortear um menino?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "meninos: 30 − 18 = 12",
+                    "P = 12/30 = 2/5 = 40%"
+                  ]
+                }
+              ],
               "resolucao_md": "meninos: 30 − 18 = 12\nP = 12/30 = 2/5 = 40%",
               "resposta_md": "2/5 = 40%"
             },
@@ -1583,6 +2018,18 @@
               "numero": 2,
               "enunciado_md": "Em uma urna com 20 bolas numeradas de 1 a 20, qual é a probabilidade de sortear um número múltiplo de 3?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Múltiplos de 3 até 20: 3, 6, 9, 12, 15, 18 → 6 números."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 6/20 = 3/10 = 30%"
+                  ]
+                }
+              ],
               "resolucao_md": "Múltiplos de 3 até 20: 3, 6, 9, 12, 15, 18 → 6 números.\nP = 6/20 = 3/10 = 30%",
               "resposta_md": "3/10 = 30%"
             },
@@ -1590,6 +2037,18 @@
               "numero": 3,
               "enunciado_md": "Usando a tabela da seção 2, qual é a probabilidade de o estudante sorteado ser menino, sabendo apenas que ele usa transporte público? (Use o total da coluna.)",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Entre os 102 que usam transporte público, 48 são meninos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 48/102 = 8/17 ≈ 47,1%"
+                  ]
+                }
+              ],
               "resolucao_md": "Entre os 102 que usam transporte público, 48 são meninos:\nP = 48/102 = 8/17 ≈ 47,1%",
               "resposta_md": "8/17 ≈ 47,1%"
             },
@@ -1597,6 +2056,25 @@
               "numero": 4,
               "enunciado_md": "Um número de 2 algarismos distintos é formado com 1, 2, 3 e 4. Qual é a probabilidade de ele ser maior que 30?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "casos possíveis: 4 · 3 = 12"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Maiores que 30 são os que começam com 3 ou 4:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2 · 3 = 6 casos favoráveis",
+                    "P = 6/12 = 1/2"
+                  ]
+                }
+              ],
               "resolucao_md": "casos possíveis: 4 · 3 = 12\nMaiores que 30 são os que começam com 3 ou 4:\n2 · 3 = 6 casos favoráveis\nP = 6/12 = 1/2",
               "resposta_md": "1/2"
             },
@@ -1604,6 +2082,14 @@
               "numero": 5,
               "enunciado_md": "Uma pesquisa mostrou que 17% dos jovens coletam plásticos para reciclagem. Escolhendo um jovem ao acaso, qual é a probabilidade de ele **não** fazer isso?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − 17% = 83%"
+                  ]
+                }
+              ],
               "resolucao_md": "100% − 17% = 83%",
               "resposta_md": "83%"
             }
@@ -1643,6 +2129,23 @@
                   "texto_md": "30%",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos favoráveis: quem vai de bicicleta **ou** a pé."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "30 + 20 = 50 pessoas",
+                    "P = 50/200 = 0,25 = 25%"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Aqui pude somar porque ninguém vai de bicicleta e a pé ao mesmo tempo — são eventos que não se sobrepõem."
                 }
               ],
               "resolucao_md": "Casos favoráveis: quem vai de bicicleta **ou** a pé.\n30 + 20 = 50 pessoas\nP = 50/200 = 0,25 = 25%\nAqui pude somar porque ninguém vai de bicicleta e a pé ao mesmo tempo — são eventos que não se sobrepõem.",
@@ -1685,6 +2188,23 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "As bolas que **não** são vermelhas são as 4 azuis e as 3 verdes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "4 + 3 = 7",
+                    "P = 7/12"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "*Pelo evento complementar daria o mesmo: 1 − 5/12 = 7/12 ✔*"
+                }
+              ],
               "resolucao_md": "As bolas que **não** são vermelhas são as 4 azuis e as 3 verdes:\n4 + 3 = 7\nP = 7/12\n*Pelo evento complementar daria o mesmo: 1 − 5/12 = 7/12 ✔*",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -1725,6 +2245,29 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos possíveis:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "5 · 4 · 3 = 60"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Para o número ser ímpar, deve terminar em 3, 5 ou 7 → 3 opções na última posição:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "3 · 4 · 3 = 36 casos favoráveis",
+                    "P = 36/60 = 3/5"
+                  ]
+                }
+              ],
               "resolucao_md": "Casos possíveis:\n5 · 4 · 3 = 60\nPara o número ser ímpar, deve terminar em 3, 5 ou 7 → 3 opções na última posição:\n3 · 4 · 3 = 36 casos favoráveis\nP = 36/60 = 3/5",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -1739,7 +2282,7 @@
             "cálculo de probabilidade em porcentagem"
           ],
           "termos_revisados": true,
-          "hash": "a49673107f0f2508"
+          "hash": "374a0e92c8ebfcb7"
         },
         {
           "codigo_curto": "M9-46",
@@ -1908,6 +2451,14 @@
               "numero": 1,
               "enunciado_md": "A probabilidade de chover amanhã é 35%. Qual é a probabilidade de não chover?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − 35% = 65%"
+                  ]
+                }
+              ],
               "resolucao_md": "100% − 35% = 65%",
               "resposta_md": "65%"
             },
@@ -1915,6 +2466,15 @@
               "numero": 2,
               "enunciado_md": "Em uma urna com 10 bolas, 3 são azuis. Qual é a probabilidade de sortear uma bola que não seja azul?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(azul) = 3/10",
+                    "P(não azul) = 1 − 3/10 = 7/10 = 70%"
+                  ]
+                }
+              ],
               "resolucao_md": "P(azul) = 3/10\nP(não azul) = 1 − 3/10 = 7/10 = 70%",
               "resposta_md": "7/10 = 70%"
             },
@@ -1922,6 +2482,17 @@
               "numero": 3,
               "enunciado_md": "Ao lançar um dado, qual é a probabilidade de sair um número ímpar ou menor que 3?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "A = ímpar = {1, 3, 5} → 3/6",
+                    "B = menor que 3 = {1, 2} → 2/6",
+                    "A ∩ B = {1} → 1/6",
+                    "P = 3/6 + 2/6 − 1/6 = 4/6 = 2/3"
+                  ]
+                }
+              ],
               "resolucao_md": "A = ímpar = {1, 3, 5} → 3/6\nB = menor que 3 = {1, 2} → 2/6\nA ∩ B = {1} → 1/6\nP = 3/6 + 2/6 − 1/6 = 4/6 = 2/3",
               "resposta_md": "2/3"
             },
@@ -1929,6 +2500,19 @@
               "numero": 4,
               "enunciado_md": "Duas moedas são lançadas. Qual é a probabilidade de sair pelo menos uma cara?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Espaço amostral: {CC, CK, KC, KK} → 4 casos."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(nenhuma cara) = 1/4",
+                    "P(pelo menos uma) = 1 − 1/4 = 3/4"
+                  ]
+                }
+              ],
               "resolucao_md": "Espaço amostral: {CC, CK, KC, KK} → 4 casos.\nP(nenhuma cara) = 1/4\nP(pelo menos uma) = 1 − 1/4 = 3/4",
               "resposta_md": "3/4"
             },
@@ -1936,6 +2520,25 @@
               "numero": 5,
               "enunciado_md": "De um baralho de 52 cartas, retira-se uma. Qual é a probabilidade de ela ser de copas ou ser um rei?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(copas) = 13/52 · P(rei) = 4/52"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "O rei de copas está nos dois grupos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(copas ∩ rei) = 1/52",
+                    "P = 13/52 + 4/52 − 1/52 = 16/52 = 4/13"
+                  ]
+                }
+              ],
               "resolucao_md": "P(copas) = 13/52 · P(rei) = 4/52\nO rei de copas está nos dois grupos:\nP(copas ∩ rei) = 1/52\nP = 13/52 + 4/52 − 1/52 = 16/52 = 4/13",
               "resposta_md": "4/13"
             }
@@ -1975,6 +2578,27 @@
                   "texto_md": "7/8",
                   "correta": true,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "O espaço amostral tem 2 · 2 · 2 = 8 resultados."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Só existe **um** resultado sem nenhuma cara: coroa nas três moedas."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(nenhuma cara) = 1/8",
+                    "P(pelo menos uma cara) = 1 − 1/8 = 7/8"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Contar diretamente exigiria somar os casos com uma, duas e três caras — bem mais trabalhoso."
                 }
               ],
               "resolucao_md": "O espaço amostral tem 2 · 2 · 2 = 8 resultados.\nSó existe **um** resultado sem nenhuma cara: coroa nas três moedas.\nP(nenhuma cara) = 1/8\nP(pelo menos uma cara) = 1 − 1/8 = 7/8\nContar diretamente exigiria somar os casos com uma, duas e três caras — bem mais trabalhoso.",
@@ -2017,6 +2641,31 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Múltiplos de 3 até 30: 3, 6, …, 30 → **10** números."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Múltiplos de 5 até 30: 5, 10, …, 30 → **6** números."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Mas os múltiplos de 15 (15 e 30) estão nos **dois** grupos → 2 números."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = 10/30 + 6/30 − 2/30",
+                    "P = 14/30 = 7/15"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem somou sem subtrair a interseção chegou a 16/30 = 8/15."
+                }
+              ],
               "resolucao_md": "Múltiplos de 3 até 30: 3, 6, …, 30 → **10** números.\nMúltiplos de 5 até 30: 5, 10, …, 30 → **6** números.\nMas os múltiplos de 15 (15 e 30) estão nos **dois** grupos → 2 números.\nP = 10/30 + 6/30 − 2/30\nP = 14/30 = 7/15\nQuem somou sem subtrair a interseção chegou a 16/30 = 8/15.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -2057,6 +2706,19 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Casos possíveis: 36. Soma 7 acontece em 6 casos: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1)."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(soma 7) = 6/36 = 1/6",
+                    "P(não soma 7) = 1 − 1/6 = 5/6"
+                  ]
+                }
+              ],
               "resolucao_md": "Casos possíveis: 36. Soma 7 acontece em 6 casos: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).\nP(soma 7) = 6/36 = 1/6\nP(não soma 7) = 1 − 1/6 = 5/6",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -2073,7 +2735,7 @@
             "probabilidade pelo menos um"
           ],
           "termos_revisados": true,
-          "hash": "b20dc8aa1106d796"
+          "hash": "73b49576871fbb3a"
         },
         {
           "codigo_curto": "M9-47",
@@ -2251,6 +2913,14 @@
               "numero": 1,
               "enunciado_md": "Uma moeda é lançada duas vezes. Qual é a probabilidade de sair coroa nas duas?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = (1/2)·(1/2) = 1/4 = 25%"
+                  ]
+                }
+              ],
               "resolucao_md": "P = (1/2)·(1/2) = 1/4 = 25%",
               "resposta_md": "1/4"
             },
@@ -2258,6 +2928,14 @@
               "numero": 2,
               "enunciado_md": "Uma urna tem 6 bolas verdes e 4 amarelas. Retirando duas com reposição, qual é a probabilidade de as duas serem verdes?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = (6/10)·(6/10) = 36/100 = 9/25 = 36%"
+                  ]
+                }
+              ],
               "resolucao_md": "P = (6/10)·(6/10) = 36/100 = 9/25 = 36%",
               "resposta_md": "9/25"
             },
@@ -2265,6 +2943,18 @@
               "numero": 3,
               "enunciado_md": "Refaça o exercício anterior **sem** reposição.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Sem reposição, a segunda retirada tem 9 bolas, das quais 5 são verdes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = (6/10)·(5/9) = 30/90 = 1/3"
+                  ]
+                }
+              ],
               "resolucao_md": "Sem reposição, a segunda retirada tem 9 bolas, das quais 5 são verdes:\nP = (6/10)·(5/9) = 30/90 = 1/3",
               "resposta_md": "1/3"
             },
@@ -2272,6 +2962,15 @@
               "numero": 4,
               "enunciado_md": "De um baralho de 52 cartas, retiram-se duas sem reposição. Qual é a probabilidade de as duas serem de copas?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P = (13/52)·(12/51)",
+                    "= (1/4)·(12/51) = 12/204 = 1/17"
+                  ]
+                }
+              ],
               "resolucao_md": "P = (13/52)·(12/51)\n= (1/4)·(12/51) = 12/204 = 1/17",
               "resposta_md": "1/17"
             },
@@ -2279,6 +2978,16 @@
               "numero": 5,
               "enunciado_md": "Em uma caixa há 3 bolas azuis e 5 vermelhas. Retirando duas sem reposição, qual é a probabilidade de sair uma de cada cor?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "azul depois vermelha: (3/8)·(5/7) = 15/56",
+                    "vermelha depois azul: (5/8)·(3/7) = 15/56",
+                    "P = 15/56 + 15/56 = 30/56 = 15/28"
+                  ]
+                }
+              ],
               "resolucao_md": "azul depois vermelha: (3/8)·(5/7) = 15/56\nvermelha depois azul: (5/8)·(3/7) = 15/56\nP = 15/56 + 15/56 = 30/56 = 15/28",
               "resposta_md": "15/28"
             }
@@ -2318,6 +3027,33 @@
                   "texto_md": "2/3",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Total de bolas: 4 + 6 = 10."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1ª preta: 6/10"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Sem reposição, restam 9 bolas e 5 pretas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2ª preta: 5/9",
+                    "P = (6/10)·(5/9) = 30/90 = 1/3"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem usou reposição chegou a (6/10)² = 9/25 — a armadilha da alternativa b)."
                 }
               ],
               "resolucao_md": "Total de bolas: 4 + 6 = 10.\n1ª preta: 6/10\nSem reposição, restam 9 bolas e 5 pretas:\n2ª preta: 5/9\nP = (6/10)·(5/9) = 30/90 = 1/3\nQuem usou reposição chegou a (6/10)² = 9/25 — a armadilha da alternativa b).",
@@ -2360,6 +3096,20 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Os lançamentos são independentes, então basta multiplicar."
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "P(par) = 3/6 = 1/2",
+                    "P(maior que 4) = 2/6 = 1/3 (apenas 5 e 6)",
+                    "P = (1/2)·(1/3) = 1/6"
+                  ]
+                }
+              ],
               "resolucao_md": "Os lançamentos são independentes, então basta multiplicar.\nP(par) = 3/6 = 1/2\nP(maior que 4) = 2/6 = 1/3 (apenas 5 e 6)\nP = (1/2)·(1/3) = 1/6",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -2400,6 +3150,25 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "1ª menina: 6/10"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Sem reposição, restam 9 estudantes e 5 meninas:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "2ª menina: 5/9",
+                    "P = (6/10)·(5/9) = 30/90 = 1/3"
+                  ]
+                }
+              ],
               "resolucao_md": "1ª menina: 6/10\nSem reposição, restam 9 estudantes e 5 meninas:\n2ª menina: 5/9\nP = (6/10)·(5/9) = 30/90 = 1/3",
               "resposta_md": "alternativa a)",
               "gabarito": "A"
@@ -2416,7 +3185,7 @@
             "probabilidade de eventos sucessivos"
           ],
           "termos_revisados": true,
-          "hash": "3d2ae26646e1bdd8"
+          "hash": "4d12002570d5f73b"
         },
         {
           "codigo_curto": "M9-48",
@@ -2544,6 +3313,21 @@
               "numero": 1,
               "enunciado_md": "Em uma turma de 50 alunos, 20 preferem matemática, 15 português, 10 ciências e 5 história. Calcule a frequência relativa de cada disciplina, em porcentagem.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "matemática: 20/50 = 40%",
+                    "português: 15/50 = 30%",
+                    "ciências: 10/50 = 20%",
+                    "história: 5/50 = 10%"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Conferindo: 40 + 30 + 20 + 10 = 100% ✔"
+                }
+              ],
               "resolucao_md": "matemática: 20/50 = 40%\nportuguês: 15/50 = 30%\nciências: 10/50 = 20%\nhistória: 5/50 = 10%\nConferindo: 40 + 30 + 20 + 10 = 100% ✔",
               "resposta_md": null
             },
@@ -2551,6 +3335,18 @@
               "numero": 2,
               "enunciado_md": "Usando a tabela do número de irmãos apresentada nesta aula, quantos estudantes têm no máximo 2 irmãos?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "“No máximo 2” inclui 0, 1 e 2 irmãos:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8 + 16 + 10 = 34 estudantes"
+                  ]
+                }
+              ],
               "resolucao_md": "“No máximo 2” inclui 0, 1 e 2 irmãos:\n8 + 16 + 10 = 34 estudantes",
               "resposta_md": "34"
             },
@@ -2558,6 +3354,15 @@
               "numero": 3,
               "enunciado_md": "Em uma pesquisa com 400 pessoas, 25% preferem praia, 40% campo e o restante cidade. Quantas pessoas preferem cidade?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − (25% + 40%) = 35%",
+                    "0,35 · 400 = 140 pessoas"
+                  ]
+                }
+              ],
               "resolucao_md": "100% − (25% + 40%) = 35%\n0,35 · 400 = 140 pessoas",
               "resposta_md": "140 pessoas"
             },
@@ -2565,6 +3370,12 @@
               "numero": 4,
               "enunciado_md": "Classifique como qualitativa ou quantitativa: a) cor dos olhos b) altura c) time de futebol d) número de filhos",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** qualitativa · **b)** quantitativa · **c)** qualitativa · **d)** quantitativa"
+                }
+              ],
               "resolucao_md": "**a)** qualitativa · **b)** quantitativa · **c)** qualitativa · **d)** quantitativa",
               "resposta_md": null
             },
@@ -2572,6 +3383,15 @@
               "numero": 5,
               "enunciado_md": "Em uma tabela de frequências, um valor tem frequência absoluta 18 e frequência relativa 0,15. Qual é o total de elementos?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "18/total = 0,15",
+                    "total = 18 ÷ 0,15 = 120"
+                  ]
+                }
+              ],
               "resolucao_md": "18/total = 0,15\ntotal = 18 ÷ 0,15 = 120",
               "resposta_md": "120 elementos"
             }
@@ -2611,6 +3431,23 @@
                   "texto_md": "65%",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "“Pelo menos 2” significa 2, 3 ou 4 livros:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "21 + 9 + 3 = 33 estudantes",
+                    "33/60 = 0,55 = 55%"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem considerou apenas “exatamente 2” chegou a 21/60 = 35% (alternativa a)."
                 }
               ],
               "resolucao_md": "“Pelo menos 2” significa 2, 3 ou 4 livros:\n21 + 9 + 3 = 33 estudantes\n33/60 = 0,55 = 55%\nQuem considerou apenas “exatamente 2” chegou a 21/60 = 35% (alternativa a).",
@@ -2653,6 +3490,15 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − (35% + 45%) = 20%",
+                    "0,20 · 800 = 160 pessoas"
+                  ]
+                }
+              ],
               "resolucao_md": "100% − (35% + 45%) = 20%\n0,20 · 800 = 160 pessoas",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -2693,6 +3539,15 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "f = fr · total",
+                    "f = 0,18 · 200 = 36"
+                  ]
+                }
+              ],
               "resolucao_md": "f = fr · total\nf = 0,18 · 200 = 36",
               "resposta_md": "alternativa d)",
               "gabarito": "D"
@@ -2707,7 +3562,7 @@
             "frequência relativa em porcentagem"
           ],
           "termos_revisados": true,
-          "hash": "844c9d9765f29b46"
+          "hash": "88b571af17d6a1d9"
         },
         {
           "codigo_curto": "M9-49",
@@ -2899,6 +3754,25 @@
               "numero": 1,
               "enunciado_md": "Calcule média, moda e mediana de: 4, 7, 7, 9, 13",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "média = (4 + 7 + 7 + 9 + 13)/5 = 40/5 = **8**",
+                    "moda = **7** (aparece duas vezes)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Ordenados: 4, 7, **7**, 9, 13 → o valor central é o 3º:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "mediana = **7**"
+                  ]
+                }
+              ],
               "resolucao_md": "média = (4 + 7 + 7 + 9 + 13)/5 = 40/5 = **8**\nmoda = **7** (aparece duas vezes)\nOrdenados: 4, 7, **7**, 9, 13 → o valor central é o 3º:\nmediana = **7**",
               "resposta_md": null
             },
@@ -2906,6 +3780,22 @@
               "numero": 2,
               "enunciado_md": "Calcule a mediana de: 15, 8, 22, 10, 18, 12",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Ordenando: 8, 10, **12, 15**, 18, 22."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "São 6 valores, então faço a média dos dois centrais:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(12 + 15)/2 = 13,5"
+                  ]
+                }
+              ],
               "resolucao_md": "Ordenando: 8, 10, **12, 15**, 18, 22.\nSão 6 valores, então faço a média dos dois centrais:\n(12 + 15)/2 = 13,5",
               "resposta_md": "13,5"
             },
@@ -2913,6 +3803,26 @@
               "numero": 3,
               "enunciado_md": "As idades de 8 pessoas são: 14, 16, 15, 14, 17, 18, 14, 16. Calcule as três medidas.",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "soma = 14+16+15+14+17+18+14+16 = 124",
+                    "média = 124/8 = 15,5",
+                    "moda = 14 (aparece 3 vezes)"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Ordenados: 14, 14, 14, **15, 16**, 16, 17, 18 → média do 4º e do 5º:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "mediana = (15 + 16)/2 = 15,5"
+                  ]
+                }
+              ],
               "resolucao_md": "soma = 14+16+15+14+17+18+14+16 = 124\nmédia = 124/8 = 15,5\nmoda = 14 (aparece 3 vezes)\nOrdenados: 14, 14, 14, **15, 16**, 16, 17, 18 → média do 4º e do 5º:\nmediana = (15 + 16)/2 = 15,5",
               "resposta_md": null
             },
@@ -2920,6 +3830,16 @@
               "numero": 4,
               "enunciado_md": "Em uma tabela, o valor 5 tem frequência 4, o valor 6 tem frequência 6 e o valor 7 tem frequência 10. Qual é a média?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(5·4) + (6·6) + (7·10) = 20 + 36 + 70 = 126",
+                    "total de elementos = 4 + 6 + 10 = 20",
+                    "média = 126/20 = 6,3"
+                  ]
+                }
+              ],
               "resolucao_md": "(5·4) + (6·6) + (7·10) = 20 + 36 + 70 = 126\ntotal de elementos = 4 + 6 + 10 = 20\nmédia = 126/20 = 6,3",
               "resposta_md": "6,3"
             },
@@ -2927,6 +3847,16 @@
               "numero": 5,
               "enunciado_md": "A média de 5 números é 12. Se um sexto número, igual a 18, for acrescentado, qual passa a ser a média?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "soma dos 5 primeiros = 12 · 5 = 60",
+                    "nova soma = 60 + 18 = 78",
+                    "nova média = 78/6 = 13"
+                  ]
+                }
+              ],
               "resolucao_md": "soma dos 5 primeiros = 12 · 5 = 60\nnova soma = 60 + 18 = 78\nnova média = 78/6 = 13",
               "resposta_md": "13"
             }
@@ -2966,6 +3896,25 @@
                   "texto_md": "6,5",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Multiplico cada nota pela sua frequência:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(4·2) + (5·4) + (6·6) + (7·5) + (8·3)",
+                    "= 8 + 20 + 36 + 35 + 24 = 123",
+                    "total de estudantes = 2 + 4 + 6 + 5 + 3 = 20",
+                    "média = 123/20 = 6,15"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem fez a média das notas sem considerar as frequências ((4+5+6+7+8)/5 = 6,0) caiu na alternativa b)."
                 }
               ],
               "resolucao_md": "Multiplico cada nota pela sua frequência:\n(4·2) + (5·4) + (6·6) + (7·5) + (8·3)\n= 8 + 20 + 36 + 35 + 24 = 123\ntotal de estudantes = 2 + 4 + 6 + 5 + 3 = 20\nmédia = 123/20 = 6,15\nQuem fez a média das notas sem considerar as frequências ((4+5+6+7+8)/5 = 6,0) caiu na alternativa b).",
@@ -3008,6 +3957,32 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Primeiro **ordeno** os valores:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8, 9, 11, **12, 14**, 15, 15, 20"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "São 8 valores (quantidade par), então a mediana é a média do 4º com o 5º:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(12 + 14)/2 = 13"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem não ordenou pegou valores errados no meio da lista."
+                }
+              ],
               "resolucao_md": "Primeiro **ordeno** os valores:\n8, 9, 11, **12, 14**, 15, 15, 20\nSão 8 valores (quantidade par), então a mediana é a média do 4º com o 5º:\n(12 + 14)/2 = 13\nQuem não ordenou pegou valores errados no meio da lista.",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -3048,6 +4023,42 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma necessária para média 8,0 com 15 integrantes:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "8,0 · 15 = 120 pontos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Soma já obtida pelos 14 primeiros:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "7,8 · 14 = 109,2 pontos"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Falta:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "120 − 109,2 = 10,8"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Como só resta um integrante, ele precisa dos 10,8 pontos inteiros."
+                }
+              ],
               "resolucao_md": "Soma necessária para média 8,0 com 15 integrantes:\n8,0 · 15 = 120 pontos\nSoma já obtida pelos 14 primeiros:\n7,8 · 14 = 109,2 pontos\nFalta:\n120 − 109,2 = 10,8\nComo só resta um integrante, ele precisa dos 10,8 pontos inteiros.",
               "resposta_md": "alternativa e)",
               "gabarito": "E"
@@ -3062,7 +4073,7 @@
             "mediana com número par de dados"
           ],
           "termos_revisados": true,
-          "hash": "221e6928878c19b3"
+          "hash": "67290c70af649e01"
         },
         {
           "codigo_curto": "M9-50",
@@ -3160,6 +4171,15 @@
               "numero": 1,
               "enunciado_md": "No gráfico de colunas desta aula, quantas pessoas foram entrevistadas ao todo? Qual categoria representa 30% do total?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "90 + 60 + 30 + 20 = 200 pessoas",
+                    "30% de 200 = 60 → é a categoria **Carro**"
+                  ]
+                }
+              ],
               "resolucao_md": "90 + 60 + 30 + 20 = 200 pessoas\n30% de 200 = 60 → é a categoria **Carro**",
               "resposta_md": null
             },
@@ -3167,6 +4187,14 @@
               "numero": 2,
               "enunciado_md": "No gráfico de setores desta aula, se o total for 500 pessoas, quantas estão na fatia de 30%?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,30 · 500 = 150 pessoas"
+                  ]
+                }
+              ],
               "resolucao_md": "0,30 · 500 = 150 pessoas",
               "resposta_md": "150 pessoas"
             },
@@ -3174,6 +4202,12 @@
               "numero": 3,
               "enunciado_md": "No gráfico de linhas, em quais meses o índice ficou abaixo de 0,20?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Abaixo de 0,20 estão julho (0,12) e março (0,16)."
+                }
+              ],
               "resolucao_md": "Abaixo de 0,20 estão julho (0,12) e março (0,16).",
               "resposta_md": "julho e março"
             },
@@ -3181,6 +4215,18 @@
               "numero": 4,
               "enunciado_md": "No gráfico de linhas, qual foi a variação entre fevereiro e março?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "0,16 − 0,83 = −0,67"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Houve uma **queda** de 0,67 ponto no índice."
+                }
+              ],
               "resolucao_md": "0,16 − 0,83 = −0,67\nHouve uma **queda** de 0,67 ponto no índice.",
               "resposta_md": "queda de 0,67"
             },
@@ -3188,6 +4234,14 @@
               "numero": 5,
               "enunciado_md": "Em um gráfico de setores, três fatias medem 25%, 40% e 15%. Qual é a porcentagem da quarta fatia?",
               "estilo_banca": false,
+              "resolucao": [
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − (25% + 40% + 15%) = 20%"
+                  ]
+                }
+              ],
               "resolucao_md": "100% − (25% + 40% + 15%) = 20%",
               "resposta_md": "20%"
             }
@@ -3227,6 +4281,32 @@
                   "texto_md": "o menor valor do período foi registrado em março",
                   "correta": false,
                   "feedback_md": null
+                }
+              ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "Testo as alternativas uma a uma, que é sempre mais rápido:"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**a)** O maior valor é 0,83, em **fevereiro**, não em dezembro. Falsa."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**b)** Acima de 0,50 aparecem apenas dezembro (0,56) e fevereiro (0,83) — exatamente **dois** meses. **Verdadeira.**"
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**c)** De agosto a novembro os valores foram 0,23; 0,26; 0,24 e 0,28 — variaram. Falsa."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**d)** A média de novembro (0,28) e janeiro (0,42) é 0,35, e dezembro marcou 0,56. Falsa."
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "**e)** O menor valor é 0,12, em **julho**. Falsa."
                 }
               ],
               "resolucao_md": "Testo as alternativas uma a uma, que é sempre mais rápido:\n**a)** O maior valor é 0,83, em **fevereiro**, não em dezembro. Falsa.\n**b)** Acima de 0,50 aparecem apenas dezembro (0,56) e fevereiro (0,83) — exatamente **dois** meses. **Verdadeira.**\n**c)** De agosto a novembro os valores foram 0,23; 0,26; 0,24 e 0,28 — variaram. Falsa.\n**d)** A média de novembro (0,28) e janeiro (0,42) é 0,35, e dezembro marcou 0,56. Falsa.\n**e)** O menor valor é 0,12, em **julho**. Falsa.",
@@ -3269,6 +4349,19 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A quarta fatia é o que falta para 100%:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "100% − (35% + 25% + 22%) = 100% − 82% = 18%",
+                    "0,18 · 400 = 72 pessoas"
+                  ]
+                }
+              ],
               "resolucao_md": "A quarta fatia é o que falta para 100%:\n100% − (35% + 25% + 22%) = 100% − 82% = 18%\n0,18 · 400 = 72 pessoas",
               "resposta_md": "alternativa c)",
               "gabarito": "C"
@@ -3309,6 +4402,24 @@
                   "feedback_md": null
                 }
               ],
+              "resolucao": [
+                {
+                  "tipo": "texto",
+                  "conteudo": "A variação percentual se calcula **sobre o valor inicial**:"
+                },
+                {
+                  "tipo": "calculo",
+                  "linhas": [
+                    "(1 800 − 1 200)/1 200",
+                    "= 600/1 200",
+                    "= 0,5 = 50%"
+                  ]
+                },
+                {
+                  "tipo": "texto",
+                  "conteudo": "Quem dividiu pelo valor final (600/1 800 ≈ 33,3%) caiu na alternativa a)."
+                }
+              ],
               "resolucao_md": "A variação percentual se calcula **sobre o valor inicial**:\n(1 800 − 1 200)/1 200\n= 600/1 200\n= 0,5 = 50%\nQuem dividiu pelo valor final (600/1 800 ≈ 33,3%) caiu na alternativa a).",
               "resposta_md": "alternativa b)",
               "gabarito": "B"
@@ -3335,7 +4446,7 @@
             "leitura de gráficos que induzem a erro"
           ],
           "termos_revisados": true,
-          "hash": "e1e924af65897c96"
+          "hash": "54e0de645e8beaed"
         }
       ]
     }
@@ -3378,6 +4489,22 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Três etapas sucessivas, então multiplico:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3 · 4 · 3 = 36 refeições"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem somou (3 + 4 + 3 = 10) respondeu quantos itens há no cardápio."
+          }
+        ],
         "resolucao_md": "Três etapas sucessivas, então multiplico:\n3 · 4 · 3 = 36 refeições\nQuem somou (3 + 4 + 3 = 10) respondeu quantos itens há no cardápio.",
         "resposta_md": "alternativa d)",
         "gabarito": "D"
@@ -3416,6 +4543,19 @@
             "texto_md": "15 625",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Duas posições de letra (5 opções cada) e três de algarismo (5 opções cada):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "5^2 · 5^3 = 25 · 125",
+              "= 3 125 códigos"
+            ]
           }
         ],
         "resolucao_md": "Duas posições de letra (5 opções cada) e três de algarismo (5 opções cada):\n5^2 · 5^3 = 25 · 125\n= 3 125 códigos",
@@ -3458,6 +4598,22 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Como os algarismos são distintos, as opções diminuem:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "6 · 5 · 4 = 120 números"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem permitiu repetição chegou a 6^3 = 216 (alternativa e)."
+          }
+        ],
         "resolucao_md": "Como os algarismos são distintos, as opções diminuem:\n6 · 5 · 4 = 120 números\nQuem permitiu repetição chegou a 6^3 = 216 (alternativa e).",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -3496,6 +4652,29 @@
             "texto_md": "18",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Total sem restrição:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "3 · 2 · 4 = 24 maneiras"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Casos sem **nenhuma** peça verde (retiro a verde de cada categoria; as calças não tinham nenhuma):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2 · 2 · 3 = 12 maneiras",
+              "24 − 12 = 12"
+            ]
           }
         ],
         "resolucao_md": "Total sem restrição:\n3 · 2 · 4 = 24 maneiras\nCasos sem **nenhuma** peça verde (retiro a verde de cada categoria; as calças não tinham nenhuma):\n2 · 2 · 3 = 12 maneiras\n24 − 12 = 12",
@@ -3538,6 +4717,19 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "A palavra tem 5 letras, com **A** repetido 3 vezes e **R** repetido 2 vezes:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P = 5!/(3! · 2!)",
+              "= 120/(6 · 2) = 120/12 = 10"
+            ]
+          }
+        ],
         "resolucao_md": "A palavra tem 5 letras, com **A** repetido 3 vezes e **R** repetido 2 vezes:\nP = 5!/(3! · 2!)\n= 120/(6 · 2) = 120/12 = 10",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -3576,6 +4768,23 @@
             "texto_md": "144",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "A ordem não importa (o aperto de A com B é o mesmo de B com A), então é combinação:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "C(12, 2) = (12 · 11)/2",
+              "= 132/2 = 66"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem não dividiu por 2 respondeu 132 (alternativa d)."
           }
         ],
         "resolucao_md": "A ordem não importa (o aperto de A com B é o mesmo de B com A), então é combinação:\nC(12, 2) = (12 · 11)/2\n= 132/2 = 66\nQuem não dividiu por 2 respondeu 132 (alternativa d).",
@@ -3618,6 +4827,19 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "C(9, 3) = (9 · 8 · 7)/(3 · 2 · 1)",
+              "= 504/6 = 84 comissões"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem considerou a ordem (9 · 8 · 7 = 504) caiu na alternativa e)."
+          }
+        ],
         "resolucao_md": "C(9, 3) = (9 · 8 · 7)/(3 · 2 · 1)\n= 504/6 = 84 comissões\nQuem considerou a ordem (9 · 8 · 7 = 504) caiu na alternativa e).",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -3656,6 +4878,18 @@
             "texto_md": "5/6",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Múltiplos de 3 em um dado: {3, 6} → 2 casos favoráveis em 6 possíveis."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P = 2/6 = 1/3"
+            ]
           }
         ],
         "resolucao_md": "Múltiplos de 3 em um dado: {3, 6} → 2 casos favoráveis em 6 possíveis.\nP = 2/6 = 1/3",
@@ -3698,6 +4932,26 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Casos possíveis: 6 · 6 = 36."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Casos com soma 8: (2,6), (3,5), (4,4), (5,3), (6,2) → **5** casos."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P = 5/36"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Atenção: (2,6) e (6,2) são resultados **diferentes**, mas (4,4) conta uma vez só."
+          }
+        ],
         "resolucao_md": "Casos possíveis: 6 · 6 = 36.\nCasos com soma 8: (2,6), (3,5), (4,4), (5,3), (6,2) → **5** casos.\nP = 5/36\nAtenção: (2,6) e (6,2) são resultados **diferentes**, mas (4,4) conta uma vez só.",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -3736,6 +4990,24 @@
             "texto_md": "32,14%",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Listo as peças com soma 9 ou mais:"
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "soma 9: 3-6 e 4-5 · soma 10: 4-6 e 5-5 · soma 11: 5-6 · soma 12: 6-6"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "são 6 peças favoráveis",
+              "P = 6/28 = 3/14",
+              "P ≈ 0,2143 = 21,43%"
+            ]
           }
         ],
         "resolucao_md": "Listo as peças com soma 9 ou mais:\nsoma 9: 3-6 e 4-5 · soma 10: 4-6 e 5-5 · soma 11: 5-6 · soma 12: 6-6\nsão 6 peças favoráveis\nP = 6/28 = 3/14\nP ≈ 0,2143 = 21,43%",
@@ -3778,6 +5050,18 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Múltiplos de 4 até 20: 4, 8, 12, 16 e 20 → 5 números."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P = 5/20 = 0,25 = 25%"
+            ]
+          }
+        ],
         "resolucao_md": "Múltiplos de 4 até 20: 4, 8, 12, 16 e 20 → 5 números.\nP = 5/20 = 0,25 = 25%",
         "resposta_md": "alternativa b)",
         "gabarito": "B"
@@ -3816,6 +5100,18 @@
             "texto_md": "0,82",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Evento complementar:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P(não chover) = 1 − 0,28 = 0,72"
+            ]
           }
         ],
         "resolucao_md": "Evento complementar:\nP(não chover) = 1 − 0,28 = 0,72",
@@ -3858,6 +5154,30 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "A = par = {2, 4, 6} → 3/6",
+              "B = múltiplo de 3 = {3, 6} → 2/6"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "O número 6 está nos dois conjuntos:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "A ∩ B = {6} → 1/6",
+              "P = 3/6 + 2/6 − 1/6 = 4/6 = 2/3"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem somou sem subtrair a interseção chegou a 5/6 (alternativa d)."
+          }
+        ],
         "resolucao_md": "A = par = {2, 4, 6} → 3/6\nB = múltiplo de 3 = {3, 6} → 2/6\nO número 6 está nos dois conjuntos:\nA ∩ B = {6} → 1/6\nP = 3/6 + 2/6 − 1/6 = 4/6 = 2/3\nQuem somou sem subtrair a interseção chegou a 5/6 (alternativa d).",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -3896,6 +5216,23 @@
             "texto_md": "15/16",
             "correta": true,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Espaço amostral: 2^4 = 16 resultados."
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Existe apenas **um** resultado sem nenhuma cara (coroa nas quatro moedas):"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "P(nenhuma cara) = 1/16",
+              "P(pelo menos uma) = 1 − 1/16 = 15/16"
+            ]
           }
         ],
         "resolucao_md": "Espaço amostral: 2^4 = 16 resultados.\nExiste apenas **um** resultado sem nenhuma cara (coroa nas quatro moedas):\nP(nenhuma cara) = 1/16\nP(pelo menos uma) = 1 − 1/16 = 15/16",
@@ -3938,6 +5275,33 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Total: 7 + 3 = 10 bolas."
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "1ª azul: 7/10"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Sem reposição, restam 9 bolas e 6 azuis:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "2ª azul: 6/9",
+              "P = (7/10) · (6/9) = 42/90 = 7/15"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem usou reposição chegou a (7/10)² = 49/100 — a armadilha da alternativa b)."
+          }
+        ],
         "resolucao_md": "Total: 7 + 3 = 10 bolas.\n1ª azul: 7/10\nSem reposição, restam 9 bolas e 6 azuis:\n2ª azul: 6/9\nP = (7/10) · (6/9) = 42/90 = 7/15\nQuem usou reposição chegou a (7/10)² = 49/100 — a armadilha da alternativa b).",
         "resposta_md": "alternativa a)",
         "gabarito": "A"
@@ -3976,6 +5340,15 @@
             "texto_md": "80",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "100% − (30% + 45%) = 25%",
+              "0,25 · 240 = 60 pessoas"
+            ]
           }
         ],
         "resolucao_md": "100% − (30% + 45%) = 25%\n0,25 · 240 = 60 pessoas",
@@ -4018,6 +5391,25 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Multiplico cada nota pela sua frequência:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(5·3) + (6·5) + (7·8) + (8·4)",
+              "= 15 + 30 + 56 + 32 = 133",
+              "total de estudantes = 3 + 5 + 8 + 4 = 20",
+              "média = 133/20 = 6,65"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem fez a média simples das notas ((5+6+7+8)/4 = 6,5) ignorou as frequências."
+          }
+        ],
         "resolucao_md": "Multiplico cada nota pela sua frequência:\n(5·3) + (6·5) + (7·8) + (8·4)\n= 15 + 30 + 56 + 32 = 133\ntotal de estudantes = 3 + 5 + 8 + 4 = 20\nmédia = 133/20 = 6,65\nQuem fez a média simples das notas ((5+6+7+8)/4 = 6,5) ignorou as frequências.",
         "resposta_md": "alternativa c)",
         "gabarito": "C"
@@ -4056,6 +5448,28 @@
             "texto_md": "11",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Primeiro **ordeno** os valores:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "4, 6, 8, **9**, 10, 11, 15"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "São 7 valores (quantidade ímpar), então a mediana é o 4º:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "mediana = 9"
+            ]
           }
         ],
         "resolucao_md": "Primeiro **ordeno** os valores:\n4, 6, 8, **9**, 10, 11, 15\nSão 7 valores (quantidade ímpar), então a mediana é o 4º:\nmediana = 9",
@@ -4098,6 +5512,42 @@
             "feedback_md": null
           }
         ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "Soma necessária para média 7,5 com 10 integrantes:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "7,5 · 10 = 75 pontos"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Soma já obtida pelos 9 primeiros:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "7,2 · 9 = 64,8 pontos"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Falta:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "75 − 64,8 = 10,2"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Como só resta um integrante, ele precisaria de 10,2 pontos."
+          }
+        ],
         "resolucao_md": "Soma necessária para média 7,5 com 10 integrantes:\n7,5 · 10 = 75 pontos\nSoma já obtida pelos 9 primeiros:\n7,2 · 9 = 64,8 pontos\nFalta:\n75 − 64,8 = 10,2\nComo só resta um integrante, ele precisaria de 10,2 pontos.",
         "resposta_md": "alternativa e)",
         "gabarito": "E"
@@ -4136,6 +5586,24 @@
             "texto_md": "125%",
             "correta": false,
             "feedback_md": null
+          }
+        ],
+        "resolucao": [
+          {
+            "tipo": "texto",
+            "conteudo": "A variação percentual é calculada **sobre o valor inicial**:"
+          },
+          {
+            "tipo": "calculo",
+            "linhas": [
+              "(1 000 − 800)/800",
+              "= 200/800",
+              "= 0,25 = 25%"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "conteudo": "Quem dividiu pelo valor final (200/1 000 = 20%) caiu na alternativa a)."
           }
         ],
         "resolucao_md": "A variação percentual é calculada **sobre o valor inicial**:\n(1 000 − 800)/800\n= 200/800\n= 0,25 = 25%\nQuem dividiu pelo valor final (200/1 000 = 20%) caiu na alternativa a).",
