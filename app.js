@@ -103,8 +103,11 @@ function rota(){
   if (p[0] === 'progresso') return telaProgresso();
   if (p[0] === 'tutor') return telaTutor();
   if (p[0] === 'c'){
-    const aba = p[2] || 'aula';
-    if (aba === 'quiz') return telaQuiz(p[1]);
+    let aba = p[2] || 'aula';
+    // nomes antigos continuam funcionando (links já compartilhados)
+    if (aba === 'exemplos') aba = 'resolvidos';
+    if (aba === 'exercicios') aba = 'fixacao';
+    if (aba === 'quiz' || aba === 'simulado') return telaQuiz(p[1]);
     return telaConteudo(p[1], aba);
   }
   return telaTrilha();
@@ -191,8 +194,8 @@ function telaVolume(num){
 }
 
 /* ---------------------------------------------------------------- aula */
-const ABAS_AULA = [['aula','Aula'],['exemplos','Exemplos'],
-                   ['exercicios','Exercícios'],['quiz','Quiz']];
+const ABAS_AULA = [['aula','Aula'],['resolvidos','Resolvidos'],
+                   ['fixacao','Fixação'],['simulado','Simulado']];
 
 function barraAbas(cod, atual){
   return '<div class="subabas">' + ABAS_AULA.map(function(par){
@@ -208,8 +211,8 @@ function telaConteudo(cod, aba){
   const c = reg.c, vol = reg.vol;
   Guarda.gravar('ultimo', cod);
   let corpo = barraAbas(cod, aba);
-  if (aba === 'exemplos') corpo += blocoExemplos(c);
-  else if (aba === 'exercicios') corpo += blocoExercicios(c);
+  if (aba === 'resolvidos') corpo += blocoExemplos(c);
+  else if (aba === 'fixacao') corpo += blocoExercicios(c);
   else corpo += blocoAula(c, vol, cod);
   moldura({voltar:'#/v/' + vol, migalha:'Volume ' + vol + ' · ' + cod,
            titulo:c.titulo, corpo:corpo, aba:'trilha'});
@@ -250,15 +253,19 @@ function blocoAula(c, vol, cod){
       d.linhas_md.map(l => '<p>' + inline(l) + '</p>').join('') + '</div>';
   });
   html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
-    cod + '/exemplos\'">Ver os ' + c.exemplos.length + ' exemplos resolvidos</button>' +
-    '<button class="btn btn-sec" onclick="location.hash=\'#/material\'">' +
-    '📄 Esta aula na apostila — Volume ' + vol + ', pág. ' + c.pagina_pdf + '</button></div>';
+    cod + '/resolvidos\'">Ver os ' + c.exemplos.length + ' exercícios resolvidos</button>' +
+    '<a class="btn btn-sec" href="aula-' + cod + '.pdf" download>' +
+    '⬇ Baixar esta aula em PDF</a>' +
+    '<p class="nota" style="text-align:center;margin-top:6px">' +
+    'Aula ' + c.numero_aula + ' · corresponde à pág. ' + c.pagina_pdf +
+    ' do Volume ' + vol + '</p></div>';
   return html;
 }
 
 function blocoExemplos(c){
   if (!c.exemplos.length) return '<div class="vazio">Esta aula não tem exemplos resolvidos.</div>';
-  let html = '<p class="nota">Os exemplos já vêm resolvidos — acompanhe cada passo.</p>';
+  let html = '<p class="nota">Estes já vêm resolvidos. Acompanhe cada passo antes de ' +
+             'tentar os de fixação.</p>';
   c.exemplos.forEach(ex => {
     let passos = '';
     ex.passos.forEach(p => {
@@ -268,46 +275,69 @@ function blocoExemplos(c){
       if (p.linhas_md && p.linhas_md.length) passos += calcHtml(p.linhas_md);
       passos += '</div>';
     });
-    html += '<details class="cartao-det"><summary>Exemplo ' + ex.numero + '</summary>' +
+    html += '<details class="cartao-det"><summary>Resolvido ' + ex.numero + '</summary>' +
       '<div class="conteudo"><div class="enunciado-in">' + mdHtml(ex.enunciado_md) + '</div>' +
       passos + (ex.resposta_md ? '<div class="resposta">' + inline(ex.resposta_md) + '</div>' : '') +
       '</div></details>';
   });
   html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
-    c.codigo_curto + '/exercicios\'">Agora tente sozinho →</button></div>';
+    c.codigo_curto + '/fixacao\'">Agora tente sozinho →</button></div>';
   return html;
 }
 
 /* Exercícios: a resolução só aparece DEPOIS que o aluno declara ter tentado. */
 function blocoExercicios(c){
-  if (!c.exercicios.length) return '<div class="vazio">Esta aula não tem exercícios.</div>';
-  let html = '<p class="nota">Resolva no caderno. Só depois toque em <b>ver a resolução</b> — ' +
-             'é assim que se aprende.</p>';
+  if (!c.exercicios.length) return '<div class="vazio">Esta aula não tem exercícios de fixação.</div>';
+  const salvos = (progresso()[c.codigo_curto] || {}).respostas || {};
+  let html = '<p class="nota">Resolva no caderno e <b>escreva aqui a sua resposta</b>. ' +
+             'A resolução aparece depois — assim você compara o seu caminho com o dela.</p>';
   c.exercicios.forEach(ex => {
+    const jaFeito = salvos[ex.numero] != null;
     html += '<div class="cartao-ex"><span class="numero">' + ex.numero + '</span>' +
       '<div class="enunciado-in">' + mdHtml(ex.enunciado_md) + '</div>' +
-      '<button class="btn btn-sec" onclick="verResolucao(\'' + c.codigo_curto + '\',' +
-      ex.numero + ')">Já tentei — ver a resolução</button>' +
+      '<label class="rotresp" for="resp-' + c.codigo_curto + '-' + ex.numero + '">Sua resposta</label>' +
+      '<textarea class="resposta-aluno" id="resp-' + c.codigo_curto + '-' + ex.numero + '" ' +
+        'rows="2" placeholder="escreva aqui o que você encontrou" ' +
+        'oninput="habilitar(\'' + c.codigo_curto + '\',' + ex.numero + ')">' +
+        esc(salvos[ex.numero] || '') + '</textarea>' +
+      '<button class="btn btn-principal" id="bt-' + c.codigo_curto + '-' + ex.numero + '" ' +
+        (jaFeito ? '' : 'disabled ') + 'onclick="verResolucao(\'' + c.codigo_curto + '\',' +
+        ex.numero + ')">Responder e ver a resolução</button>' +
       '<div class="res" id="res-' + c.codigo_curto + '-' + ex.numero + '" hidden></div></div>';
   });
   html += '<div class="navfim"><button class="btn btn-principal" onclick="location.hash=\'#/c/' +
-    c.codigo_curto + '/quiz\'">Fazer o quiz →</button></div>';
+    c.codigo_curto + '/simulado\'">Ir para as questões de simulado →</button></div>';
   return html;
+}
+
+/* O botão só libera depois que o aluno escreve alguma coisa. */
+function habilitar(cod, num){
+  const campo = document.getElementById('resp-' + cod + '-' + num);
+  const botao = document.getElementById('bt-' + cod + '-' + num);
+  if (botao && !botao.dataset.aberto) botao.disabled = campo.value.trim().length < 1;
 }
 
 function verResolucao(cod, num){
   const c = APP.porCodigo[cod].c;
   const ex = c.exercicios.find(e => e.numero === num);
+  const campo = document.getElementById('resp-' + cod + '-' + num);
+  const minha = campo ? campo.value.trim() : '';
   const alvo = document.getElementById('res-' + cod + '-' + num);
-  alvo.innerHTML = '<div class="rot">Resolução passo a passo</div>' + resolucaoHtml(ex) +
-    (ex.resposta_md ? '<div class="resposta">' + inline(ex.resposta_md) + '</div>' : '');
+  alvo.innerHTML =
+    (minha ? '<div class="minha"><b>Você respondeu:</b> ' + esc(minha) + '</div>' : '') +
+    '<div class="rot">Resolução passo a passo</div>' + resolucaoHtml(ex) +
+    (ex.resposta_md ? '<div class="resposta">' + inline(ex.resposta_md) + '</div>' : '') +
+    '<p class="nota" style="margin:10px 0 0">Confira: o seu caminho bate com este?</p>';
   alvo.hidden = false;
-  const botao = alvo.previousElementSibling;
+  const botao = document.getElementById('bt-' + cod + '-' + num);
   botao.textContent = 'Resolução aberta';
   botao.disabled = true;
-  const vistos = new Set((progresso()[cod] || {}).exercicios_vistos || []);
-  vistos.add(num);
-  salvar(cod, {exercicios:true, exercicios_vistos:Array.from(vistos)});
+  botao.dataset.aberto = '1';
+  botao.className = 'btn btn-sec';
+  const p = progresso()[cod] || {};
+  const respostas = Object.assign({}, p.respostas);
+  respostas[num] = minha;
+  salvar(cod, {exercicios:true, respostas:respostas});
 }
 
 function tocar(id){
@@ -427,6 +457,10 @@ function telaMaterial(){
           '<h3>📄 ' + esc(p[1]) + '</h3><p>' + esc(p[2]) + '</p></div>' +
           '<span class="pct">baixar</span></div></a>';
       }).join('') +
+      '<h2 class="secao">Ou baixe só uma aula</h2>' +
+      '<p class="nota">Cada aula tem o seu próprio PDF, com teoria, exercícios resolvidos, ' +
+      'de fixação, questões de simulado e gabarito. Você encontra o botão no fim de cada aula.</p>' +
+      '<button class="btn btn-sec" onclick="location.hash=\'#/\'">Escolher uma aula</button>' +
       '<p class="nota">Baixar consome internet. Depois, o arquivo fica salvo no aparelho.</p>'});
 }
 
