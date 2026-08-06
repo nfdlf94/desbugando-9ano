@@ -5,7 +5,10 @@
    com resolução passo a passo, quiz e simulado.
    ===================================================================== */
 
-const APP = { indice:null, volumes:{}, porCodigo:{}, videos:{}, quiz:null };
+const VERSAO_APP = "v12 · 06/08/2026";
+
+const APP = { indice:null, volumes:{}, porCodigo:{}, videos:{}, quiz:null,
+              simuladoFinal:null };
 
 const Guarda = {
   mem:{},
@@ -24,20 +27,46 @@ const $ = s => document.querySelector(s);
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c =>
   ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+/* Frações escritas como a/b ficavam feias e difíceis de ler para quem tem 14
+   anos. Aqui viram fração de verdade, com traço horizontal. */
+function fracoes(html){
+  const UNIDADES = /^(h|s|min|kg|g|m|cm|km|mL|L|ano|anos|dia|dias|mês|voltas|pessoas)$/i;
+  const PEDACO = /(\([^()]{1,22}\)|[A-Za-zÀ-ÿ0-9²³√π^_·,.+\-]{1,14})/.source;
+  const RE = new RegExp(PEDACO + '\\s*\\/\\s*' + PEDACO, 'g');
+  // Percorre só os TRECHOS DE TEXTO: mexer dentro de uma tag quebrava o HTML.
+  return html.split(/(<[^>]+>)/).map(function(parte){
+    if (parte.startsWith('<')) return parte;
+    return parte.replace(RE, function(todo, cima, baixo){
+      if (UNIDADES.test(baixo)) return todo;              // km/h continua km/h
+      const tira = x => x.replace(/^\((.*)\)$/, '$1');
+      return '<span class="frac"><span class="n">' + tira(cima) +
+             '</span><span class="d">' + tira(baixo) + '</span></span>';
+    });
+  }).join('');
+}
+
+/* Enunciados com itens a) b) c) vinham todos na mesma linha, o que fica
+   ilegível no celular. Cada item passa a ocupar a sua própria linha. */
+function quebrarItens(t){
+  const marcas = String(t).match(/(^|\s)[a-h]\)\s/g);
+  if (!marcas || marcas.length < 2) return t;
+  return String(t).replace(/(^|[^\n])\s+([a-h]\)\s)/g, '$1\n$2');
+}
+
 function inline(t){
   let s = esc(t);
   s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   s = s.replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<i>$2</i>');
   s = s.replace(/\^(\d+|\{[^}]+\}|[a-z])/g, (m,g) => '<sup>' + g.replace(/[{}]/g,'') + '</sup>');
   s = s.replace(/_(\d+|\{[^}]+\})/g, (m,g) => '<sub>' + g.replace(/[{}]/g,'') + '</sub>');
-  return s;
+  return fracoes(s);
 }
 
 /* Converte o texto da apostila em HTML, montando TABELAS de verdade quando as
    linhas vêm separadas por barras — antes elas apareciam cruas na tela. */
 function mdHtml(t){
   if (!t) return '';
-  const linhas = String(t).split('\n');
+  const linhas = String(quebrarItens(t)).split('\n');
   let out = '', tabela = [], lista = [];
   const fechaTabela = () => {
     if (!tabela.length) return;
@@ -85,6 +114,10 @@ async function carregar(){
     j.capitulos[0].conteudos.forEach(c => APP.porCodigo[c.codigo_curto] = {c, vol:v.numero});
   }));
   try{
+    const r = await fetch('simulado-final.json');
+    if (r.ok) APP.simuladoFinal = await r.json();
+  }catch(e){}
+  try{
     const r = await fetch('videos-publicados.json');
     if (r.ok){
       const j = await r.json();
@@ -98,6 +131,7 @@ function rota(){
   if (!p.length) return telaTrilha();
   if (p[0] === 'v') return telaVolume(+p[1]);
   if (p[0] === 's') return telaSimulado(+p[1]);
+  if (p[0] === 'final') return telaSimuladoFinal();
   if (p[0] === 'material') return telaMaterial();
   if (p[0] === 'buscar') return telaBusca();
   if (p[0] === 'progresso') return telaProgresso();
@@ -157,8 +191,19 @@ function telaTrilha(){
       ' aulas · exercícios · quiz · simulado</p>' +
       '<div class="barra"><i style="width:' + pct + '%"></i></div></button>';
   });
-  html += '<button class="cartao" onclick="location.hash=\'#/material\'">' +
-    '<h3>📄 Baixar a apostila em PDF</h3><p>Para imprimir ou estudar sem o celular</p></button>';
+  if (APP.simuladoFinal){
+    const r = progresso()['SIM-FINAL'] || {};
+    html += '<h2 class="secao">Prova completa</h2>' +
+      '<button class="cartao destaque" onclick="location.hash=\'#/final\'">' +
+      '<p>SIMULADO FINAL</p><h3>40 questões · 3 horas</h3><p>' +
+      (r.quiz_pct != null ? 'Melhor resultado: ' + r.quiz_pct + '%'
+                          : 'No formato do exame de seleção') + '</p></button>';
+  }
+  html += '<h2 class="secao">Material para imprimir</h2>' +
+    '<button class="cartao" onclick="location.hash=\'#/material\'">' +
+    '<h3>📄 Baixar a apostila em PDF</h3>' +
+    '<p>Volumes completos, aulas avulsas e o caderno de provas</p></button>';
+  html += '<p class="versao">' + VERSAO_APP + '</p>';
   moldura({titulo:'Sua trilha', corpo:html, aba:'trilha'});
 }
 
@@ -218,6 +263,15 @@ function telaConteudo(cod, aba){
            titulo:c.titulo, corpo:corpo, aba:'trilha'});
 }
 
+function figurasHtml(lista){
+  if (!lista || !lista.length) return '';
+  return lista.map(f =>
+    '<figure class="figura"><img src="' + f.arquivo + '" alt="' +
+    esc(f.legenda || 'figura da aula') + '" loading="lazy">' +
+    (f.legenda ? '<figcaption>' + inline(f.legenda) + '</figcaption>' : '') +
+    '</figure>').join('');
+}
+
 function blocoAula(c, vol, cod){
   salvar(cod, {leu:true, visto_em:Date.now()});
   let html = '';
@@ -236,13 +290,25 @@ function blocoAula(c, vol, cod){
           '<button class="linkvid" onclick="tocar(\'' + o.youtube_id + '\')">▶ ' +
           esc(o.titulo || o.youtube_id) + '</button>').join('') + '</div></details>';
   }
+  const figs = (c.figuras || []).slice();
+  const pegar = titulo => {
+    const saem = figs.filter(f => f.apos === titulo);
+    saem.forEach(f => figs.splice(figs.indexOf(f), 1));
+    return figurasHtml(saem);
+  };
+
   if (c.introducao_md) html += '<div class="texto">' + mdHtml(c.introducao_md) + '</div>';
+  html += pegar('Introdução');
+
   c.subtopicos.forEach(s => {
     const t = (s.texto_md || []).join('\n\n');
-    if (!t) return;
+    const img = pegar(s.titulo);
+    if (!t && !img) return;
     html += '<section class="topico' + (s.nivel === 2 ? ' n2' : '') + '"><h3>' +
-      esc(s.titulo) + '</h3><div class="texto">' + mdHtml(t) + '</div></section>';
+      esc(s.titulo) + '</h3>' + (t ? '<div class="texto">' + mdHtml(t) + '</div>' : '') +
+      img + '</section>';
   });
+  html += figurasHtml(figs);   // as que não casaram com nenhum trecho
   (c.formulas || []).forEach(f =>
     html += '<div class="formula">' + f.map(inline).join('<br>') + '</div>');
   (c.destaques || []).forEach(d => {
@@ -371,6 +437,28 @@ function telaSimulado(num){
   desenharQuestao();
 }
 
+function telaSimuladoFinal(){
+  const sf = APP.simuladoFinal;
+  if (!sf) return telaTrilha();
+  const r = progresso()['SIM-FINAL'] || {};
+  moldura({voltar:'#/', titulo:sf.titulo, migalha:'Matemática · 9º ano', aba:'trilha',
+    corpo:'<div class="objetivo"><b>' + esc(sf.subtitulo) + '</b></div>' +
+      '<div class="caixa obs"><b class="rotulo">ANTES DE COMEÇAR</b>' +
+      sf.instrucoes.map(i => '<p>' + inline(i) + '</p>').join('') + '</div>' +
+      (r.quiz_pct != null ? '<p class="nota">Seu melhor resultado até agora: <b>' +
+        r.quiz_pct + '%</b></p>' : '') +
+      '<button class="btn btn-principal" onclick="iniciarFinal()">Começar o simulado</button>' +
+      '<a class="btn btn-sec" href="simulado-final.pdf" download>' +
+      '⬇ Baixar o caderno de provas em PDF</a>'});
+}
+
+function iniciarFinal(){
+  const sf = APP.simuladoFinal;
+  APP.quiz = {chave:'SIM-FINAL', voltar:'#/final', titulo:sf.titulo, vol:null,
+              i:0, acertos:0, respostas:[], questoes:sf.questoes};
+  desenharQuestao();
+}
+
 function desenharQuestao(){
   const q = APP.quiz, questao = q.questoes[q.i];
   const alts = questao.alternativas.map((a, k) =>
@@ -459,8 +547,15 @@ function telaMaterial(){
       }).join('') +
       '<h2 class="secao">Ou baixe só uma aula</h2>' +
       '<p class="nota">Cada aula tem o seu próprio PDF, com teoria, exercícios resolvidos, ' +
-      'de fixação, questões de simulado e gabarito. Você encontra o botão no fim de cada aula.</p>' +
-      '<button class="btn btn-sec" onclick="location.hash=\'#/\'">Escolher uma aula</button>' +
+      'de fixação, questões de simulado e gabarito.</p>' +
+      APP.indice.volumes.map(function(v){
+        return '<details class="cartao-det"><summary>Volume ' + v.numero + ' — ' +
+          esc(v.titulo) + '</summary><div class="conteudo">' +
+          v.conteudos.map(function(c){
+            return '<a class="linkpdf" href="aula-' + c.codigo_curto + '.pdf" download>' +
+              '⬇ <b>' + esc(c.codigo_curto) + '</b> ' + esc(c.titulo) + '</a>';
+          }).join('') + '</div></details>';
+      }).join('') +
       '<p class="nota">Baixar consome internet. Depois, o arquivo fica salvo no aparelho.</p>'});
 }
 
@@ -531,16 +626,101 @@ function telaProgresso(){
           '<h3 style="margin-top:6px">' + esc(r.c.titulo) + '</h3></div>' +
           '<span class="pct" style="color:var(--red)">' + e[1].quiz_pct + '%</span></div></button>';
       }).join('') : '') +
-      '<p class="nota">Seus dados ficam neste aparelho. Nada é enviado para fora.</p>'});
+      '<p class="nota">Seus dados ficam neste aparelho. Nada é enviado para fora.</p>' +
+      '<details class="cartao-det"><summary>O que tem nesta versão</summary>' +
+      '<div class="conteudo"><p><b>' + VERSAO_APP + '</b></p>' +
+      ['50 aulas com o conteúdo completo da apostila',
+       'Figuras e gráficos da apostila (35 imagens)',
+       'Frações escritas com traço horizontal',
+       'Abas: Aula · Resolvidos · Fixação · Simulado',
+       'Fixação com campo de resposta antes da resolução',
+       'Simulado de cada volume (20 questões)',
+       'Simulado Final (40 questões)',
+       'Tira-dúvidas que busca dentro da apostila',
+       'Download: volumes, aulas avulsas e caderno de provas'
+      ].map(i => '<p>✓ ' + i + '</p>').join('') + '</div></details>'});
 }
 
+/* ---------------------------------------------------------------- tira-dúvidas
+   Não é uma IA: é uma busca dentro da própria apostila, que já está inteira
+   no aparelho. Devolve o trecho que explica o assunto, o exemplo resolvido
+   correspondente e o caminho para a aula. Funciona sem internet. */
 function telaTutor(){
-  moldura({titulo:'Tutor', aba:'tutor',
-    corpo:'<div class="vazio" style="padding-top:24px"><div style="font-size:42px">💬</div>' +
-      '<h3 style="margin:10px 0">Tutor de dúvidas</h3><p>Ainda não está disponível. ' +
-      'Por enquanto, use a busca para achar o assunto e reveja a aula, os exemplos e o vídeo.</p>' +
-      '<button class="btn btn-sec" style="margin-top:20px" onclick="location.hash=\'#/buscar\'">' +
-      'Ir para a busca</button></div>'});
+  moldura({titulo:'Tira-dúvidas', aba:'tutor',
+    corpo:'<p class="nota">Digite a sua dúvida com as suas palavras — ' +
+      '“como acha o delta”, “o que é fração geratriz”, “fórmula da área do trapézio”. ' +
+      'Eu procuro a explicação dentro da sua apostila.</p>' +
+      '<input class="campo" id="d" placeholder="qual é a sua dúvida?" ' +
+      'oninput="tirarDuvida(this.value)" autocomplete="off">' +
+      '<div id="respostas"></div>'});
+  setTimeout(() => { const e = $('#d'); if (e) e.focus(); }, 60);
+}
+
+/* O aluno não usa a palavra da apostila. Ele diz "delta", não "discriminante". */
+const SINONIMOS = {
+  delta:['discriminante','bhaskara','2 grau'], bhaskara:['discriminante','2 grau'],
+  raiz:['radiciacao','radical'], raizes:['equacao','bhaskara'],
+  parabola:['quadratica','vertice'], vertice:['quadratica','parabola'],
+  dizima:['geratriz','periodica'], mmc:['fracoes','denominador'],
+  pi:['circunferencia','circulo'], pitagoras:['hipotenusa','cateto'],
+  media:['aritmetica','ponderada'], moda:['mediana','frequencia'],
+  chance:['probabilidade'], sorteio:['probabilidade','amostral'],
+  desconto:['porcentagem'], aumento:['porcentagem'], juro:['juros'],
+  volume:['prisma','cilindro'], area:['figuras','circulo'],
+  angulo:['angulos'], grafico:['graficos'], conta:['operacoes'],
+  formula:['formulas'], porcento:['porcentagem'], regra:['tres','proporcao']
+};
+
+const IGNORAR = new Set(['como','que','qual','quais','onde','para','pra','fazer','faz',
+  'isso','uma','uns','dos','das','com','sem','por','the','you','tem','ter','sobre',
+  'mais','menos','entao','então','acho','quero','saber','entendi','explica','explicar']);
+
+function tirarDuvida(texto){
+  const alvo = $('#respostas');
+  let palavras = norm(texto).split(/[^a-z0-9]+/)
+    .filter(p => p.length > 2 && !IGNORAR.has(p));
+  palavras.slice().forEach(w => {
+    if (SINONIMOS[w]) palavras = palavras.concat(SINONIMOS[w]);
+  });
+  palavras = Array.from(new Set(palavras));
+  if (!palavras.length){ alvo.innerHTML = ''; return; }
+
+  const achados = [];
+  Object.values(APP.porCodigo).forEach(function(reg){
+    const c = reg.c;
+    (c.subtopicos || []).forEach(function(sub){
+      const txt = (sub.texto_md || []).join(' ');
+      const alvoTexto = norm(sub.titulo + ' ' + txt);
+      let p = 0;
+      palavras.forEach(w => {
+        if (norm(sub.titulo).includes(w)) p += 8;
+        if (alvoTexto.includes(w)) p += 3;
+      });
+      if (norm(c.titulo).includes(palavras[0])) p += 4;
+      if (p >= 5) achados.push({c:c, vol:reg.vol, sub:sub, p:p, txt:txt});
+    });
+  });
+  achados.sort((a,b) => b.p - a.p);
+
+  if (!achados.length){
+    alvo.innerHTML = '<div class="vazio">Não achei esse assunto na apostila.<br>' +
+      'Tente com outras palavras, ou procure pelo nome do conteúdo — ' +
+      '“Bhaskara”, “porcentagem”, “Pitágoras”.</div>';
+    return;
+  }
+  alvo.innerHTML = achados.slice(0,4).map(function(a){
+    const trecho = a.txt.length > 460 ? a.txt.slice(0,460) + '…' : a.txt;
+    const ex = (a.c.exemplos || [])[0];
+    return '<div class="cartao"><span class="codigo">' + esc(a.c.codigo_curto) + '</span>' +
+      '<h3 style="margin:8px 0 4px">' + esc(a.sub.titulo) + '</h3>' +
+      '<p style="margin-bottom:10px">' + esc(a.c.titulo) + ' · Volume ' + a.vol + '</p>' +
+      '<div class="texto">' + mdHtml(trecho) + '</div>' +
+      '<button class="btn btn-principal" onclick="location.hash=\'#/c/' +
+        a.c.codigo_curto + '\'">Abrir a aula completa</button>' +
+      (ex ? '<button class="btn btn-sec" onclick="location.hash=\'#/c/' +
+        a.c.codigo_curto + '/resolvidos\'">Ver um exercício resolvido</button>' : '') +
+      '</div>';
+  }).join('');
 }
 
 window.addEventListener('hashchange', rota);
