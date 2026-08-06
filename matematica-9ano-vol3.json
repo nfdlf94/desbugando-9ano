@@ -511,12 +511,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Os quatro tipos de ângulo que mais aparecem em prova."
+              "arquivo": "fig-M9-21-01.png",
+              "legenda": "Os quatro tipos de ângulo que mais aparecem em prova.",
+              "proporcao": 5.152,
+              "apos": "Conceitos fundamentais"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "Os ângulos opostos pelo vértice são congruentes: os dois “a” são iguais e os dois “b” também. Além disso, a + b = 180°."
+              "arquivo": "fig-M9-21-02.png",
+              "legenda": "Os ângulos opostos pelo vértice são congruentes: os dois “a” são iguais e os dois “b” também. Além disso, a + b = 180°.",
+              "proporcao": 6.8,
+              "apos": "Ângulos opostos pelo vértice (o.p.v.)"
             }
           ],
           "habilidades_bncc": [],
@@ -527,7 +531,7 @@
             "operações com graus e minutos"
           ],
           "termos_revisados": true,
-          "hash": "63e544f6908b70b9"
+          "hash": "b63c9fec154fc839"
         },
         {
           "codigo_curto": "M9-22",
@@ -947,8 +951,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Os oito ângulos formados. Os de números 3, 4, 5 e 6 são chamados **internos** (ficam entre as paralelas); 1, 2, 7 e 8 são **externos**."
+              "arquivo": "fig-M9-22-01.png",
+              "legenda": "Os oito ângulos formados. Os de números 3, 4, 5 e 6 são chamados internos (ficam entre as paralelas); 1, 2, 7 e 8 são externos.",
+              "proporcao": 4.25,
+              "apos": "A figura fundamental"
             }
           ],
           "habilidades_bncc": [],
@@ -959,7 +965,7 @@
             "ângulos colaterais internos exercícios"
           ],
           "termos_revisados": true,
-          "hash": "9df2861663452f37"
+          "hash": "9cde987e15726f41"
         },
         {
           "codigo_curto": "M9-23",
@@ -1420,12 +1426,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Os ângulos b e c reaparecem no topo como alternos internos. Junto com a, formam 180°."
+              "arquivo": "fig-M9-23-01.png",
+              "legenda": "Os ângulos b e c reaparecem no topo como alternos internos. Junto com a, formam 180°.",
+              "proporcao": 5.0,
+              "apos": "Soma dos ângulos internos"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "O ângulo externo **e** é igual a b + c."
+              "arquivo": "fig-M9-23-02.png",
+              "legenda": "O ângulo externo e é igual a b + c.",
+              "proporcao": 5.312,
+              "apos": "Teorema do ângulo externo"
             }
           ],
           "habilidades_bncc": [],
@@ -1436,7 +1446,7 @@
             "condição de existência de um triângulo"
           ],
           "termos_revisados": true,
-          "hash": "391fa67365470160"
+          "hash": "0017f0de81e64313"
         },
         {
           "codigo_curto": "M9-24",
@@ -1906,8 +1916,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "De cada vértice partem n − 3 diagonais."
+              "arquivo": "fig-M9-24-01.png",
+              "legenda": "De cada vértice partem n − 3 diagonais.",
+              "proporcao": 5.152,
+              "apos": "Diagonais"
             }
           ],
           "habilidades_bncc": [],
@@ -1918,7 +1930,7 @@
             "ângulos de polígonos regulares"
           ],
           "termos_revisados": true,
-          "hash": "d598a2c790d4b100"
+          "hash": "4013333343cda291"
         },
         {
           "codigo_curto": "M9-25",
@@ -2336,12 +2348,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Raio: do centro à borda. Diâmetro: corda que passa pelo centro (vale 2 raios). Corda: segmento que une dois pontos da circunferência. Arco: um pedaço da própria circunferência."
+              "arquivo": "fig-M9-25-01.png",
+              "legenda": "Raio: do centro à borda. Diâmetro: corda que passa pelo centro (vale 2 raios). Corda: segmento que une dois pontos da circunferência. Arco: um pedaço da própria circunferência.",
+              "proporcao": 5.0,
+              "apos": "Elementos"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "O ângulo inscrito P e o ângulo central O enxergam o mesmo arco AB. O central vale o dobro do inscrito."
+              "arquivo": "fig-M9-25-02.png",
+              "legenda": "O ângulo inscrito P e o ângulo central O enxergam o mesmo arco AB. O central vale o dobro do inscrito.",
+              "proporcao": 4.857,
+              "apos": "Ângulo central e ângulo inscrito"
             }
           ],
           "habilidades_bncc": [
@@ -2354,7 +2370,7 @@
             "elementos da circunferência"
           ],
           "termos_revisados": true,
-          "hash": "6b2ef8d3a5c7cc8e"
+          "hash": "010c5784c2987e6a"
         },
         {
           "codigo_curto": "M9-26",
@@ -2812,12 +2828,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Mesma forma, tamanhos diferentes. Cada lado do triângulo maior é 1,5 vez o correspondente do menor."
+              "arquivo": "fig-M9-26-01.png",
+              "legenda": "Mesma forma, tamanhos diferentes. Cada lado do triângulo maior é 1,5 vez o correspondente do menor.",
+              "proporcao": 5.484,
+              "apos": "Conceitos fundamentais"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "Pelo Teorema de Tales: a/b = c/d."
+              "arquivo": "fig-M9-26-02.png",
+              "legenda": "Pelo Teorema de Tales: a/b = c/d.",
+              "proporcao": 4.722,
+              "apos": "Teorema de Tales"
             }
           ],
           "habilidades_bncc": [
@@ -2830,7 +2850,7 @@
             "razão entre áreas de figuras semelhantes"
           ],
           "termos_revisados": true,
-          "hash": "d3df09f1b4e915f4"
+          "hash": "29d987af74eb33f1"
         },
         {
           "codigo_curto": "M9-27",
@@ -3322,12 +3342,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-27-01.png",
+              "legenda": null,
+              "proporcao": 5.152,
+              "apos": "O triângulo retângulo"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "h é a altura; m e n são as projeções dos catetos sobre a hipotenusa."
+              "arquivo": "fig-M9-27-02.png",
+              "legenda": "h é a altura; m e n são as projeções dos catetos sobre a hipotenusa.",
+              "proporcao": 4.722,
+              "apos": "Relações métricas"
             }
           ],
           "habilidades_bncc": [
@@ -3340,7 +3364,7 @@
             "aplicações do teorema de Pitágoras"
           ],
           "termos_revisados": true,
-          "hash": "663090ae8fa53a7d"
+          "hash": "fb85fee6c3bf23db"
         },
         {
           "codigo_curto": "M9-28",
@@ -3786,8 +3810,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-28-01.png",
+              "legenda": null,
+              "proporcao": 5.0,
+              "apos": "As três razões"
             }
           ],
           "habilidades_bncc": [],
@@ -3798,7 +3824,7 @@
             "cálculo de distâncias inacessíveis"
           ],
           "termos_revisados": true,
-          "hash": "167f824c3d0af897"
+          "hash": "2ebfa1d570654341"
         },
         {
           "codigo_curto": "M9-29",
@@ -4264,12 +4290,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-29-01.png",
+              "legenda": null,
+              "proporcao": 5.152,
+              "apos": "Distância entre dois pontos"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "O quadrado EFGH está inscrito em um quadrado maior, dividido em 25 quadradinhos iguais."
+              "arquivo": "fig-M9-29-02.png",
+              "legenda": "O quadrado EFGH está inscrito em um quadrado maior, dividido em 25 quadradinhos iguais.",
+              "proporcao": 3.864,
+              "apos": "Áreas de figuras no plano"
             }
           ],
           "habilidades_bncc": [
@@ -4282,7 +4312,7 @@
             "área de figuras no plano cartesiano"
           ],
           "termos_revisados": true,
-          "hash": "b3a72422f1e9b8b4"
+          "hash": "6b4b95ab0fa66cb8"
         },
         {
           "codigo_curto": "M9-30",
@@ -4681,12 +4711,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Uma das onze planificações possíveis do cubo. Ao dobrar pelas arestas, os seis quadrados fecham o sólido."
+              "arquivo": "fig-M9-30-01.png",
+              "legenda": "Uma das onze planificações possíveis do cubo. Ao dobrar pelas arestas, os seis quadrados fecham o sólido.",
+              "proporcao": 4.048,
+              "apos": "Planificação"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "As três vistas de uma peça formada por quatro cubos."
+              "arquivo": "fig-M9-30-02.png",
+              "legenda": "As três vistas de uma peça formada por quatro cubos.",
+              "proporcao": 4.25,
+              "apos": "Vistas ortogonais"
             }
           ],
           "habilidades_bncc": [
@@ -4699,7 +4733,7 @@
             "poliedros e corpos redondos"
           ],
           "termos_revisados": true,
-          "hash": "331fd908b91d6677"
+          "hash": "4b4b44dacf6dfa66"
         }
       ]
     }

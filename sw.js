@@ -5,11 +5,11 @@
    existia quando o app foi instalado, o 404 dele ficou gravado — e o app
    continuava recebendo "não existe" mesmo depois do arquivo ser publicado.
    Agora só respostas bem-sucedidas entram no cache.                       */
-const VERSAO = 'desbugando-v9';
+const VERSAO = 'desbugando-v12';
 const CASCO = [
   './', './index.html', './estilo.css', './app.js',
   './manifest.webmanifest', './icone-192.png', './icone-512.png',
-  './indice.json', './videos-publicados.json',
+  './indice.json', './videos-publicados.json', './simulado-final.json',
   './matematica-9ano-vol1.json', './matematica-9ano-vol2.json',
   './matematica-9ano-vol3.json', './matematica-9ano-vol4.json',
   './matematica-9ano-vol5.json'

@@ -3486,8 +3486,10 @@
           ],
           "figuras": [
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-16-01.png",
+              "legenda": null,
+              "proporcao": 0.946,
+              "apos": "Interpretação gráfica"
             }
           ],
           "habilidades_bncc": [],
@@ -3499,7 +3501,7 @@
             "problemas com sistemas de equações"
           ],
           "termos_revisados": true,
-          "hash": "87248d0ce754769f"
+          "hash": "584ee9494b02174b"
         },
         {
           "codigo_curto": "M9-17",
@@ -4614,12 +4616,16 @@
           ],
           "figuras": [
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-18-01.png",
+              "legenda": null,
+              "proporcao": 1.46,
+              "apos": "As quatro representações"
             },
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-18-02.png",
+              "legenda": null,
+              "proporcao": 1.418,
+              "apos": "Leitura de gráficos"
             }
           ],
           "habilidades_bncc": [
@@ -4632,7 +4638,7 @@
             "interpretação de gráficos de função"
           ],
           "termos_revisados": true,
-          "hash": "5f0c837a5a87e744"
+          "hash": "faece139878d0e51"
         },
         {
           "codigo_curto": "M9-19",
@@ -5209,12 +5215,16 @@
           ],
           "figuras": [
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-19-01.png",
+              "legenda": null,
+              "proporcao": 0.858,
+              "apos": "O significado de a e de b"
             },
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-19-02.png",
+              "legenda": null,
+              "proporcao": 0.609,
+              "apos": "Como construir o gráfico"
             }
           ],
           "habilidades_bncc": [
@@ -5228,7 +5238,7 @@
             "zero da função afim"
           ],
           "termos_revisados": true,
-          "hash": "98a6d84cf6d2a453"
+          "hash": "598cca5167892b53"
         },
         {
           "codigo_curto": "M9-20",
@@ -5751,12 +5761,16 @@
           ],
           "figuras": [
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-20-01.png",
+              "legenda": null,
+              "proporcao": 0.697,
+              "apos": "Concavidade: o sinal de a decide tudo"
             },
             {
-              "tipo": "grafico",
-              "legenda_md": null
+              "arquivo": "fig-M9-20-02.png",
+              "legenda": null,
+              "proporcao": 0.696,
+              "apos": "Exemplos resolvidos"
             }
           ],
           "habilidades_bncc": [
@@ -5769,7 +5783,7 @@
             "vértice da parábola máximo e mínimo"
           ],
           "termos_revisados": true,
-          "hash": "f76d7190438a7afb"
+          "hash": "073b4faf0e4bac73"
         }
       ]
     }

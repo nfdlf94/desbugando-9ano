@@ -421,8 +421,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "A “escada” das unidades de comprimento. Descer um degrau é multiplicar por 10; subir é dividir por 10."
+              "arquivo": "fig-M9-31-01.png",
+              "legenda": "A “escada” das unidades de comprimento. Descer um degrau é multiplicar por 10; subir é dividir por 10.",
+              "proporcao": 4.048,
+              "apos": "O Sistema Internacional (SI)"
             }
           ],
           "habilidades_bncc": [
@@ -435,7 +437,7 @@
             "sistema internacional de unidades"
           ],
           "termos_revisados": true,
-          "hash": "43795ea7deae2850"
+          "hash": "2ac9912c2900d98c"
         },
         {
           "codigo_curto": "M9-32",
@@ -1321,8 +1323,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-33-01.png",
+              "legenda": null,
+              "proporcao": 4.359,
+              "apos": "Da contagem à fórmula"
             }
           ],
           "habilidades_bncc": [],
@@ -1333,7 +1337,7 @@
             "unidades de área e hectare"
           ],
           "termos_revisados": true,
-          "hash": "983cf678d6e0e365"
+          "hash": "9c02d9abab974cbb"
         },
         {
           "codigo_curto": "M9-34",
@@ -1754,12 +1758,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "A circunferência é só a linha; o círculo é a região inteira, incluindo o interior."
+              "arquivo": "fig-M9-34-01.png",
+              "legenda": "A circunferência é só a linha; o círculo é a região inteira, incluindo o interior.",
+              "proporcao": 4.857,
+              "apos": "Introdução"
             },
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-34-02.png",
+              "legenda": null,
+              "proporcao": 5.152,
+              "apos": "Setor circular"
             }
           ],
           "habilidades_bncc": [],
@@ -1770,7 +1778,7 @@
             "área da coroa circular"
           ],
           "termos_revisados": true,
-          "hash": "ab0fb17ed317bb8e"
+          "hash": "e49256eebd53a680"
         },
         {
           "codigo_curto": "M9-35",
@@ -2202,8 +2210,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Duas situações típicas: somar figuras (à esquerda) e subtrair (à direita)."
+              "arquivo": "fig-M9-35-01.png",
+              "legenda": "Duas situações típicas: somar figuras (à esquerda) e subtrair (à direita).",
+              "proporcao": 4.474,
+              "apos": "Introdução"
             }
           ],
           "habilidades_bncc": [],
@@ -2214,7 +2224,7 @@
             "área por decomposição de figuras"
           ],
           "termos_revisados": true,
-          "hash": "d3698bb2d0fbce04"
+          "hash": "386111d61b5e91e5"
         },
         {
           "codigo_curto": "M9-36",
@@ -2610,8 +2620,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-36-01.png",
+              "legenda": null,
+              "proporcao": 4.722,
+              "apos": "Da contagem à fórmula"
             }
           ],
           "habilidades_bncc": [
@@ -2624,7 +2636,7 @@
             "volume conceito 9 ano"
           ],
           "termos_revisados": true,
-          "hash": "4b7cb70de8e9b804"
+          "hash": "91e5bf6cd8f79f91"
         },
         {
           "codigo_curto": "M9-37",
@@ -3032,8 +3044,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-37-01.png",
+              "legenda": null,
+              "proporcao": 4.722,
+              "apos": "O que é um prisma reto"
             }
           ],
           "habilidades_bncc": [
@@ -3046,7 +3060,7 @@
             "volume de prisma de base triangular"
           ],
           "termos_revisados": true,
-          "hash": "fb996acf486f4d27"
+          "hash": "b527187e5a69fbc7"
         },
         {
           "codigo_curto": "M9-38",
@@ -3450,8 +3464,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": null
+              "arquivo": "fig-M9-38-01.png",
+              "legenda": null,
+              "proporcao": 4.722,
+              "apos": "Introdução"
             }
           ],
           "habilidades_bncc": [
@@ -3464,7 +3480,7 @@
             "problemas com volume de cilindro"
           ],
           "termos_revisados": true,
-          "hash": "49029822b91b5016"
+          "hash": "4e4d9e68bf9ef824"
         },
         {
           "codigo_curto": "M9-39",

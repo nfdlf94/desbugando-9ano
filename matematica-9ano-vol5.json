@@ -406,8 +406,10 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Cada camisa se abre em 2 calças. São 3 · 2 = **6** combinações possíveis."
+              "arquivo": "fig-M9-41-01.png",
+              "legenda": "Cada camisa se abre em 2 calças. São 3 · 2 = 6 combinações possíveis.",
+              "proporcao": 4.048,
+              "apos": "A ideia central"
             }
           ],
           "habilidades_bncc": [],
@@ -418,7 +420,7 @@
             "diagrama de árvore contagem"
           ],
           "termos_revisados": true,
-          "hash": "3555138b8583fcdf"
+          "hash": "4a24891fc8fe028f"
         },
         {
           "codigo_curto": "M9-42",
@@ -4427,12 +4429,16 @@
           ],
           "figuras": [
             {
-              "tipo": "figura",
-              "legenda_md": "Colunas comparam categorias; setores mostram como um total se reparte."
+              "arquivo": "fig-M9-50-01.png",
+              "legenda": "Colunas comparam categorias; setores mostram como um total se reparte.",
+              "proporcao": 3.864,
+              "apos": "Os quatro tipos mais cobrados"
             },
             {
-              "tipo": "figura",
-              "legenda_md": "Cada ponto é o valor de um mês. O que interessa é a **tendência** e os pontos extremos."
+              "arquivo": "fig-M9-50-02.png",
+              "legenda": "Cada ponto é o valor de um mês. O que interessa é a tendência e os pontos extremos.",
+              "proporcao": 4.048,
+              "apos": "Gráfico de linhas"
             }
           ],
           "habilidades_bncc": [
@@ -4446,7 +4452,7 @@
             "leitura de gráficos que induzem a erro"
           ],
           "termos_revisados": true,
-          "hash": "54e0de645e8beaed"
+          "hash": "24e32d43ef8d2a85"
         }
       ]
     }

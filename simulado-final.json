@@ -1,0 +1,2355 @@
+{
+  "titulo": "Simulado Final",
+  "subtitulo": "40 questões no estilo do processo seletivo da UPE",
+  "instrucoes": [
+    "São 40 questões de múltipla escolha, misturadas por assunto.",
+    "Tempo sugerido: 3 horas — o mesmo do exame real.",
+    "Não há penalidade por erro: não deixe nenhuma em branco.",
+    "A resolução de cada questão aparece assim que você marcar a resposta."
+  ],
+  "gerado_em": "2026-08-06T22:27:46.093971+00:00",
+  "questoes": [
+    {
+      "numero": 1,
+      "enunciado_md": "O número 0,1666… , escrito na forma de fração irredutível, é igual a",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "1/6",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "1/9",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "5/33",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "16/99",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "1/60",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Dízima **composta**: o 1 não se repete, apenas o 6. Uso o método do x:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "x = 0,1666…",
+            "10x = 1,666…",
+            "100x = 16,666…"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Subtraio as duas últimas linhas para cancelar a cauda infinita:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "100x − 10x = 16,666… − 1,666…",
+            "90x = 15",
+            "x = 15/90 = 1/6"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 2,
+      "enunciado_md": "Duas retas paralelas são cortadas por uma transversal. Dois ângulos alternos internos medem (5x − 30)° e (3x + 10)°. A medida de cada um desses ângulos é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "50°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "70°",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "90°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "110°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "130°",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Ângulos alternos internos são **congruentes**:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "5x − 30 = 3x + 10",
+            "2x = 40 → x = 20"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A questão pede a **medida**, e não o valor de x:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "5(20) − 30 = 70°"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 3,
+      "enunciado_md": "O valor da expressão (2x + 5)^2 − (2x − 5)^2 é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "10x",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "20x",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "40x",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "50",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Desenvolvo cada quadrado separadamente:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "(2x + 5)^2 = 4x^2 + 20x + 25",
+            "(2x − 5)^2 = 4x^2 − 20x + 25"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Subtraio, trocando o sinal de todos os termos do segundo:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "4x^2 + 20x + 25 − 4x^2 + 20x − 25",
+            "= 40x"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 4,
+      "enunciado_md": "Uma caixa em forma de bloco retangular mede 80 cm × 60 cm × 50 cm. O volume dessa caixa, em metros cúbicos, é",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "2,4 × 10^−3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "2,4 × 10^−2",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "2,4 × 10^−1",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "2,4 × 10^2",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "2,4 × 10^5",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Converto as medidas para metros antes de multiplicar:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "0,8 · 0,6 · 0,5",
+            "= 0,48 · 0,5 = 0,24 m³",
+            "= 2,4 × 10^−1 m³"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 5,
+      "enunciado_md": "Dois dados honestos são lançados simultaneamente. A probabilidade de o produto dos pontos obtidos ser um número ímpar é",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "1/4",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "1/3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "1/2",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "2/3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "3/4",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "O produto de dois números só é ímpar se **os dois** forem ímpares."
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "casos possíveis: 6 · 6 = 36",
+            "ímpares em um dado: 1, 3 e 5 → 3 opções",
+            "casos favoráveis: 3 · 3 = 9",
+            "P = 9/36 = 1/4"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 6,
+      "enunciado_md": "O preço de um produto sofreu um aumento de 25% e, em seguida, o novo preço recebeu um desconto de 20%. Em relação ao preço original, o preço final ficou",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "5% menor",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "5% maior",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "10% menor",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "25% maior",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "igual ao preço original",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Multiplico os fatores, um de cada vez:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "1,25 · 0,80 = 1,00"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "O fator total é 1, ou seja, o preço final é **100%** do original."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Não é coincidência: aumentar 1/4 e depois tirar 1/5 do novo valor devolve exatamente o preço inicial."
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 7,
+      "enunciado_md": "Uma escada de 13 m de comprimento está apoiada em uma parede vertical, com a base afastada 5 m do pé da parede. A altura, em metros, que a escada atinge na parede é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "9",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "10",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "12",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "14",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A escada é a hipotenusa:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "13^2 = 5^2 + h^2",
+            "169 = 25 + h^2",
+            "h^2 = 144 → h = 12 m"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "*É o terno pitagórico 5, 12, 13.*"
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 8,
+      "enunciado_md": "Em uma papelaria, 3 cadernos e 2 canetas custam R$ 34,00, enquanto 2 cadernos e 3 canetas custam R$ 31,00. O preço de uma caneta, em reais, é",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "3,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "4,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "5,00",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "6,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "8,00",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Sendo c o caderno e k a caneta:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "3c + 2k = 34",
+            "2c + 3k = 31"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Somando as duas equações:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "5c + 5k = 65 → c + k = 13"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Subtraindo a segunda da primeira:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "c − k = 3"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Somando essas duas últimas: 2c = 16 → c = 8, logo k = 5."
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 9,
+      "enunciado_md": "Em uma turma, 15 estudantes fizeram a prova na data marcada e obtiveram média 7,2. Outros 5 fizeram em segunda chamada e obtiveram média 8,4. A média da turma inteira é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "7,2",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "7,5",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "7,8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "8,0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "8,4",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Não se faz média de médias. Trabalho com as somas de pontos:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "15 · 7,2 = 108",
+            "5 · 8,4 = 42",
+            "108 + 42 = 150 pontos em 20 estudantes",
+            "150 ÷ 20 = 7,5"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 10,
+      "enunciado_md": "Um terreno retangular mede 250 m de comprimento por 400 m de largura. A área desse terreno, em hectares, é",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "0,001",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "0,01",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "0,1",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "1",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "10",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "A = 250 · 400 = 100 000 m²"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Como 1 hectare = 10 000 m²:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "100 000 ÷ 10 000 = 10 ha"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 11,
+      "enunciado_md": "O número √110 está compreendido entre os inteiros",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "9 e 10",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "10 e 11",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "11 e 12",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "12 e 13",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "13 e 14",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Prendo 110 entre dois quadrados perfeitos:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "100 < 110 < 121",
+            "√100 < √110 < √121",
+            "10 < √110 < 11"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 12,
+      "enunciado_md": "Um polígono regular tem cada ângulo interno medindo 160°. O número de lados desse polígono é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "12",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "15",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "16",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "18",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "20",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Caminho mais curto, pelo ângulo externo:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "a_e = 180 − 160 = 20°",
+            "n = 360 ÷ 20 = 18 lados"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 13,
+      "enunciado_md": "Uma função afim f é tal que f(2) = 1 e f(5) = 10. O valor de f(0) é",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "−5",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "−3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "5",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Taxa de variação:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "a = (10 − 1)/(5 − 2) = 9/3 = 3"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Substituo o ponto (2, 1) para achar b:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "1 = 3(2) + b → b = −5"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Como b = f(0), a resposta é **−5**."
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 14,
+      "enunciado_md": "Cinco moedas honestas são lançadas simultaneamente. A probabilidade de sair **pelo menos uma** coroa é",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "1/32",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "5/32",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "1/2",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "27/32",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "31/32",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Espaço amostral: 2^5 = 32 resultados."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Existe apenas **um** resultado sem nenhuma coroa (cara nas cinco moedas):"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "P(nenhuma coroa) = 1/32",
+            "P(pelo menos uma) = 1 − 1/32 = 31/32"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 15,
+      "enunciado_md": "Uma caixa d'água cilíndrica tem 2 m de diâmetro e 3 m de altura. Sua capacidade, em litros, usando π = 3,14, é aproximadamente",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "9 420",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "18 840",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "28 260",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "37 680",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "94 200",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "O enunciado deu o **diâmetro**:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "r = 2 ÷ 2 = 1 m",
+            "V = 3,14 · 1^2 · 3 = 9,42 m³",
+            "9,42 · 1 000 = 9 420 litros"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem usou 2 como raio chegou a 37 680 — a armadilha da alternativa d)."
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 16,
+      "enunciado_md": "Seis máquinas, funcionando 8 horas por dia, produzem 960 peças em 5 dias. Mantido o mesmo ritmo, o número de peças produzidas por 9 máquinas, funcionando 6 horas por dia, durante 4 dias, é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "576",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "648",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "720",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "864",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "960",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Regra de três composta. Todas as relações são diretas (mais máquinas, mais horas e mais dias produzem mais peças):"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "960/x = (6/9) · (8/6) · (5/4)"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Simplificando o lado direito passo a passo:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "(6/9) · (8/6) = 8/9",
+            "(8/9) · (5/4) = 40/36 = 10/9",
+            "960/x = 10/9",
+            "10x = 8 640 → x = 864 peças"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 17,
+      "enunciado_md": "Uma rampa de acesso tem 24 m de comprimento e forma um ângulo de 30° com o solo. A altura, em metros, atingida no topo dessa rampa é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "12",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "12√3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "20,8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "24",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A rampa é a hipotenusa e a altura é o cateto **oposto** ao ângulo de 30° → seno:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "sen 30° = h/24",
+            "1/2 = h/24",
+            "h = 12 m"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 18,
+      "enunciado_md": "Um terreno retangular tem comprimento 4 m maior que a largura e área de 96 m². O perímetro desse terreno, em metros, é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "28",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "32",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "36",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "40",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "44",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Largura x, comprimento x + 4:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "x(x + 4) = 96",
+            "x^2 + 4x − 96 = 0",
+            "Δ = 16 + 384 = 400, √400 = 20",
+            "x = (−4 ± 20)/2 → x = 8 (descarto a raiz negativa)"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Dimensões 8 m e 12 m. A questão pede o **perímetro**:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "P = 2(8 + 12) = 40 m"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 19,
+      "enunciado_md": "A mediana do conjunto de valores 5, 12, 8, 20, 15 e 9 é",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "9",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "10",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "10,5",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "12",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "15",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Primeiro **ordeno** os valores:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "5, 8, **9, 12**, 15, 20"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "São 6 valores (quantidade par), então a mediana é a média dos dois centrais:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "(9 + 12)/2 = 10,5"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 20,
+      "enunciado_md": "Quantos números de três algarismos **distintos** podem ser formados com os algarismos 0, 1, 2, 3 e 4?",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "36",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "48",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "60",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "100",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "125",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Começo pela posição mais restrita: a das centenas, onde o 0 não pode entrar."
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "1ª posição: 4 opções (1, 2, 3 ou 4)",
+            "2ª posição: 4 opções (o 0 volta a valer, mas um algarismo já foi usado)",
+            "3ª posição: 3 opções",
+            "4 · 4 · 3 = 48 números"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 21,
+      "enunciado_md": "Um capital de R$ 2 000,00 foi aplicado a juros compostos de 10% ao mês durante 3 meses. O montante resgatado ao final desse período foi de (use 1,1³ = 1,331)",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "R$ 2 200,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "R$ 2 420,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "R$ 2 600,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "R$ 2 662,00",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "R$ 2 700,00",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "M = C · (1 + i)^t",
+            "M = 2 000 · (1,1)^3",
+            "M = 2 000 · 1,331 = 2 662"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem usou juros simples obteve 2 600 (alternativa c)."
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 22,
+      "enunciado_md": "Em uma circunferência de centro O, um ângulo inscrito mede 38°. O ângulo central que enxerga o mesmo arco mede",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "19°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "38°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "76°",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "114°",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "152°",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "O ângulo central é o **dobro** do inscrito que enxerga o mesmo arco:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "38 · 2 = 76°"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem dividiu por 2 marcou 19° e inverteu a relação."
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 23,
+      "enunciado_md": "Um quadrado de 16 cm de lado tem, inscrito nele, um círculo que toca os quatro lados. A área da região do quadrado que fica **fora** do círculo, usando π = 3,14, é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "45,04 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "55,04 cm²",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "65,04 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "200,96 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "256,00 cm²",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "O círculo inscrito tem **diâmetro igual ao lado** do quadrado, logo r = 8 cm."
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "quadrado: 16 · 16 = 256 cm²",
+            "círculo: 3,14 · 64 = 200,96 cm²",
+            "sombreada: 256 − 200,96 = 55,04 cm²"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 24,
+      "enunciado_md": "Para x ≠ −7, a fração algébrica (x^2 − 49) ÷ (x^2 + 14x + 49) é equivalente a",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "(x − 7)/(x + 7)",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "(x + 7)/(x − 7)",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "x − 7",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "x − 49",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "1",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Fatoro numerador e denominador:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "x^2 − 49 = (x + 7)(x − 7)",
+            "x^2 + 14x + 49 = (x + 7)^2"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Cancelo o fator comum (x + 7):"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "= (x − 7)/(x + 7)"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 25,
+      "enunciado_md": "Em uma pesquisa com 200 pessoas, 120 afirmaram gostar do produto A, 90 do produto B e 40 afirmaram gostar dos dois. Escolhendo uma pessoa ao acaso, a probabilidade de ela gostar de A **ou** de B é",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "55%",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "60%",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "75%",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "80%",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "85%",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Uso a fórmula da união, subtraindo a interseção para não contar duas vezes quem gosta dos dois:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "120 + 90 − 40 = 170 pessoas",
+            "P = 170/200 = 0,85 = 85%"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem somou sem subtrair chegou a 210/200 > 1, o que é impossível."
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 26,
+      "enunciado_md": "Comprimindo-se 3,6 kg de um material em um recipiente de 450 cm³, obtém-se um material cuja densidade, em g/cm³, é",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "0,08",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "0,8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "8",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "80",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "800",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A densidade é pedida em g/cm³, mas a massa está em quilogramas:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "3,6 kg = 3 600 g",
+            "d = 3 600 ÷ 450 = 8 g/cm³"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem esqueceu de converter dividiu 3,6 por 450 e chegou a 0,008."
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 27,
+      "enunciado_md": "Duas figuras são semelhantes, com razão de semelhança igual a 4. Se a área da menor é 25 cm², a área da maior é",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "100 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "150 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "200 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "300 cm²",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "400 cm²",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A razão entre as **áreas** é o quadrado da razão de semelhança:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "k^2 = 4^2 = 16",
+            "25 · 16 = 400 cm²"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem multiplicou por 4 chegou a 100 (alternativa a)."
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 28,
+      "enunciado_md": "Um objeto é lançado verticalmente e sua altura, em metros, após t segundos, é dada por h(t) = −5t^2 + 40t. A altura máxima atingida, em metros, é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "40",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "80",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "100",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "160",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "320",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "a = −5, b = 40",
+            "t_V = −40/(2·(−5)) = 4 s",
+            "h(4) = −5(16) + 40(4)",
+            "h(4) = −80 + 160 = 80 m"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Cuidado: 4 é o **instante**, 80 é a **altura**."
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 29,
+      "enunciado_md": "A medida 0,0035 km, expressa em milímetros, corresponde a",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "35",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "350",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "3 500",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "35 000",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "350 000",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "De km para mm são 6 degraus para a direita:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "0,0035 km = 3,5 m",
+            "3,5 m = 3 500 mm"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 30,
+      "enunciado_md": "Um gráfico de setores representa a preferência de 600 pessoas por quatro atividades. Três das fatias correspondem a 30%, 25% e 20%. O número de pessoas representado pela quarta fatia é",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "150",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "180",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "200",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "240",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "300",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A quarta fatia é o que falta para 100%:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "100% − (30% + 25% + 20%) = 25%",
+            "0,25 · 600 = 150 pessoas"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 31,
+      "enunciado_md": "Uma pessoa gastou 1/4 do seu salário com aluguel e, do que restou, gastou 1/3 com alimentação. Se ainda lhe sobraram R$ 1 200,00, o salário dessa pessoa era de",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "R$ 2 400,00",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "R$ 2 800,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "R$ 3 000,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "R$ 3 200,00",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "R$ 3 600,00",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Chamo o salário de S. Depois do aluguel (1/4 de S) restou:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "S − (1/4)S = (3/4)S"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A alimentação consumiu 1/3 **do que restou**:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "(1/3) · (3/4)S = (1/4)S"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "O que sobrou:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "(3/4)S − (1/4)S = (1/2)S",
+            "(1/2)S = 1 200 → S = 2 400"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 32,
+      "enunciado_md": "A distância entre os pontos A(−1, 2) e B(11, −3) do plano cartesiano é",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "12",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "13",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "14",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "15",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "169",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "Δx = 11 − (−1) = 12",
+            "Δy = −3 − 2 = −5",
+            "d = √(12^2 + 5^2)",
+            "d = √(144 + 25) = √169 = 13"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem parou em 169 esqueceu de extrair a raiz."
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 33,
+      "enunciado_md": "Uma urna contém 4 bolas vermelhas e 6 bolas brancas. Duas bolas são retiradas sucessivamente, sem reposição. A probabilidade de ambas serem vermelhas é",
+      "estilo_banca": true,
+      "gabarito": "A",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "2/15",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "4/25",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "1/5",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "1/3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "2/5",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Total: 4 + 6 = 10 bolas."
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "1ª vermelha: 4/10"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Sem reposição, restam 9 bolas e 3 vermelhas:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "2ª vermelha: 3/9",
+            "P = (4/10)·(3/9) = 12/90 = 2/15"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem usou reposição chegou a (4/10)² = 4/25."
+        }
+      ],
+      "resposta_md": "alternativa a)"
+    },
+    {
+      "numero": 34,
+      "enunciado_md": "Fatorando completamente a expressão 5x^2 − 45, obtém-se",
+      "estilo_banca": true,
+      "gabarito": "B",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "5(x^2 − 9)",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "5(x + 3)(x − 3)",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "(5x + 9)(x − 5)",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "(5x + 3)(x − 15)",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "5(x − 3)^2",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Primeiro o fator comum 5:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "5x^2 − 45 = 5(x^2 − 9)"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "O que sobrou ainda é diferença de quadrados:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "= 5(x + 3)(x − 3)"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A alternativa a) está correta, mas **incompleta**."
+        }
+      ],
+      "resposta_md": "alternativa b)"
+    },
+    {
+      "numero": 35,
+      "enunciado_md": "Uma roda de raio 35 cm dá 200 voltas completas sem deslizar. A distância percorrida, em metros, usando π = 3,14, é",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "43,96",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "219,8",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "439,6",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "4 396",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "43 960",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Comprimento de uma volta:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "C = 2 · 3,14 · 35 = 219,8 cm",
+            "219,8 · 200 = 43 960 cm"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Convertendo para metros:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "43 960 ÷ 100 = 439,6 m"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 36,
+      "enunciado_md": "A planificação de um sólido geométrico é formada por dois triângulos congruentes e três retângulos. Esse sólido é",
+      "estilo_banca": true,
+      "gabarito": "E",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "uma pirâmide de base triangular",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "uma pirâmide de base quadrada",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "um cilindro",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "um prisma de base quadrangular",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "um prisma de base triangular",
+          "correta": true,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Dois triângulos são as bases e três retângulos são as faces laterais: trata-se de um **prisma de base triangular**."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A pirâmide de base triangular teria 4 triângulos; o prisma quadrangular teria dois quadriláteros e quatro retângulos."
+        }
+      ],
+      "resposta_md": "alternativa e)"
+    },
+    {
+      "numero": 37,
+      "enunciado_md": "O resultado de (6 × 10^5) ÷ (3 × 10^−2) , em notação científica, é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "2 × 10^3",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "2 × 10^−7",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "3 × 10^7",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "2 × 10^7",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "18 × 10^3",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Divido os números e subtraio os expoentes:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "6 ÷ 3 = 2",
+            "10^5 ÷ 10^−2 = 10^5 − (−2) = 10^7",
+            "= 2 × 10^7"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Muita atenção ao sinal: subtrair um número negativo equivale a somar."
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 38,
+      "enunciado_md": "Para ser aprovado, um estudante precisa de média aritmética igual ou superior a 6,0 nas quatro unidades do ano. Ele obteve 4,5; 5,5 e 6,0 nas três primeiras. A nota mínima que precisa obter na quarta unidade é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "6,0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "7,0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "7,5",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "8,0",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "8,5",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Soma necessária para média 6,0 em quatro unidades:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "6,0 · 4 = 24 pontos"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Soma já obtida:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "4,5 + 5,5 + 6,0 = 16 pontos",
+            "24 − 16 = 8,0"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    },
+    {
+      "numero": 39,
+      "enunciado_md": "Um observador, a 40 m da base de uma torre, avista o topo dela sob um ângulo de 45° com a horizontal. Aproximando-se 15 m da torre, o novo ângulo de visão do topo passa a ter tangente igual a",
+      "estilo_banca": true,
+      "gabarito": "C",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "0,625",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "1,0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "1,6",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "2,0",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "2,67",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "Na primeira posição, o ângulo é 45°, e a tangente relaciona os dois catetos:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "tg 45° = h/40 → 1 = h/40 → h = 40 m"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Aproximando-se 15 m, a nova distância é:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "40 − 15 = 25 m"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A altura da torre não muda, então:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "tg α = 40/25 = 1,6"
+          ]
+        }
+      ],
+      "resposta_md": "alternativa c)"
+    },
+    {
+      "numero": 40,
+      "enunciado_md": "Em uma turma de 10 estudantes, será formada uma dupla para representar a escola em uma competição. O número de duplas diferentes que podem ser formadas é",
+      "estilo_banca": true,
+      "gabarito": "D",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto_md": "20",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "B",
+          "texto_md": "30",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "C",
+          "texto_md": "40",
+          "correta": false,
+          "feedback_md": null
+        },
+        {
+          "letra": "D",
+          "texto_md": "45",
+          "correta": true,
+          "feedback_md": null
+        },
+        {
+          "letra": "E",
+          "texto_md": "90",
+          "correta": false,
+          "feedback_md": null
+        }
+      ],
+      "resolucao": [
+        {
+          "tipo": "texto",
+          "conteudo": "A ordem não importa: a dupla formada por Ana e Bruno é a mesma que a formada por Bruno e Ana. Logo é combinação:"
+        },
+        {
+          "tipo": "calculo",
+          "linhas": [
+            "C(10, 2) = (10 · 9)/2",
+            "= 90/2 = 45 duplas"
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Quem não dividiu por 2 respondeu 90 (alternativa e)."
+        }
+      ],
+      "resposta_md": "alternativa d)"
+    }
+  ]
+}
