@@ -1,0 +1,850 @@
+{
+  "gerado_em": "2026-08-06T02:29:37.681788+00:00",
+  "observacao": "Pré-curadoria feita por busca. Títulos e canal conferidos; conteúdo NÃO assistido. Revise antes de distribuir aos alunos.",
+  "conteudos": [
+    {
+      "codigo_curto": "M9-01",
+      "titulo": "Conjuntos numéricos e a reta real",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "rDEJDS5zJ3U",
+          "titulo": "CONJUNTOS NUMÉRICOS #01",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "hMmPidxIDiw",
+          "titulo": "DÍZIMA PERIÓDICA E FRAÇÃO GERATRIZ",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "Mg6Dym-bza8",
+          "titulo": "Por que esse 9? | Dízima Periódica",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-02",
+      "titulo": "Frações e decimais: as quatro operações",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "esFA9XaM08g",
+          "titulo": "OPERAÇÕES COM FRAÇÕES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-03",
+      "titulo": "Potenciação: propriedades e expoentes negativos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "dGOhsZqCJKc",
+          "titulo": "POTÊNCIAS e PROPRIEDADES das potências",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "ols5_MRupOA",
+          "titulo": "POTÊNCIA COM EXPOENTE NEGATIVO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "9l6Rbr42KuM",
+          "titulo": "POTÊNCIA COM EXPOENTE FRACIONÁRIO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-04",
+      "titulo": "Radiciação e números irracionais",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "5ulxKU0It6w",
+          "titulo": "SIMPLIFICAÇÃO DE RADICAIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "494171csjuw",
+          "titulo": "PROPRIEDADES DOS RADICAIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "vC8M5_q-SeA",
+          "titulo": "ADIÇÃO E SUBTRAÇÃO COM RADICAIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-05",
+      "titulo": "Notação científica e ordem de grandeza",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "1JBkreMDKSI",
+          "titulo": "Potências de base dez e Notação científica",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-06",
+      "titulo": "Porcentagem",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "ZSg7J22y6lQ",
+          "titulo": "PORCENTAGEM",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-07",
+      "titulo": "Médias: aritmética, ponderada e geométrica",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "wMjNqebDLu4",
+          "titulo": "MÉDIA ARITMÉTICA SIMPLES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "GIzwKJL33_g",
+          "titulo": "MÉDIA, MODA E MEDIANA",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-08",
+      "titulo": "Juros simples e juros compostos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "aZcETuhXxPw",
+          "titulo": "JUROS SIMPLES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "X652ApXFTJA",
+          "titulo": "JUROS COMPOSTOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-09",
+      "titulo": "Razão e proporção",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "Kf_YzZ0CnIs",
+          "titulo": "RAZÃO E PROPORÇÃO #01",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "H5It7WL5WMA",
+          "titulo": "GRANDEZAS DIRETA E INVERSAMENTE PROPORCIONAIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-10",
+      "titulo": "Regra de três e divisão proporcional",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "mnle8NcUYkQ",
+          "titulo": "REGRA DE TRÊS SIMPLES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "IPnIBS9h49M",
+          "titulo": "REGRA DE TRÊS COMPOSTA - EXERCÍCIOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "H5It7WL5WMA",
+          "titulo": "GRANDEZAS DIRETA E INVERSAMENTE PROPORCIONAIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-11",
+      "titulo": "Linguagem algébrica e valor numérico",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "3mpsJlDqChg",
+          "titulo": "EXPRESSÕES ALGÉBRICAS | REDUÇÃO DE TERMOS SEMELHANTES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-12",
+      "titulo": "Produtos notáveis",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "fk8CmDJxWC0",
+          "titulo": "PRODUTOS NOTÁVEIS - QUADRADO DA SOMA #01",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "I_Zeozv-Rw8",
+          "titulo": "PRODUTOS NOTÁVEIS - QUADRADO DA DIFERENÇA #02",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "IVxVxeDiP7M",
+          "titulo": "PRODUTO DA SOMA PELA DIFERENÇA #03",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-13",
+      "titulo": "Fatoração",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "bHIP8Ei5PFA",
+          "titulo": "FATORAÇÃO - FATOR COMUM EM EVIDÊNCIA | Aula 1",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "o1zqMDLpNvU",
+          "titulo": "FATORAÇÃO POR AGRUPAMENTO | Aula 2",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-14",
+      "titulo": "Frações algébricas e domínio de validade",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "rJtuB-VsmKI",
+          "titulo": "FRAÇÕES ALGÉBRICAS #01",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-16",
+      "titulo": "Sistemas de equações do 1º grau",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "Wk2ofyakSTs",
+          "titulo": "SISTEMA DE EQUAÇÕES DO 1º GRAU - MÉTODO DA ADIÇÃO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-17",
+      "titulo": "Equações do 2º grau",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "HCylt5HtFMs",
+          "titulo": "EQUAÇÃO DO 2 GRAU 9º ANO - aula 1",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "KarCkEGZqXA",
+          "titulo": "EQUAÇÃO DO 2 GRAU - FÓRMULA DE BHÁSKARA | AULA 2",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "GX2qKdb5ATE",
+          "titulo": "EQUAÇÃO DO 2º GRAU INCOMPLETA SEM FÓRMULA",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-19",
+      "titulo": "Função afim",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "KbvcwmMnv7c",
+          "titulo": "FUNÇÃO DO 1º GRAU | FUNÇÃO AFIM - AULA 1",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "u-pg5Pz_YUw",
+          "titulo": "ZERO DE UMA FUNÇÃO AFIM - AULA 4",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "EP2oefn05eY",
+          "titulo": "FUNÇÃO AFIM - LEI DE FORMAÇÃO - AULA 6",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-21",
+      "titulo": "Ângulos: conceitos e operações",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "AsFErmxt46c",
+          "titulo": "ÂNGULOS - RESOLUÇÃO DE EXERCÍCIOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-22",
+      "titulo": "Retas paralelas cortadas por uma transversal",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "P4-NL2FBtK0",
+          "titulo": "ÂNGULOS FORMADOS POR RETAS PARALELAS CORTADAS POR UMA TRANSVERSAL",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-24",
+      "titulo": "Polígonos: ângulos e diagonais",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "IU01Qcv_-Zg",
+          "titulo": "SOMA DOS ÂNGULOS INTERNOS DE UM POLÍGONO CONVEXO #9",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "NoErrr8HEys",
+          "titulo": "DIAGONAIS DE UM POLÍGONO #07",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "7pADvVbNcsg",
+          "titulo": "SOMA DOS ÂNGULOS EXTERNOS DE UM POLÍGONO CONVEXO #10",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-26",
+      "titulo": "Semelhança e Teorema de Tales",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "TeKvhnJgNYU",
+          "titulo": "SEMELHANÇA DE TRIÂNGULOS | TEOREMA DE TALES | 9º ano",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-27",
+      "titulo": "Teorema de Pitágoras e relações métricas",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "mFszQZAke7o",
+          "titulo": "RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "YBkhviGTcnM",
+          "titulo": "TEOREMA DE PITÁGORAS - EXERCÍCIOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-28",
+      "titulo": "Trigonometria no triângulo retângulo",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "D-E_A04ReTE",
+          "titulo": "SENO, COSSENO E TANGENTE - TRIGONOMETRIA",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "3sJwHnMuPr0",
+          "titulo": "TABELA TRIGONOMÉTRICA - ÂNGULOS NOTÁVEIS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-32",
+      "titulo": "Perímetro de figuras planas",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "3RKjclErNMo",
+          "titulo": "COMPRIMENTO DA CIRCUNFERÊNCIA - EXERCÍCIOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-36",
+      "titulo": "Volume: conceito e unidades",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "TN2zv_vSH70",
+          "titulo": "VOLUME | EXERCÍCIOS E CONVERSÃO DE UNIDADES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-37",
+      "titulo": "Volume de prismas retos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "TN2zv_vSH70",
+          "titulo": "VOLUME DO PARALELEPÍPEDO | EXERCÍCIOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-38",
+      "titulo": "Volume de cilindros retos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "zYLmWhH_qQk",
+          "titulo": "VOLUME DO CILINDRO | GEOMETRIA ESPACIAL",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-49",
+      "titulo": "Média, moda e mediana",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "GIzwKJL33_g",
+          "titulo": "MÉDIA, MODA E MEDIANA | MEDIDAS DE TENDÊNCIA CENTRAL",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "cQkiT3bDPM4",
+          "titulo": "MEDIANA | MÉDIA E MODA",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "wMjNqebDLu4",
+          "titulo": "MÉDIA ARITMÉTICA SIMPLES",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    }
+  ]
+}
