@@ -1,7 +1,7 @@
 /* Service Worker — deixa o app abrir e funcionar sem internet.
    Estratégia: cache-first para o casco e para os dados (conteúdo estável,
    versionado); o vídeo, que exige rede, degrada de forma explícita na tela. */
-const VERSAO = 'desbugando-v3-plano';
+const VERSAO = 'desbugando-v6-plano';
 const CASCO = [
   './', './index.html', './estilo.css', './app.js',
   './manifest.webmanifest', './icone-192.png', './icone-512.png',

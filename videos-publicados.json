@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-08-06T02:29:37.681788+00:00",
+  "gerado_em": "2026-08-06T10:12:32.220626+00:00",
   "observacao": "Pré-curadoria feita por busca. Títulos e canal conferidos; conteúdo NÃO assistido. Revise antes de distribuir aos alunos.",
   "conteudos": [
     {
@@ -451,6 +451,51 @@
       ]
     },
     {
+      "codigo_curto": "M9-15",
+      "titulo": "Equações do 1º grau",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "3LzFDVj0M7U",
+          "titulo": "Equação do Primeiro grau - aula 01",
+          "canal": "Marcos Aba",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "11Wck_ccQ64",
+          "titulo": "EQUAÇÃO DO PRIMEIRO GRAU - Aula 02",
+          "canal": "Marcos Aba",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "_4tKHAi9I8I",
+          "titulo": "EQUAÇÃO DO 1º GRAU",
+          "canal": "Marcos Aba",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
       "codigo_curto": "M9-16",
       "titulo": "Sistemas de equações do 1º grau",
       "videos": [
@@ -511,6 +556,38 @@
           "aprovado_por": "pré-curadoria assistida",
           "falhas_consecutivas": 0,
           "ultima_verificacao": null
+        },
+        {
+          "posicao": 4,
+          "youtube_id": "gZdb8S9zJMQ",
+          "titulo": "EQUAÇÃO do 2º GRAU: SOMA e PRODUTO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-18",
+      "titulo": "Funções: conceito e representações",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "JBs07Iik6DQ",
+          "titulo": "DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO - AULA 8",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
         }
       ]
     },
@@ -560,6 +637,25 @@
       ]
     },
     {
+      "codigo_curto": "M9-20",
+      "titulo": "Função quadrática",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "DCT9jRSAwfs",
+          "titulo": "COORDENADAS DO VÉRTICE DA PARÁBOLA - FUNÇÃO QUADRÁTICA - AULA 3",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
       "codigo_curto": "M9-21",
       "titulo": "Ângulos: conceitos e operações",
       "videos": [
@@ -591,6 +687,25 @@
           "score_total": null,
           "estado": "publicado",
           "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-23",
+      "titulo": "Triângulos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "KzzrV8zVShA",
+          "titulo": "SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
           "aprovado_por": "pré-curadoria assistida",
           "falhas_consecutivas": 0,
           "ultima_verificacao": null
@@ -636,6 +751,51 @@
           "score_total": null,
           "estado": "reserva",
           "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-25",
+      "titulo": "Circunferência: arcos e ângulos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "H06B-VG2i3g",
+          "titulo": "ÂNGULO CENTRAL E INSCRITO | ÂNGULOS NA CIRCUNFERÊNCIA",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "3nrKhqU94j4",
+          "titulo": "Ângulos na Circunferência — Geometria Plana (Aula 20)",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "ZbLVLWDjAeM",
+          "titulo": "Ângulos na Circunferência - Central e Inscrito",
+          "canal": "Matemática no Papel",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
           "aprovado_por": "pré-curadoria assistida",
           "falhas_consecutivas": 0,
           "ultima_verificacao": null
@@ -726,6 +886,115 @@
       ]
     },
     {
+      "codigo_curto": "M9-29",
+      "titulo": "Plano cartesiano: distância, ponto médio e áreas",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "FMgkN9SIDHQ",
+          "titulo": "Distância entre dois pontos e Ponto médio de um segmento",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "hQoQHOhZrRQ",
+          "titulo": "Geometria Analítica: distância, ponto médio e alinhamento",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "40GoqH9-uBM",
+          "titulo": "Geometria Analítica 01: Distância entre dois pontos",
+          "canal": "Matemática no Papel · nível médio",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-30",
+      "titulo": "Figuras espaciais: planificações e vistas",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "b31jJ7BKjAE",
+          "titulo": "PLANIFICAÇÃO DE SÓLIDOS GEOMÉTRICOS",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "iT0rWjQjpz4",
+          "titulo": "Planificação de sólidos geométricos",
+          "canal": "a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "mSL27huvhIQ",
+          "titulo": "PLANIFICAÇÃO DOS SÓLIDOS GEOMÉTRICOS",
+          "canal": "Profª Mari Calhau",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-31",
+      "titulo": "Unidades de medida de comprimento",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "Wsuzu9apfRc",
+          "titulo": "Conversão de Unidades de Medida",
+          "canal": "Brasil Escola · contexto de Física",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:41:38.580364+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
       "codigo_curto": "M9-32",
       "titulo": "Perímetro de figuras planas",
       "videos": [
@@ -738,6 +1007,57 @@
           "score_total": null,
           "estado": "publicado",
           "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-33",
+      "titulo": "Áreas de figuras planas",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "udOTEHMoUNA",
+          "titulo": "Áreas de figuras planas",
+          "canal": "Brasil Escola",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "chhhYlk9520",
+          "titulo": "ÁREAS DAS FIGURAS PLANAS | quadrado, retângulo, trapézio, losango",
+          "canal": "Método Curió",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-34",
+      "titulo": "Circunferência, círculo e setores",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "R-sjOtYdmHs",
+          "titulo": "ÁREA DO CÍRCULO | SETOR CIRCULAR",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
           "aprovado_por": "pré-curadoria assistida",
           "falhas_consecutivas": 0,
           "ultima_verificacao": null
@@ -802,6 +1122,282 @@
       ]
     },
     {
+      "codigo_curto": "M9-41",
+      "titulo": "Princípio fundamental da contagem",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "xC9RNdce-mg",
+          "titulo": "PRINCÍPIO FUNDAMENTAL DA CONTAGEM (PFC)",
+          "canal": "Gis com Giz",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "3qrupf2496g",
+          "titulo": "PRINCÍPIO FUNDAMENTAL DA CONTAGEM 8º ANO",
+          "canal": "Prof. Gisele Ramos",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "fRr6qrZFCM4",
+          "titulo": "Matemática do Zero | Princípio fundamental da contagem",
+          "canal": "Brasil Escola",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-43",
+      "titulo": "Permutações e agrupamentos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "3dm6pq6akQI",
+          "titulo": "Princípio Fundamental da Contagem - Análise Combinatória AULA 1",
+          "canal": "Professora Angela",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "Lfn5CzoSXkE",
+          "titulo": "Análise Combinatória 01: Princípio Multiplicativo",
+          "canal": "Matemática no Papel",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-44",
+      "titulo": "Probabilidade: conceito e espaço amostral",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "8g571hUvgeo",
+          "titulo": "PROBABILIDADE: CONCEITOS BÁSICOS (espaço amostral e eventos)",
+          "canal": "a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "E1KUIHAlLYg",
+          "titulo": "Cálculo de Probabilidades - Espaço Amostral",
+          "canal": "a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-45",
+      "titulo": "Probabilidade em problemas do cotidiano",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "_AaYS_kTvps",
+          "titulo": "CÁLCULO DE PROBABILIDADES",
+          "canal": "a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "AUrkhZLGVUw",
+          "titulo": "Probabilidade - Matemática - Aula 01",
+          "canal": "Marcos Aba",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "dbEsBe-wqco",
+          "titulo": "PROBABILIDADE | APRENDA AGORA!",
+          "canal": "a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T02:37:42.232484+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-46",
+      "titulo": "Evento complementar e união de eventos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "t_S9oaYvTUE",
+          "titulo": "Probabilidade da união de dois eventos",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "QkO3HJgzTrA",
+          "titulo": "PROBABILIDADE DA UNIÃO DE DOIS EVENTOS",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "PBBzePwLKtQ",
+          "titulo": "PROBABILIDADE DA UNIÃO DE DOIS EVENTOS",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-47",
+      "titulo": "Experimentos sucessivos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "U4QMZSudM1U",
+          "titulo": "Eventos independentes — Ensino Médio",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "k-loEsaxppY",
+          "titulo": "Probabilidade: eventos independentes",
+          "canal": "nível médio · a confirmar",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-48",
+      "titulo": "Estatística: tabelas de frequência",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "Lx7WYv1S1JM",
+          "titulo": "ESTATÍSTICA: frequência absoluta, relativa, porcentagem e gráficos",
+          "canal": "Matemática Simples & Prática",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 2,
+          "youtube_id": "E1-uCR07CaI",
+          "titulo": "Frequência absoluta e frequência relativa",
+          "canal": "Matemática no Papel",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        },
+        {
+          "posicao": 3,
+          "youtube_id": "j45spu8mIQw",
+          "titulo": "Frequência relativa",
+          "canal": "Brasil Escola",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "reserva",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
       "codigo_curto": "M9-49",
       "titulo": "Média, moda e mediana",
       "videos": [
@@ -840,6 +1436,25 @@
           "score_total": null,
           "estado": "reserva",
           "aprovado_em": "2026-08-06T02:29:37.681788+00:00",
+          "aprovado_por": "pré-curadoria assistida",
+          "falhas_consecutivas": 0,
+          "ultima_verificacao": null
+        }
+      ]
+    },
+    {
+      "codigo_curto": "M9-50",
+      "titulo": "Leitura e interpretação de gráficos",
+      "videos": [
+        {
+          "posicao": 1,
+          "youtube_id": "Lx7WYv1S1JM",
+          "titulo": "ESTATÍSTICA: frequência, porcentagem e GRÁFICOS",
+          "canal": "Matemática Simples & Prática",
+          "duracao_seg": null,
+          "score_total": null,
+          "estado": "publicado",
+          "aprovado_em": "2026-08-06T10:12:32.220626+00:00",
           "aprovado_por": "pré-curadoria assistida",
           "falhas_consecutivas": 0,
           "ultima_verificacao": null
