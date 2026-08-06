@@ -1,14 +1,14 @@
 /* Service Worker — deixa o app abrir e funcionar sem internet.
    Estratégia: cache-first para o casco e para os dados (conteúdo estável,
    versionado); o vídeo, que exige rede, degrada de forma explícita na tela. */
-const VERSAO = 'desbugando-v1';
+const VERSAO = 'desbugando-v2-plano';
 const CASCO = [
-  './', './index.html', './css/estilo.css', './js/app.js',
-  './manifest.webmanifest', './icons/icone-192.png', './icons/icone-512.png',
-  './dados/indice.json',
-  './dados/matematica-9ano-vol1.json', './dados/matematica-9ano-vol2.json',
-  './dados/matematica-9ano-vol3.json', './dados/matematica-9ano-vol4.json',
-  './dados/matematica-9ano-vol5.json'
+  './', './index.html', './estilo.css', './app.js',
+  './manifest.webmanifest', './icone-192.png', './icone-512.png',
+  './indice.json',
+  './matematica-9ano-vol1.json', './matematica-9ano-vol2.json',
+  './matematica-9ano-vol3.json', './matematica-9ano-vol4.json',
+  './matematica-9ano-vol5.json'
 ];
 
 self.addEventListener('install', e => {

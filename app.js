@@ -50,14 +50,14 @@ const mmss = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 
 /* ---------------------------------------------------------------- carga */
 async function carregar(){
-  APP.indice = await (await fetch('dados/indice.json')).json();
+  APP.indice = await (await fetch('indice.json')).json();
   await Promise.all(APP.indice.volumes.map(async v => {
-    const j = await (await fetch('dados/' + v.arquivo)).json();
+    const j = await (await fetch(v.arquivo)).json();
     APP.volumes[v.numero] = j;
     j.capitulos[0].conteudos.forEach(c => APP.porCodigo[c.codigo_curto] = {c, vol:v.numero});
   }));
   try {
-    const r = await fetch('dados/videos-publicados.json');
+    const r = await fetch('videos-publicados.json');
     if (r.ok){
       const j = await r.json();
       j.conteudos.forEach(c => APP.videos[c.codigo_curto] =
