@@ -1,0 +1,753 @@
+{
+  "disciplina": "Matemática",
+  "serie": "9º ano",
+  "versao": "1.0.0",
+  "prefixo_codigo": "M9",
+  "volumes": [
+    {
+      "numero": 1,
+      "titulo": "Números",
+      "arquivo": "matematica-9ano-vol1.json",
+      "conteudos": [
+        {
+          "codigo_curto": "M9-01",
+          "numero_aula": 1,
+          "titulo": "Conjuntos numéricos e a reta real",
+          "slug": "conjuntos-numericos-e-a-reta-real",
+          "tema": "conjuntos_numericos",
+          "pagina_pdf": 6,
+          "termos": [
+            "conjuntos numéricos 9 ano",
+            "números racionais e irracionais",
+            "fração geratriz dízima periódica",
+            "localizar raiz quadrada na reta numérica"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-02",
+          "numero_aula": 2,
+          "titulo": "Frações e decimais: as quatro operações",
+          "slug": "fracoes-e-decimais-as-quatro-operacoes",
+          "tema": "operacoes_fracoes",
+          "pagina_pdf": 16,
+          "termos": [
+            "operações com frações 9 ano",
+            "adição e subtração de frações com mmc",
+            "multiplicação e divisão de frações",
+            "fração de uma quantidade"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-03",
+          "numero_aula": 3,
+          "titulo": "Potenciação: propriedades e expoentes negativos",
+          "slug": "potenciacao-propriedades-e-expoentes-negativos",
+          "tema": "potenciacao",
+          "pagina_pdf": 25,
+          "termos": [
+            "potenciação propriedades 9 ano",
+            "potência com expoente negativo",
+            "propriedades da potenciação exercícios",
+            "potência com expoente fracionário"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-04",
+          "numero_aula": 4,
+          "titulo": "Radiciação e números irracionais",
+          "slug": "radiciacao-e-numeros-irracionais",
+          "tema": "radiciacao",
+          "pagina_pdf": 33,
+          "termos": [
+            "radiciação 9 ano",
+            "simplificação de radicais",
+            "operações com radicais",
+            "racionalização de denominadores"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-05",
+          "numero_aula": 5,
+          "titulo": "Notação científica e ordem de grandeza",
+          "slug": "notacao-cientifica-e-ordem-de-grandeza",
+          "tema": "notacao_cientifica",
+          "pagina_pdf": 42,
+          "termos": [
+            "notação científica 9 ano",
+            "operações com notação científica",
+            "potências de dez conversão"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-06",
+          "numero_aula": 6,
+          "titulo": "Porcentagem",
+          "slug": "porcentagem",
+          "tema": "porcentagem",
+          "pagina_pdf": 50,
+          "termos": [
+            "porcentagem 9 ano",
+            "fator multiplicativo aumento e desconto",
+            "aumentos e descontos sucessivos",
+            "variação percentual"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-07",
+          "numero_aula": 7,
+          "titulo": "Médias: aritmética, ponderada e geométrica",
+          "slug": "medias-aritmetica-ponderada-e-geometrica",
+          "tema": "medias",
+          "pagina_pdf": 58,
+          "termos": [
+            "média aritmética simples e ponderada",
+            "média geométrica",
+            "média ponderada exercícios"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-08",
+          "numero_aula": 8,
+          "titulo": "Juros simples e juros compostos",
+          "slug": "juros-simples-e-juros-compostos",
+          "tema": "juros",
+          "pagina_pdf": 66,
+          "termos": [
+            "juros simples e compostos 9 ano",
+            "juros simples fórmula exercícios",
+            "juros compostos montante"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-09",
+          "numero_aula": 9,
+          "titulo": "Razão e proporção",
+          "slug": "razao-e-proporcao",
+          "tema": "razao_proporcao",
+          "pagina_pdf": 74,
+          "termos": [
+            "razão e proporção 9 ano",
+            "grandezas diretamente e inversamente proporcionais",
+            "escala em mapas matemática",
+            "densidade e velocidade média razão"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-10",
+          "numero_aula": 10,
+          "titulo": "Regra de três e divisão proporcional",
+          "slug": "regra-de-tres-e-divisao-proporcional",
+          "tema": "regra_de_tres",
+          "pagina_pdf": 83,
+          "termos": [
+            "regra de três simples e composta",
+            "regra de três inversa",
+            "divisão em partes proporcionais"
+          ],
+          "termos_revisados": true
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Álgebra",
+      "arquivo": "matematica-9ano-vol2.json",
+      "conteudos": [
+        {
+          "codigo_curto": "M9-11",
+          "numero_aula": 11,
+          "titulo": "Linguagem algébrica e valor numérico",
+          "slug": "linguagem-algebrica-e-valor-numerico",
+          "tema": "expressoes_algebricas",
+          "pagina_pdf": 6,
+          "termos": [
+            "linguagem algébrica e valor numérico",
+            "expressões algébricas termos semelhantes",
+            "operações com polinômios 9 ano"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-12",
+          "numero_aula": 12,
+          "titulo": "Produtos notáveis",
+          "slug": "produtos-notaveis",
+          "tema": "produtos_notaveis",
+          "pagina_pdf": 13,
+          "termos": [
+            "produtos notáveis 9 ano",
+            "quadrado da soma e da diferença",
+            "produto da soma pela diferença"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-13",
+          "numero_aula": 13,
+          "titulo": "Fatoração",
+          "slug": "fatoracao",
+          "tema": "fatoracao",
+          "pagina_pdf": 20,
+          "termos": [
+            "fatoração de expressões algébricas 9 ano",
+            "fator comum e agrupamento",
+            "diferença de dois quadrados",
+            "trinômio quadrado perfeito"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-14",
+          "numero_aula": 14,
+          "titulo": "Frações algébricas e domínio de validade",
+          "slug": "fracoes-algebricas-e-dominio-de-validade",
+          "tema": "fracoes_algebricas",
+          "pagina_pdf": 27,
+          "termos": [
+            "frações algébricas 9 ano",
+            "condição de existência de fração algébrica",
+            "simplificação de frações algébricas"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-15",
+          "numero_aula": 15,
+          "titulo": "Equações do 1º grau",
+          "slug": "equacoes-do-1-grau",
+          "tema": "equacao_1grau",
+          "pagina_pdf": 33,
+          "termos": [
+            "equação do 1 grau 9 ano",
+            "equação do primeiro grau com frações",
+            "problemas com equação do 1 grau"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-16",
+          "numero_aula": 16,
+          "titulo": "Sistemas de equações do 1º grau",
+          "slug": "sistemas-de-equacoes-do-1-grau",
+          "tema": "sistemas_1grau",
+          "pagina_pdf": 42,
+          "termos": [
+            "sistema de equações do 1 grau",
+            "método da substituição sistemas",
+            "método da adição sistemas",
+            "problemas com sistemas de equações"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-17",
+          "numero_aula": 17,
+          "titulo": "Equações do 2º grau",
+          "slug": "equacoes-do-2-grau",
+          "tema": "equacao_2grau",
+          "pagina_pdf": 50,
+          "termos": [
+            "equação do 2 grau 9 ano",
+            "fórmula de Bhaskara",
+            "equações do 2 grau incompletas",
+            "soma e produto das raízes"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-18",
+          "numero_aula": 18,
+          "titulo": "Funções: conceito e representações",
+          "slug": "funcoes-conceito-e-representacoes",
+          "tema": "conceito_funcao",
+          "pagina_pdf": 59,
+          "termos": [
+            "conceito de função 9 ano",
+            "domínio e imagem de uma função",
+            "interpretação de gráficos de função"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-19",
+          "numero_aula": 19,
+          "titulo": "Função afim",
+          "slug": "funcao-afim",
+          "tema": "funcao_afim",
+          "pagina_pdf": 66,
+          "termos": [
+            "função afim 9 ano",
+            "gráfico da função afim",
+            "coeficiente angular e linear",
+            "zero da função afim"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-20",
+          "numero_aula": 20,
+          "titulo": "Função quadrática",
+          "slug": "funcao-quadratica",
+          "tema": "funcao_quadratica",
+          "pagina_pdf": 74,
+          "termos": [
+            "função quadrática 9 ano",
+            "gráfico da parábola concavidade",
+            "vértice da parábola máximo e mínimo"
+          ],
+          "termos_revisados": true
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Geometria",
+      "arquivo": "matematica-9ano-vol3.json",
+      "conteudos": [
+        {
+          "codigo_curto": "M9-21",
+          "numero_aula": 21,
+          "titulo": "Ângulos: conceitos e operações",
+          "slug": "angulos-conceitos-e-operacoes",
+          "tema": "angulos",
+          "pagina_pdf": 5,
+          "termos": [
+            "ângulos complementares e suplementares",
+            "ângulos opostos pelo vértice",
+            "operações com graus e minutos"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-22",
+          "numero_aula": 22,
+          "titulo": "Retas paralelas cortadas por uma transversal",
+          "slug": "retas-paralelas-cortadas-por-uma-transversal",
+          "tema": "paralelas_transversal",
+          "pagina_pdf": 12,
+          "termos": [
+            "retas paralelas cortadas por uma transversal",
+            "ângulos alternos internos e correspondentes",
+            "ângulos colaterais internos exercícios"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-23",
+          "numero_aula": 23,
+          "titulo": "Triângulos",
+          "slug": "triangulos",
+          "tema": "triangulos",
+          "pagina_pdf": 18,
+          "termos": [
+            "soma dos ângulos internos de um triângulo",
+            "teorema do ângulo externo",
+            "condição de existência de um triângulo"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-24",
+          "numero_aula": 24,
+          "titulo": "Polígonos: ângulos e diagonais",
+          "slug": "poligonos-angulos-e-diagonais",
+          "tema": "poligonos",
+          "pagina_pdf": 25,
+          "termos": [
+            "soma dos ângulos internos de um polígono",
+            "número de diagonais de um polígono",
+            "ângulos de polígonos regulares"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-25",
+          "numero_aula": 25,
+          "titulo": "Circunferência: arcos e ângulos",
+          "slug": "circunferencia-arcos-e-angulos",
+          "tema": "circunferencia",
+          "pagina_pdf": 31,
+          "termos": [
+            "ângulo central e ângulo inscrito",
+            "relações entre arcos e ângulos na circunferência",
+            "elementos da circunferência"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-26",
+          "numero_aula": 26,
+          "titulo": "Semelhança e Teorema de Tales",
+          "slug": "semelhanca-e-teorema-de-tales",
+          "tema": "semelhanca_tales",
+          "pagina_pdf": 37,
+          "termos": [
+            "semelhança de triângulos 9 ano",
+            "teorema de Tales",
+            "razão entre áreas de figuras semelhantes"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-27",
+          "numero_aula": 27,
+          "titulo": "Teorema de Pitágoras e relações métricas",
+          "slug": "teorema-de-pitagoras-e-relacoes-metricas",
+          "tema": "pitagoras_relacoes",
+          "pagina_pdf": 44,
+          "termos": [
+            "teorema de Pitágoras 9 ano",
+            "relações métricas no triângulo retângulo",
+            "aplicações do teorema de Pitágoras"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-28",
+          "numero_aula": 28,
+          "titulo": "Trigonometria no triângulo retângulo",
+          "slug": "trigonometria-no-triangulo-retangulo",
+          "tema": "trigonometria_retangulo",
+          "pagina_pdf": 51,
+          "termos": [
+            "trigonometria no triângulo retângulo",
+            "seno cosseno e tangente 30 45 60",
+            "cálculo de distâncias inacessíveis"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-29",
+          "numero_aula": 29,
+          "titulo": "Plano cartesiano: distância, ponto médio e áreas",
+          "slug": "plano-cartesiano-distancia-ponto-medio-e-areas",
+          "tema": "plano_cartesiano",
+          "pagina_pdf": 57,
+          "termos": [
+            "distância entre dois pontos no plano cartesiano",
+            "ponto médio de um segmento",
+            "área de figuras no plano cartesiano"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-30",
+          "numero_aula": 30,
+          "titulo": "Figuras espaciais: planificações e vistas",
+          "slug": "figuras-espaciais-planificacoes-e-vistas",
+          "tema": "solidos_planificacoes",
+          "pagina_pdf": 64,
+          "termos": [
+            "planificação de sólidos geométricos",
+            "vistas ortogonais de sólidos",
+            "poliedros e corpos redondos"
+          ],
+          "termos_revisados": true
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Grandezas e Medidas",
+      "arquivo": "matematica-9ano-vol4.json",
+      "conteudos": [
+        {
+          "codigo_curto": "M9-31",
+          "numero_aula": 31,
+          "titulo": "Unidades de medida de comprimento",
+          "slug": "unidades-de-medida-de-comprimento",
+          "tema": "unidades_comprimento",
+          "pagina_pdf": 5,
+          "termos": [
+            "unidades de medida de comprimento",
+            "conversão de unidades de comprimento",
+            "sistema internacional de unidades"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-32",
+          "numero_aula": 32,
+          "titulo": "Perímetro de figuras planas",
+          "slug": "perimetro-de-figuras-planas",
+          "tema": "perimetro",
+          "pagina_pdf": 10,
+          "termos": [
+            "perímetro de figuras planas",
+            "comprimento da circunferência",
+            "diferença entre perímetro e área"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-33",
+          "numero_aula": 33,
+          "titulo": "Áreas de figuras planas",
+          "slug": "areas-de-figuras-planas",
+          "tema": "areas_planas",
+          "pagina_pdf": 16,
+          "termos": [
+            "área de figuras planas 9 ano",
+            "área do trapézio e do losango",
+            "unidades de área e hectare"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-34",
+          "numero_aula": 34,
+          "titulo": "Circunferência, círculo e setores",
+          "slug": "circunferencia-circulo-e-setores",
+          "tema": "circulo_setores",
+          "pagina_pdf": 22,
+          "termos": [
+            "área do círculo e comprimento da circunferência",
+            "área do setor circular",
+            "área da coroa circular"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-35",
+          "numero_aula": 35,
+          "titulo": "Áreas de figuras compostas e regiões sombreadas",
+          "slug": "areas-de-figuras-compostas-e-regioes-sombreadas",
+          "tema": "areas_compostas",
+          "pagina_pdf": 28,
+          "termos": [
+            "área de figuras compostas",
+            "área de regiões sombreadas",
+            "área por decomposição de figuras"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-36",
+          "numero_aula": 36,
+          "titulo": "Volume: conceito e unidades",
+          "slug": "volume-conceito-e-unidades",
+          "tema": "volume_conceito",
+          "pagina_pdf": 34,
+          "termos": [
+            "unidades de medida de volume",
+            "conversão de metro cúbico para centímetro cúbico",
+            "volume conceito 9 ano"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-37",
+          "numero_aula": 37,
+          "titulo": "Volume de prismas retos",
+          "slug": "volume-de-prismas-retos",
+          "tema": "volume_prismas",
+          "pagina_pdf": 39,
+          "termos": [
+            "volume de prismas retos",
+            "volume do paralelepípedo e do cubo",
+            "volume de prisma de base triangular"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-38",
+          "numero_aula": 38,
+          "titulo": "Volume de cilindros retos",
+          "slug": "volume-de-cilindros-retos",
+          "tema": "volume_cilindros",
+          "pagina_pdf": 45,
+          "termos": [
+            "volume do cilindro",
+            "área total do cilindro",
+            "problemas com volume de cilindro"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-39",
+          "numero_aula": 39,
+          "titulo": "Capacidade e problemas do cotidiano",
+          "slug": "capacidade-e-problemas-do-cotidiano",
+          "tema": "capacidade",
+          "pagina_pdf": 50,
+          "termos": [
+            "capacidade litro e mililitro",
+            "relação entre volume e capacidade",
+            "problemas de vazão e reservatório"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-40",
+          "numero_aula": 40,
+          "titulo": "Medidas nas ciências e potências de dez",
+          "slug": "medidas-nas-ciencias-e-potencias-de-dez",
+          "tema": "potencias_de_dez",
+          "pagina_pdf": 56,
+          "termos": [
+            "notação científica aplicada",
+            "prefixos do sistema internacional",
+            "ordem de grandeza de medidas"
+          ],
+          "termos_revisados": true
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Probabilidade e Estatística",
+      "arquivo": "matematica-9ano-vol5.json",
+      "conteudos": [
+        {
+          "codigo_curto": "M9-41",
+          "numero_aula": 41,
+          "titulo": "Princípio fundamental da contagem",
+          "slug": "principio-fundamental-da-contagem",
+          "tema": "contagem_pfc",
+          "pagina_pdf": 5,
+          "termos": [
+            "princípio fundamental da contagem",
+            "princípio multiplicativo exercícios",
+            "diagrama de árvore contagem"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-42",
+          "numero_aula": 42,
+          "titulo": "Contagem com restrições e a técnica do complementar",
+          "slug": "contagem-com-restricoes-e-a-tecnica-do-complementar",
+          "tema": "contagem_restricoes",
+          "pagina_pdf": 11,
+          "termos": [
+            "contagem com restrições",
+            "problemas de contagem pelo menos um",
+            "contagem com algarismos distintos"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-43",
+          "numero_aula": 43,
+          "titulo": "Permutações e agrupamentos",
+          "slug": "permutacoes-e-agrupamentos",
+          "tema": "permutacoes_combinacoes",
+          "pagina_pdf": 17,
+          "termos": [
+            "permutação simples e com repetição",
+            "anagramas de palavras",
+            "combinação simples exercícios"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-44",
+          "numero_aula": 44,
+          "titulo": "Probabilidade: conceito e espaço amostral",
+          "slug": "probabilidade-conceito-e-espaco-amostral",
+          "tema": "espaco_amostral",
+          "pagina_pdf": 23,
+          "termos": [
+            "espaço amostral e evento",
+            "probabilidade experimento aleatório",
+            "probabilidade com dois dados"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-45",
+          "numero_aula": 45,
+          "titulo": "Probabilidade em problemas do cotidiano",
+          "slug": "probabilidade-em-problemas-do-cotidiano",
+          "tema": "probabilidade_basica",
+          "pagina_pdf": 29,
+          "termos": [
+            "probabilidade problemas do cotidiano",
+            "probabilidade a partir de tabela",
+            "cálculo de probabilidade em porcentagem"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-46",
+          "numero_aula": 46,
+          "titulo": "Evento complementar e união de eventos",
+          "slug": "evento-complementar-e-uniao-de-eventos",
+          "tema": "eventos_complementar_uniao",
+          "pagina_pdf": 35,
+          "termos": [
+            "probabilidade do evento complementar",
+            "probabilidade da união de eventos",
+            "probabilidade pelo menos um"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-47",
+          "numero_aula": 47,
+          "titulo": "Experimentos sucessivos",
+          "slug": "experimentos-sucessivos",
+          "tema": "eventos_sucessivos",
+          "pagina_pdf": 41,
+          "termos": [
+            "probabilidade com e sem reposição",
+            "eventos independentes e dependentes",
+            "probabilidade de eventos sucessivos"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-48",
+          "numero_aula": 48,
+          "titulo": "Estatística: tabelas de frequência",
+          "slug": "estatistica-tabelas-de-frequencia",
+          "tema": "tabelas_frequencia",
+          "pagina_pdf": 47,
+          "termos": [
+            "tabela de frequência absoluta e relativa",
+            "estatística população e amostra",
+            "frequência relativa em porcentagem"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-49",
+          "numero_aula": 49,
+          "titulo": "Média, moda e mediana",
+          "slug": "media-moda-e-mediana",
+          "tema": "medidas_centrais",
+          "pagina_pdf": 52,
+          "termos": [
+            "média moda e mediana",
+            "medidas de tendência central",
+            "mediana com número par de dados"
+          ],
+          "termos_revisados": true
+        },
+        {
+          "codigo_curto": "M9-50",
+          "numero_aula": 50,
+          "titulo": "Leitura e interpretação de gráficos",
+          "slug": "leitura-e-interpretacao-de-graficos",
+          "tema": "graficos",
+          "pagina_pdf": 59,
+          "termos": [
+            "interpretação de gráficos estatística",
+            "gráfico de setores e de barras",
+            "leitura de gráficos que induzem a erro"
+          ],
+          "termos_revisados": true
+        }
+      ]
+    }
+  ]
+}

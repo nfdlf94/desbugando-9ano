@@ -1,0 +1,4166 @@
+{
+  "disciplina": "Matemática",
+  "serie": "9º ano",
+  "volume": {
+    "numero": 3,
+    "titulo": "Geometria",
+    "descricao": "Ângulos, polígonos, circunferência, semelhança, Pitágoras, trigonometria, plano cartesiano e sólidos"
+  },
+  "versao": "1.0.0",
+  "prefixo_codigo": "M9",
+  "total_paginas_pdf": 82,
+  "capitulos": [
+    {
+      "titulo": "Geometria",
+      "ordem": 1,
+      "conteudos": [
+        {
+          "codigo_curto": "M9-21",
+          "numero_aula": 21,
+          "titulo": "Ângulos: conceitos e operações",
+          "slug": "angulos-conceitos-e-operacoes",
+          "tema": "angulos",
+          "chave_pdf": "a21",
+          "pagina_pdf": 5,
+          "objetivo_aula": "Ângulo é a medida de uma **abertura**.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Ângulo é a medida de uma **abertura**. Ele está na inclinação de uma rampa, na abertura de uma tesoura, no giro de um ponteiro. Toda a geometria da prova — paralelas, triângulos, polígonos, circunferência e trigonometria — começa aqui. É uma aula curta, mas é a fundação de todas as outras.",
+          "subtopicos": [
+            {
+              "titulo": "Grau, minuto e segundo",
+              "nivel": 2,
+              "ordem": 1,
+              "texto_md": [
+                "O grau é dividido em partes menores, exatamente como a hora:"
+              ]
+            },
+            {
+              "titulo": "Relações entre ângulos",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Relação | Quando acontece | Exemplo\n**Complementares** | A soma é 90° | 30° e 60°\n**Suplementares** | A soma é 180° | 50° e 130°\n**Replementares** | A soma é 360° | 110° e 250°"
+              ]
+            },
+            {
+              "titulo": "Ângulos opostos pelo vértice (o.p.v.)",
+              "nivel": 2,
+              "ordem": 3,
+              "texto_md": [
+                "Quando duas retas se cruzam, formam-se quatro ângulos. Os que ficam “de frente” um para o outro são **opostos pelo vértice** e têm **sempre a mesma medida**.",
+                "**Por que são iguais?** Repare que **a** e **b** juntos formam um ângulo raso (180°). Do outro lado, o segundo **b** também forma 180° com o segundo **a**. Como os dois são suplementos do mesmo ângulo, só podem ser iguais."
+              ]
+            },
+            {
+              "titulo": "Bissetriz",
+              "nivel": 2,
+              "ordem": 4,
+              "texto_md": []
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "ÂNGULO",
+              "linhas_md": [
+                "Ângulo é a região do plano determinada por **duas semirretas de mesma origem**. Essa origem é o **vértice**, e as semirretas são os **lados**.",
+                "Medimos ângulos em **graus**. Uma volta completa vale 360°; meia volta, 180°; um quarto de volta, 90°."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "CUIDADO NA HORA DE SOMAR",
+              "linhas_md": [
+                "Ao somar 42° 35′ com 20° 40′, os minutos dão 75′. Como 75′ > 60′, transformamos: 75′ = 1° 15′.",
+                "Resultado: 42° 35′ + 20° 40′ = 62° 75′ = **63° 15′**.",
+                "É o mesmo raciocínio de somar 1h35min com 20min."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "COMO NÃO CONFUNDIR",
+              "linhas_md": [
+                "**C**omplementar → **C**anto reto → 90°.",
+                "**S**uplementar → **S**emivolta (ângulo raso) → 180°.",
+                "O complemento de x é **90 − x**. O suplemento de x é **180 − x**."
+              ]
+            },
+            {
+              "tipo": "def",
+              "titulo": "BISSETRIZ",
+              "linhas_md": [
+                "É a semirreta que parte do vértice e divide o ângulo em **duas partes iguais**.",
+                "Se um ângulo de 70° é dividido por sua bissetriz, formam-se dois ângulos de 35°."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Trocar complementar (90°) por suplementar (180°).",
+                "Ao somar graus e minutos, esquecer de converter os minutos que passam de 60.",
+                "Achar que ângulos opostos pelo vértice são suplementares — eles são **iguais**. Suplementares são os **adjacentes**.",
+                "Responder só o valor de x quando a questão pede os dois ângulos."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "1° = 60′ (sessenta minutos) · 1′ = 60″ (sessenta segundos)"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Dois ângulos são complementares e um deles mede o dobro do outro. Quais são suas medidas?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Nomeie",
+                  "linhas_md": [
+                    "menor ângulo: x",
+                    "maior ângulo: 2x"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Use a definição de complementares",
+                  "linhas_md": [
+                    "x + 2x = 90"
+                  ],
+                  "comentario_md": "Complementares significa que a soma é 90°."
+                },
+                {
+                  "titulo": "Passo 3 — Resolva",
+                  "linhas_md": [
+                    "3x = 90",
+                    "x = 30"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Responda os dois",
+                  "linhas_md": [
+                    "menor: 30°",
+                    "maior: 2 · 30 = 60°",
+                    "conferindo: 30 + 60 = 90 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 30° e 60°"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "O suplemento de um ângulo é igual ao triplo do seu complemento. Qual é esse ângulo?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Escreva cada expressão",
+                  "linhas_md": [
+                    "ângulo: x",
+                    "suplemento: 180 − x",
+                    "complemento: 90 − x"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Traduza a frase em equação",
+                  "linhas_md": [
+                    "180 − x = 3(90 − x)"
+                  ],
+                  "comentario_md": "“É igual ao triplo do complemento” significa multiplicar o complemento por 3."
+                },
+                {
+                  "titulo": "Passo 3 — Aplique a distributiva",
+                  "linhas_md": [
+                    "180 − x = 270 − 3x"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Isole x",
+                  "linhas_md": [
+                    "−x + 3x = 270 − 180",
+                    "2x = 90",
+                    "x = 45"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Verificação",
+                  "linhas_md": [
+                    "suplemento: 180 − 45 = 135",
+                    "complemento: 90 − 45 = 45",
+                    "triplo do complemento: 3 · 45 = 135 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 45°"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Determine o complemento e o suplemento de: a) 25° b) 68° c) 45°",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** complemento 90 − 25 = **65°**; suplemento 180 − 25 = **155°**\n**b)** complemento **22°**; suplemento **112°**\n**c)** complemento **45°**; suplemento **135°**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Efetue: a) 38° 42′ + 26° 35′ b) 90° − 37° 25′",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** Somo separadamente graus e minutos:\n38° + 26° = 64° e 42′ + 35′ = 77′\n77′ = 1° 17′, então 64° + 1° 17′ = **65° 17′**\n**b)** Para subtrair, “empresto” 1° = 60′:\n90° = 89° 60′\n89° 60′ − 37° 25′ = **52° 35′**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Dois ângulos são suplementares e a diferença entre eles é 40°. Quais são suas medidas?",
+              "estilo_banca": false,
+              "resolucao_md": "x + y = 180\nx − y = 40\nSomando as duas equações:\n2x = 220 → x = 110\ny = 180 − 110 = 70",
+              "resposta_md": "110° e 70°"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Duas retas se cruzam formando um ângulo de 42°. Determine as medidas dos outros três ângulos.",
+              "estilo_banca": false,
+              "resolucao_md": "O oposto pelo vértice é igual: **42°**.\nOs dois adjacentes são suplementares dele:\n180 − 42 = 138°",
+              "resposta_md": "42°, 138° e 138°"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "O complemento de um ângulo é igual à sua quinta parte. Qual é esse ângulo?",
+              "estilo_banca": false,
+              "resolucao_md": "90 − x = x/5\nMultiplico tudo por 5:\n450 − 5x = x\n450 = 6x\nx = 75\nConferindo: complemento é 15, e 75/5 = 15 ✔",
+              "resposta_md": "75°"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Duas retas concorrentes formam quatro ângulos. Um deles é expresso por (3x + 10)° e o seu oposto pelo vértice, por (x + 50)°. O valor de x é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "10",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "15",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "20",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "25",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "30",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Ângulos opostos pelo vértice são **congruentes**, ou seja, têm a mesma medida:\n3x + 10 = x + 50\n3x − x = 50 − 10\n2x = 40\nx = 20\nConferindo: 3(20) + 10 = 70 e 20 + 50 = 70 ✔",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "A medida de um ângulo é igual ao dobro da medida do seu suplemento. Esse ângulo mede",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "60°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "90°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "100°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "120°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "150°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "x = 2(180 − x)\nx = 360 − 2x\n3x = 360\nx = 120\nConferindo: o suplemento de 120° é 60°, e 120 é o dobro de 60 ✔",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um ângulo mede 54° 38′. A medida da metade desse ângulo é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "27° 19′",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "27° 38′",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "27° 09′",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "26° 19′",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "26° 38′",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Dividir 54° 38′ por 2. Começo pelos graus:\n54° ÷ 2 = 27°\n38′ ÷ 2 = 19′\n= 27° 19′\n*Se os graus fossem ímpares, o 1° restante viraria 60′ e seria somado aos minutos antes de dividir.*",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Os quatro tipos de ângulo que mais aparecem em prova."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "Os ângulos opostos pelo vértice são congruentes: os dois “a” são iguais e os dois “b” também. Além disso, a + b = 180°."
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "ângulos complementares e suplementares",
+            "ângulos opostos pelo vértice",
+            "operações com graus e minutos"
+          ],
+          "termos_revisados": true,
+          "hash": "84cbf2d1478d019a"
+        },
+        {
+          "codigo_curto": "M9-22",
+          "numero_aula": 22,
+          "titulo": "Retas paralelas cortadas por uma transversal",
+          "slug": "retas-paralelas-cortadas-por-uma-transversal",
+          "tema": "paralelas_transversal",
+          "chave_pdf": "a22",
+          "pagina_pdf": 12,
+          "objetivo_aula": "Esta é uma das configurações mais cobradas em prova, e por um bom motivo: com **uma única** medida conhecida, é possível descobrir todos os oito ângulos da figura.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Esta é uma das configurações mais cobradas em prova, e por um bom motivo: com **uma única** medida conhecida, é possível descobrir todos os oito ângulos da figura. Quem entende as relações resolve a questão em segundos; quem não entende fica tentando adivinhar.",
+          "subtopicos": [
+            {
+              "titulo": "A figura fundamental",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Duas retas paralelas **r** e **s** são cortadas por uma reta **t**, chamada **transversal**. Formam-se oito ângulos, que numeramos de 1 a 8:"
+              ]
+            },
+            {
+              "titulo": "As relações",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Nome | Onde estão | Relação | Exemplos na figura\n**Correspondentes** | Mesma posição em cada cruzamento | IGUAIS | 1 e 5 · 2 e 6 · 3 e 7 · 4 e 8\n**Alternos internos** | Entre as paralelas, em lados opostos da transversal | IGUAIS | 3 e 6 · 4 e 5\n**Alternos externos** | Fora das paralelas, em lados opostos | IGUAIS | 1 e 8 · 2 e 7\n**Colaterais internos** | Entre as paralelas, no mesmo lado | SOMAM 180° | 3 e 5 · 4 e 6"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "dica",
+              "titulo": "O ATALHO QUE RESOLVE TUDO",
+              "linhas_md": [
+                "Na prática, os oito ângulos assumem **apenas duas medidas diferentes**: uma “aguda” e uma “obtusa”, e elas são **suplementares** (somam 180°).",
+                "Então: olhe a figura, decida se o ângulo procurado é do mesmo “tamanho” do conhecido ou do outro tamanho. Se for do mesmo, são iguais; se for do outro, somam 180°.",
+                "Esse raciocínio visual dispensa decorar os quatro nomes."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Igualar colaterais internos — eles **somam** 180°, não são iguais.",
+                "Aplicar as relações quando as retas **não são paralelas**: nada disso vale.",
+                "Somar quando deveria igualar (e vice-versa). Na dúvida, use o atalho visual: os ângulos “grandes” são iguais entre si e os “pequenos” também.",
+                "Achar x e esquecer de calcular as medidas pedidas."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Na figura da página anterior, o ângulo 1 mede 65°. Determine todos os outros.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Comece pelo cruzamento de cima",
+                  "linhas_md": [
+                    "ângulo 2 = 180 − 65 = 115° (adjacente, suplementar)",
+                    "ângulo 4 = 65° (oposto pelo vértice de 1)",
+                    "ângulo 3 = 115° (oposto pelo vértice de 2)"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Passe para o cruzamento de baixo pelos correspondentes",
+                  "linhas_md": [
+                    "ângulo 5 = ângulo 1 = 65°",
+                    "ângulo 6 = ângulo 2 = 115°",
+                    "ângulo 7 = ângulo 3 = 115°",
+                    "ângulo 8 = ângulo 4 = 65°"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Confira o padrão",
+                  "linhas_md": [],
+                  "comentario_md": "Só apareceram duas medidas: 65° e 115°. E 65 + 115 = 180 ✔ É sempre assim."
+                }
+              ],
+              "resposta_md": "Resposta: quatro ângulos de 65° e quatro de 115°"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Duas retas paralelas são cortadas por uma transversal. Um ângulo é dado por (2x + 30)° e seu colateral interno, por (4x − 60)°. Determine x e as medidas dos dois ângulos.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Lembre da relação",
+                  "linhas_md": [],
+                  "comentario_md": "Colaterais internos são **suplementares**: a soma é 180°."
+                },
+                {
+                  "titulo": "Passo 2 — Monte a equação",
+                  "linhas_md": [
+                    "(2x + 30) + (4x − 60) = 180"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Reduza",
+                  "linhas_md": [
+                    "6x − 30 = 180",
+                    "6x = 210",
+                    "x = 35"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Calcule cada ângulo",
+                  "linhas_md": [
+                    "2(35) + 30 = 70 + 30 = 100°",
+                    "4(35) − 60 = 140 − 60 = 80°",
+                    "conferindo: 100 + 80 = 180 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: x = 35; os ângulos medem 100° e 80°"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Em uma figura de paralelas cortadas por transversal, um ângulo mede 118°. Quais são as medidas dos oito ângulos formados?",
+              "estilo_banca": false,
+              "resolucao_md": "Se um ângulo mede 118°, os adjacentes medem 180 − 118 = 62°.\nComo só existem duas medidas na figura, temos **quatro ângulos de 118° e quatro de 62°**.",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Dois ângulos correspondentes medem (5x − 20)° e (3x + 10)°. Determine x.",
+              "estilo_banca": false,
+              "resolucao_md": "Correspondentes são **iguais**:\n5x − 20 = 3x + 10\n2x = 30\nx = 15",
+              "resposta_md": "x = 15"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Dois ângulos alternos internos são dados por (7x + 5)° e (9x − 25)°. Determine as medidas desses ângulos.",
+              "estilo_banca": false,
+              "resolucao_md": "Alternos internos são **iguais**:\n7x + 5 = 9x − 25\n5 + 25 = 9x − 7x\n30 = 2x → x = 15\nSubstituindo:\n7(15) + 5 = 110°",
+              "resposta_md": "os dois ângulos medem 110°"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Dois ângulos colaterais internos medem (3x)° e (x + 20)°. Determine x e as medidas.",
+              "estilo_banca": false,
+              "resolucao_md": "Colaterais internos **somam 180°**:\n3x + (x + 20) = 180\n4x = 160\nx = 40\nmedidas: 120° e 60°",
+              "resposta_md": "x = 40; ângulos de 120° e 60°"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Se um dos ângulos formados é reto, quanto medem os outros sete? Justifique.",
+              "estilo_banca": false,
+              "resolucao_md": "Se um ângulo é reto, seu suplemento também mede 180 − 90 = 90°.\nLogo **todos os oito ângulos medem 90°** — a transversal é perpendicular às duas paralelas.",
+              "resposta_md": null
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Duas retas paralelas são cortadas por uma transversal. Um dos ângulos formados mede (2x + 25)° e o seu correspondente mede (3x − 15)°. A medida desse ângulo é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "40°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "65°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "85°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "95°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "105°",
+                  "correta": true,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Ângulos correspondentes são congruentes:\n2x + 25 = 3x − 15\n25 + 15 = 3x − 2x\n40 = x\nA questão pede a **medida do ângulo**, não o valor de x:\n2(40) + 25 = 80 + 25 = 105°\nQuem parou em x = 40 marcou a alternativa a) e perdeu a questão.",
+              "resposta_md": "alternativa e)",
+              "gabarito": "E"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Na figura formada por duas retas paralelas cortadas por uma transversal, um ângulo agudo mede 3x e o ângulo obtuso adjacente a ele mede 2x + 60. O valor de x é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "18",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "24",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "30",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "36",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "40",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Ângulos adjacentes nessa figura são **suplementares** (formam um ângulo raso):\n3x + (2x + 60) = 180\n5x + 60 = 180\n5x = 120\nx = 24\nConferindo: o agudo mede 3(24) = 72° e o obtuso mede 2(24) + 60 = 108°, e 72 + 108 = 180 ✔",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um marceneiro precisa cortar duas ripas paralelas com um mesmo corte transversal. Se o corte forma um ângulo de 63° com a primeira ripa, o ângulo que ele forma com a segunda ripa, do outro lado do corte, mede",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "27°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "37°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "63°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "117°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "127°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "As duas ripas são paralelas e o corte é a transversal. O ângulo pedido está do **outro lado** do corte e entre as ripas: é o **alterno interno** do ângulo dado.\nAlternos internos são congruentes, portanto a medida é **63°**.\nA alternativa d) corresponde ao ângulo do **mesmo** lado (colateral interno), que seria 180 − 63 = 117°.",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Os oito ângulos formados. Os de números 3, 4, 5 e 6 são chamados **internos** (ficam entre as paralelas); 1, 2, 7 e 8 são **externos**."
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "retas paralelas cortadas por uma transversal",
+            "ângulos alternos internos e correspondentes",
+            "ângulos colaterais internos exercícios"
+          ],
+          "termos_revisados": true,
+          "hash": "f1f82cb728d57fc9"
+        },
+        {
+          "codigo_curto": "M9-23",
+          "numero_aula": 23,
+          "titulo": "Triângulos",
+          "slug": "triangulos",
+          "tema": "triangulos",
+          "chave_pdf": "a23",
+          "pagina_pdf": 18,
+          "objetivo_aula": "O triângulo é a figura mais importante da geometria, por um motivo simples: **qualquer polígono pode ser dividido em triângulos**.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O triângulo é a figura mais importante da geometria, por um motivo simples: **qualquer polígono pode ser dividido em triângulos**. Se você domina o triângulo, domina todos os outros — e é por isso que a prova volta a ele o tempo todo.",
+          "subtopicos": [
+            {
+              "titulo": "Classificação",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Quanto aos LADOS | Característica | Quanto aos ÂNGULOS | Característica\nEquilátero | 3 lados iguais (e 3 ângulos de 60°) | Acutângulo | 3 ângulos agudos\nIsósceles | 2 lados iguais (e 2 ângulos iguais) | Retângulo | 1 ângulo reto\nEscaleno | 3 lados diferentes | Obtusângulo | 1 ângulo obtuso"
+              ]
+            },
+            {
+              "titulo": "Soma dos ângulos internos",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "**Por que isso é verdade?** Trace uma reta paralela à base passando pelo vértice de cima. Os ângulos da base “reaparecem” lá em cima como **alternos internos** (Aula 22), e os três juntos formam um ângulo raso:"
+              ]
+            },
+            {
+              "titulo": "Teorema do ângulo externo",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": [
+                "**Por quê?** O ângulo externo é o suplemento do interno adjacente. Se o interno adjacente é **a**, então o externo vale 180 − a. E como a + b + c = 180, temos 180 − a = b + c. Pronto."
+              ]
+            },
+            {
+              "titulo": "Condição de existência",
+              "nivel": 1,
+              "ordem": 4,
+              "texto_md": [
+                "Faz sentido: se um lado fosse maior que a soma dos outros dois, eles não se encontrariam. É como tentar fechar um triângulo com dois palitos curtos e um comprido demais."
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "obs",
+              "titulo": "A PROPRIEDADE DO ISÓSCELES",
+              "linhas_md": [
+                "Em um triângulo isósceles, os ângulos **opostos aos lados iguais** também são iguais. Esses são chamados de **ângulos da base**.",
+                "Essa propriedade sozinha resolve muitas questões: sabendo um ângulo, você descobre os outros dois."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "O TESTE RÁPIDO",
+              "linhas_md": [
+                "Basta verificar se o **maior** lado é menor que a soma dos outros dois. Se passar nesse teste, os outros dois também passam automaticamente.",
+                "3, 4 e 10 → 10 > 3 + 4 = 7 → **não existe** triângulo.",
+                "5, 7 e 9 → 9 < 5 + 7 = 12 → **existe**."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Somar os ângulos e igualar a 360° — isso é para quadriláteros; no triângulo é 180°.",
+                "No teorema do ângulo externo, incluir o interno adjacente na soma. Ele fica de fora!",
+                "Em isósceles, supor que o ângulo dado é sempre o do topo. Leia com atenção qual ângulo foi informado.",
+                "Esquecer de conferir a condição de existência quando o problema dá três medidas."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "Em todo triângulo: a + b + c = 180°"
+            ],
+            [
+              "ângulo externo = soma dos dois ângulos internos NÃO adjacentes"
+            ],
+            [
+              "Cada lado deve ser MENOR que a soma dos outros dois"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Em um triângulo, os ângulos internos são expressos por (2x)°, (3x + 10)° e (x − 10)°. Determine as medidas dos três ângulos.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Use a soma dos ângulos internos",
+                  "linhas_md": [
+                    "2x + (3x + 10) + (x − 10) = 180"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Reduza os termos semelhantes",
+                  "linhas_md": [
+                    "2x + 3x + x + 10 − 10 = 180",
+                    "6x = 180",
+                    "x = 30"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Calcule cada ângulo",
+                  "linhas_md": [
+                    "2(30) = 60°",
+                    "3(30) + 10 = 100°",
+                    "30 − 10 = 20°"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Verifique",
+                  "linhas_md": [
+                    "60 + 100 + 20 = 180 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 60°, 100° e 20°"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um triângulo isósceles tem um ângulo de 40° oposto à base. Quanto medem os ângulos da base?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Nomeie os ângulos iguais",
+                  "linhas_md": [
+                    "ângulos da base: x e x",
+                    "ângulo do topo: 40°"
+                  ],
+                  "comentario_md": "Em um isósceles, os dois ângulos da base são iguais."
+                },
+                {
+                  "titulo": "Passo 2 — Use a soma",
+                  "linhas_md": [
+                    "x + x + 40 = 180",
+                    "2x = 140",
+                    "x = 70"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: cada ângulo da base mede 70°"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Determine o terceiro ângulo: a) 40° e 75° b) 90° e 32° c) 60° e 60°",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 180 − (40 + 75) = 180 − 115 = **65°**\n**b)** 180 − 122 = **58°**\n**c)** 180 − 120 = **60°** (triângulo equilátero)",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Os ângulos de um triângulo são (x)°, (2x)° e (3x)°. Determine-os e classifique o triângulo quanto aos ângulos.",
+              "estilo_banca": false,
+              "resolucao_md": "x + 2x + 3x = 180\n6x = 180 → x = 30\nângulos: 30°, 60° e 90°\nComo há um ângulo reto, o triângulo é **retângulo**.",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Em um triângulo isósceles, cada ângulo da base mede 55°. Quanto mede o ângulo do topo?",
+              "estilo_banca": false,
+              "resolucao_md": "55 + 55 + x = 180\nx = 70°",
+              "resposta_md": "70°"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um ângulo externo de um triângulo mede 130° e um dos internos não adjacentes mede 45°. Quanto mede o outro interno não adjacente?",
+              "estilo_banca": false,
+              "resolucao_md": "O ângulo externo é a soma dos dois internos não adjacentes:\n130 = 45 + x\nx = 85°",
+              "resposta_md": "85°"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "É possível construir um triângulo com lados medindo: a) 4, 6 e 9 b) 2, 3 e 8 c) 5, 5 e 10?",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 9 < 4 + 6 = 10 → **existe**\n**b)** 8 > 2 + 3 = 5 → **não existe**\n**c)** 10 = 5 + 5 → **não existe** (tem que ser estritamente menor; os três pontos ficariam alinhados)",
+              "resposta_md": null
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Em um triângulo ABC, o ângulo A mede 3x, o ângulo B mede 2x + 10 e o ângulo C mede x + 20. A medida do maior ângulo desse triângulo é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "45°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "60°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "75°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "90°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "105°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "3x + (2x + 10) + (x + 20) = 180\n6x + 30 = 180\n6x = 150\nx = 25\nCalculando cada ângulo:\nA = 3(25) = 75°\nB = 2(25) + 10 = 60°\nC = 25 + 20 = 45°\nConferindo: 75 + 60 + 45 = 180 ✔ O maior é 75°.",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um triângulo isósceles tem perímetro de 32 cm e sua base mede 12 cm. A medida de cada um dos lados congruentes é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "8 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "10 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "12 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "14 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "20 cm",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "No isósceles, os dois lados congruentes têm a mesma medida ℓ. O perímetro é a soma dos três lados:\nℓ + ℓ + 12 = 32\n2ℓ = 20\nℓ = 10 cm\nConferindo a existência: 12 < 10 + 10 ✔",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Em um triângulo, um ângulo externo mede 115° e o ângulo interno adjacente a ele é o dobro de um dos outros internos. A medida do menor ângulo interno desse triângulo é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "25°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "32,5°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "42,5°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "65°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "70°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O ângulo interno adjacente ao externo é o seu suplemento:\n180 − 115 = 65°\nO enunciado diz que esse ângulo (65°) é o dobro de um dos outros:\n65 = 2y → y = 32,5°\nO terceiro ângulo sai da soma dos internos:\n65 + 32,5 + z = 180\nz = 82,5°\nOs três ângulos são 65°, 32,5° e 82,5°. O **menor** é 32,5°.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Os ângulos b e c reaparecem no topo como alternos internos. Junto com a, formam 180°."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "O ângulo externo **e** é igual a b + c."
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "soma dos ângulos internos de um triângulo",
+            "teorema do ângulo externo",
+            "condição de existência de um triângulo"
+          ],
+          "termos_revisados": true,
+          "hash": "ee663745e0e7efe8"
+        },
+        {
+          "codigo_curto": "M9-24",
+          "numero_aula": 24,
+          "titulo": "Polígonos: ângulos e diagonais",
+          "slug": "poligonos-angulos-e-diagonais",
+          "tema": "poligonos",
+          "chave_pdf": "a24",
+          "pagina_pdf": 25,
+          "objetivo_aula": "Um polígono é uma figura plana fechada formada por segmentos de reta.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Um polígono é uma figura plana fechada formada por segmentos de reta. O edital da UPE pede explicitamente as **medidas de ângulos internos e externos de polígonos regulares ou não regulares** — e tudo isso vem de uma única ideia: dividir o polígono em triângulos.",
+          "subtopicos": [
+            {
+              "titulo": "Diagonais",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "**Diagonal** é o segmento que liga dois vértices **não consecutivos**. De cada vértice partem **(n − 3)** diagonais: não vale ligar o vértice a ele mesmo nem aos dois vizinhos.",
+                "Multiplicamos (n − 3) por n porque há n vértices, e dividimos por 2 porque cada diagonal seria contada **duas vezes** (uma por cada ponta)."
+              ]
+            },
+            {
+              "titulo": "Soma dos ângulos internos",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Traçando todas as diagonais a partir de **um único** vértice, o polígono se divide em **(n − 2)** triângulos. Como cada triângulo tem 180°:",
+                "triângulo (n = 3): (3 − 2) · 180 = 180°\nquadrilátero (n = 4): (4 − 2) · 180 = 360°\npentágono (n = 5): (5 − 2) · 180 = 540°\nhexágono (n = 6): (6 − 2) · 180 = 720°"
+              ]
+            },
+            {
+              "titulo": "Soma dos ângulos externos",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": []
+            },
+            {
+              "titulo": "Polígonos regulares",
+              "nivel": 2,
+              "ordem": 4,
+              "texto_md": [
+                "Se o polígono é regular, todos os ângulos são iguais, então basta dividir as somas pelo número de lados:"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "POLÍGONO REGULAR",
+              "linhas_md": [
+                "É o polígono que tem **todos os lados iguais E todos os ângulos iguais**.",
+                "Cuidado: um losango tem os quatro lados iguais, mas não é regular, porque os ângulos são diferentes. Um retângulo tem os quatro ângulos iguais, mas também não é regular. O quadrado é o único quadrilátero regular."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "SEMPRE 360°, NÃO IMPORTA O NÚMERO DE LADOS",
+              "linhas_md": [
+                "Imagine caminhar ao redor do polígono. A cada vértice você gira um pouco; ao voltar ao ponto de partida, você deu exatamente **uma volta completa**: 360°.",
+                "Isso vale para um triângulo, para um decágono e para um polígono de mil lados."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "O CAMINHO MAIS CURTO É PELO ÂNGULO EXTERNO",
+              "linhas_md": [
+                "Em polígono regular, o interno e o externo são **suplementares** (a_i + a_e = 180°).",
+                "Se a questão dá o ângulo interno e pede o número de lados, calcule primeiro o externo (180 − interno) e depois use n = 360 ÷ a_e. É bem mais rápido do que resolver a equação com frações."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Usar n · 180 em vez de (n − 2) · 180.",
+                "Achar que a soma dos externos depende de n — ela é sempre 360°.",
+                "Esquecer de dividir por 2 na fórmula das diagonais.",
+                "Aplicar a_i = S_i/n em polígono **não regular** — só vale se todos os ângulos forem iguais."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "d = n · (n − 3) ÷ 2"
+            ],
+            [
+              "S_i = (n − 2) · 180°"
+            ],
+            [
+              "S_e = 360° — para QUALQUER polígono convexo"
+            ],
+            [
+              "a_i = (n − 2) · 180° ÷ n a_e = 360° ÷ n"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um polígono regular tem ângulo interno medindo 144°. Quantos lados ele tem e quantas diagonais possui?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Encontre o ângulo externo",
+                  "linhas_md": [
+                    "a_e = 180 − 144",
+                    "a_e = 36°"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Use a soma dos externos (que é sempre 360°)",
+                  "linhas_md": [
+                    "n = 360 ÷ 36",
+                    "n = 10 lados"
+                  ],
+                  "comentario_md": "É um decágono regular."
+                },
+                {
+                  "titulo": "Passo 3 — Calcule as diagonais",
+                  "linhas_md": [
+                    "d = n(n − 3)/2",
+                    "d = 10 · 7 / 2",
+                    "d = 70/2",
+                    "d = 35 diagonais"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Conferência pelo outro caminho",
+                  "linhas_md": [
+                    "S_i = (10 − 2) · 180 = 1 440°",
+                    "1 440 ÷ 10 = 144° ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 10 lados e 35 diagonais"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "A soma dos ângulos internos de um polígono é 1 800°. Qual é esse polígono?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Escreva a fórmula",
+                  "linhas_md": [
+                    "(n − 2) · 180 = 1 800"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Divida os dois lados por 180",
+                  "linhas_md": [
+                    "n − 2 = 1 800 ÷ 180",
+                    "n − 2 = 10"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Isole n",
+                  "linhas_md": [
+                    "n = 12"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: dodecágono (12 lados)"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule a soma dos ângulos internos de: a) octógono b) decágono c) polígono de 15 lados",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** (8 − 2) · 180 = **1 080°**\n**b)** (10 − 2) · 180 = **1 440°**\n**c)** (15 − 2) · 180 = **2 340°**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Quantas diagonais tem: a) o hexágono b) o octógono c) o polígono de 20 lados?",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 6 · 3 / 2 = **9**\n**b)** 8 · 5 / 2 = **20**\n**c)** 20 · 17 / 2 = **170**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Determine o ângulo interno e o externo de: a) triângulo equilátero b) quadrado c) hexágono regular",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** interno 60°, externo 120°\n**b)** interno 90°, externo 90°\n**c)** interno (6−2)·180/6 = 120°, externo 60°",
+              "resposta_md": null
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um polígono regular tem ângulo externo de 24°. Quantos lados ele tem?",
+              "estilo_banca": false,
+              "resolucao_md": "n = 360 ÷ 24 = 15 lados",
+              "resposta_md": "15 lados"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um polígono tem 54 diagonais. Quantos lados ele tem?",
+              "estilo_banca": false,
+              "resolucao_md": "n(n − 3)/2 = 54\nn(n − 3) = 108\nn^2 − 3n − 108 = 0\nΔ = 9 + 432 = 441, √441 = 21\nn = (3 ± 21)/2 → n = 12 ou n = −9\nDescarto o negativo: **12 lados**.",
+              "resposta_md": "12 lados"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Um piso foi revestido com ladrilhos no formato de polígonos regulares de 12 lados. A medida de cada ângulo interno desses ladrilhos é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "120°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "135°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "144°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "150°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "156°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Caminho mais rápido, pelo ângulo externo:\na_e = 360 ÷ 12 = 30°\na_i = 180 − 30 = 150°\n*Pelo outro caminho: S_i = (12 − 2)·180 = 1 800, e 1 800 ÷ 12 = 150 ✔*",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "A soma dos ângulos internos de um polígono convexo é 2 340°. O número de diagonais desse polígono é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "65",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "77",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "90",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "104",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "119",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Primeiro descubro o número de lados:\n(n − 2) · 180 = 2 340\nn − 2 = 13\nn = 15\nAgora as diagonais:\nd = 15 · (15 − 3)/2\nd = 15 · 12/2\nd = 180/2 = 90",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Em um polígono regular, cada ângulo interno mede o quíntuplo do ângulo externo correspondente. Esse polígono tem",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "8 lados",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "10 lados",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "12 lados",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "15 lados",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "18 lados",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Interno e externo são suplementares:\na_i + a_e = 180\nE o enunciado diz que o interno é cinco vezes o externo:\n5a_e + a_e = 180\n6a_e = 180\na_e = 30°\nn = 360 ÷ 30 = 12 lados\nConferindo: interno 150° = 5 · 30° ✔",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "De cada vértice partem n − 3 diagonais."
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "soma dos ângulos internos de um polígono",
+            "número de diagonais de um polígono",
+            "ângulos de polígonos regulares"
+          ],
+          "termos_revisados": true,
+          "hash": "0e0aeccae985048b"
+        },
+        {
+          "codigo_curto": "M9-25",
+          "numero_aula": 25,
+          "titulo": "Circunferência: arcos e ângulos",
+          "slug": "circunferencia-arcos-e-angulos",
+          "tema": "circunferencia",
+          "chave_pdf": "a25",
+          "pagina_pdf": 31,
+          "objetivo_aula": "A circunferência tem propriedades que parecem mágicas — mas que se resumem a uma única relação entre **ângulos** e **arcos**.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "A circunferência tem propriedades que parecem mágicas — mas que se resumem a uma única relação entre **ângulos** e **arcos**. O edital pede ângulo central e ângulo inscrito, e a prova de 2025 trouxe uma questão com duas circunferências sobrepostas resolvida exatamente por essas ideias.",
+          "subtopicos": [
+            {
+              "titulo": "Elementos",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": []
+            },
+            {
+              "titulo": "Ângulo central e ângulo inscrito",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": []
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "AS DUAS DEFINIÇÕES",
+              "linhas_md": [
+                "**Ângulo central:** tem o vértice **no centro** da circunferência.",
+                "**Ângulo inscrito:** tem o vértice **sobre** a circunferência.",
+                "Quando os dois “enxergam” o mesmo arco, existe uma relação fixa entre eles."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "A CONSEQUÊNCIA MAIS COBRADA",
+              "linhas_md": [
+                "Todo ângulo inscrito em uma **semicircunferência** é **reto**.",
+                "Por quê? O arco correspondente é meia circunferência, ou seja, 180°. Metade de 180° é 90°.",
+                "Na prática: se um triângulo tem um lado que é **diâmetro** da circunferência e o terceiro vértice está sobre ela, esse triângulo é **retângulo**."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Trocar as relações: o **central** é o dobro do **inscrito**, e não o contrário.",
+                "Confundir corda com diâmetro — só é diâmetro se passar pelo centro.",
+                "Esquecer que o diâmetro vale **duas** vezes o raio.",
+                "Não perceber que um triângulo inscrito com um lado igual ao diâmetro é retângulo."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "ângulo central = medida do arco",
+              "ângulo inscrito = metade do arco = metade do ângulo central"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um ângulo inscrito em uma circunferência mede 35°. Qual é a medida do arco que ele determina e do ângulo central correspondente?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Use a relação do ângulo inscrito",
+                  "linhas_md": [
+                    "inscrito = arco ÷ 2",
+                    "35 = arco ÷ 2",
+                    "arco = 70°"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — O ângulo central é igual ao arco",
+                  "linhas_md": [
+                    "central = 70°"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: arco de 70° e ângulo central de 70°"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Na figura de duas circunferências, C é o centro da circunferência maior; A e B são os pontos de interseção entre as duas; os segmentos CA e CB medem 4 cm cada e o triângulo ACB é retângulo em C. Calcule a área da região destacada (a “lua” entre as duas circunferências).",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Entenda a figura",
+                  "linhas_md": [],
+                  "comentario_md": "A circunferência menor tem AB como diâmetro (pois o ângulo em C é reto e C está sobre ela). A região pedida é o pedaço da circunferência menor que fica **fora** da maior."
+                },
+                {
+                  "titulo": "Passo 2 — Calcule AB pelo Teorema de Pitágoras",
+                  "linhas_md": [
+                    "AB^2 = 4^2 + 4^2",
+                    "AB^2 = 32",
+                    "AB = √32 = 4√2 cm"
+                  ],
+                  "comentario_md": "Vamos estudar Pitágoras em detalhe na Aula 27; aqui ele já aparece como ferramenta."
+                },
+                {
+                  "titulo": "Passo 3 — Área do semicírculo menor (raio = metade de AB)",
+                  "linhas_md": [
+                    "raio menor = 2√2",
+                    "área do semicírculo = π(2√2)^2/2",
+                    "= π · 8 / 2",
+                    "= 4π cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Área do setor da circunferência maior (quarto de círculo, pois o ângulo central é 90°)",
+                  "linhas_md": [
+                    "área do setor = π · 4^2 / 4",
+                    "= 16π/4",
+                    "= 4π cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 5 — A “lua” é o semicírculo menos o setor, mais o triângulo",
+                  "linhas_md": [
+                    "área da lua = (semicírculo + triângulo) − setor",
+                    "área do triângulo = (4 · 4)/2 = 8 cm²",
+                    "área da lua = (4π + 8) − 4π",
+                    "área da lua = 8 cm²"
+                  ],
+                  "comentario_md": "Repare no que aconteceu: os dois termos com π se **cancelaram**. Esse é o famoso resultado das “lúnulas”: uma região curva com área exatamente igual à de um triângulo."
+                }
+              ],
+              "resposta_md": "Resposta: 8 cm²"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um ângulo central mede 100°. Qual é a medida do ângulo inscrito que enxerga o mesmo arco?",
+              "estilo_banca": false,
+              "resolucao_md": "O inscrito é a metade do central:\n100 ÷ 2 = 50°",
+              "resposta_md": "50°"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um ângulo inscrito mede 42°. Qual é a medida do arco correspondente?",
+              "estilo_banca": false,
+              "resolucao_md": "O arco é o dobro do inscrito:\n42 · 2 = 84°",
+              "resposta_md": "84°"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Em uma circunferência de raio 7 cm, quanto mede o diâmetro?",
+              "estilo_banca": false,
+              "resolucao_md": "d = 2 · 7 = 14 cm",
+              "resposta_md": "14 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um triângulo está inscrito em uma circunferência e um de seus lados é o diâmetro. Se um dos ângulos agudos mede 37°, quanto medem os outros dois?",
+              "estilo_banca": false,
+              "resolucao_md": "Como um lado é o diâmetro, o ângulo oposto a ele é **reto** (90°).\n90 + 37 + x = 180\nx = 53°",
+              "resposta_md": "90° e 53°"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Dois ângulos inscritos enxergam o mesmo arco de 130°. Quanto mede cada um?",
+              "estilo_banca": false,
+              "resolucao_md": "Qualquer ângulo inscrito que enxergue o mesmo arco tem a mesma medida:\n130 ÷ 2 = 65°",
+              "resposta_md": "cada um mede 65°"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Em uma circunferência de centro O, o ângulo central AÔB mede 118°. A medida do ângulo inscrito APB, com P sobre a circunferência e fora do arco AB, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "29°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "59°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "62°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "118°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "236°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O ângulo inscrito é sempre a metade do ângulo central que enxerga o mesmo arco:\n118 ÷ 2 = 59°\nQuem multiplicou por 2 (chegando a 236°) inverteu a relação.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um triângulo ABC está inscrito em uma circunferência, e o lado BC coincide com o diâmetro dessa circunferência. Sabendo que o ângulo B mede 28°, a medida do ângulo C é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "28°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "45°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "62°",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "90°",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "152°",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O lado BC é diâmetro, então o ângulo oposto a ele — o ângulo A — está inscrito em uma semicircunferência e mede **90°**.\nUsando a soma dos ângulos internos do triângulo:\n90 + 28 + C = 180\nC = 62°",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Na figura de uma circunferência de centro O, os pontos A e B pertencem à circunferência e o triângulo AOB é isósceles com AO = OB = 6 cm e ângulo AÔB = 60°. A medida do segmento AB é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "6 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "6√2 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "6√3 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "12 cm",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O triângulo AOB tem dois lados iguais a 6 cm (são raios) e o ângulo entre eles mede 60°.\nComo é isósceles, os outros dois ângulos são iguais:\n60 + x + x = 180\n2x = 120 → x = 60°\nOs três ângulos medem 60°, ou seja, o triângulo é **equilátero**. Logo todos os lados são iguais:\nAB = 6 cm",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Raio: do centro à borda. Diâmetro: corda que passa pelo centro (vale 2 raios). Corda: segmento que une dois pontos da circunferência. Arco: um pedaço da própria circunferência."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "O ângulo inscrito P e o ângulo central O enxergam o mesmo arco AB. O central vale o dobro do inscrito."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA11"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "ângulo central e ângulo inscrito",
+            "relações entre arcos e ângulos na circunferência",
+            "elementos da circunferência"
+          ],
+          "termos_revisados": true,
+          "hash": "244b784f8bbd533b"
+        },
+        {
+          "codigo_curto": "M9-26",
+          "numero_aula": 26,
+          "titulo": "Semelhança e Teorema de Tales",
+          "slug": "semelhanca-e-teorema-de-tales",
+          "tema": "semelhanca_tales",
+          "chave_pdf": "a26",
+          "pagina_pdf": 37,
+          "objetivo_aula": "Duas figuras são **semelhantes** quando têm a mesma forma, mas tamanhos diferentes — como uma foto e sua ampliação.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Duas figuras são **semelhantes** quando têm a mesma forma, mas tamanhos diferentes — como uma foto e sua ampliação. Essa ideia simples permite medir a altura de um prédio com uma régua e uma sombra, e é a base da trigonometria que vem na Aula 28.",
+          "subtopicos": [
+            {
+              "titulo": "Os casos de semelhança",
+              "nivel": 2,
+              "ordem": 1,
+              "texto_md": [
+                "Caso | O que basta verificar\n**AA** (ângulo-ângulo) | Dois ângulos iguais. **É o caso mais usado** — se dois ângulos são iguais, o terceiro também será, pois a soma é 180°.\n**LAL** (lado-ângulo-lado) | Dois lados proporcionais e o ângulo entre eles igual\n**LLL** (lado-lado-lado) | Os três lados proporcionais"
+              ]
+            },
+            {
+              "titulo": "Razão de semelhança, perímetro e área",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": []
+            },
+            {
+              "titulo": "Teorema de Tales",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": []
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "TRIÂNGULOS SEMELHANTES",
+              "linhas_md": [
+                "Dois triângulos são semelhantes quando têm os **ângulos correspondentes iguais** e os **lados correspondentes proporcionais**.",
+                "A constante dessa proporção é chamada de **razão de semelhança** (k)."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "COMO ESCREVER A PROPORÇÃO SEM ERRAR",
+              "linhas_md": [
+                "Escreva os triângulos com os vértices **na ordem correspondente**: se ABC ~ DEF, então A corresponde a D, B a E e C a F.",
+                "A proporção fica: AB/DE = BC/EF = AC/DF.",
+                "O erro mais comum é misturar as correspondências — sempre identifique primeiro quais ângulos são iguais."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "A ÁREA CRESCE AO QUADRADO",
+              "linhas_md": [
+                "Se você dobra todos os lados de uma figura (k = 2), o perímetro dobra, mas a área fica **4 vezes** maior (2^2).",
+                "Se triplica os lados (k = 3), a área fica **9 vezes** maior.",
+                "É por isso que uma pizza grande com o dobro do diâmetro de uma pequena rende quatro pizzas pequenas, e não duas."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Usar k em vez de k^2 para áreas.",
+                "Montar a proporção com os lados trocados (não correspondentes).",
+                "Confundir semelhança com congruência: figuras **congruentes** são semelhantes com k = 1.",
+                "Aplicar Tales sem que as retas sejam paralelas."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "razão entre lados = k · razão entre perímetros = k · razão entre áreas = k^2"
+            ],
+            [
+              "Um feixe de retas paralelas divide duas transversais em segmentos proporcionais."
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Em um mesmo instante, um poste de 6 m projeta uma sombra de 8 m, enquanto uma pessoa projeta uma sombra de 2 m. Qual é a altura dessa pessoa?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Por que existe semelhança aqui?",
+                  "linhas_md": [],
+                  "comentario_md": "Os raios de sol chegam com a **mesma inclinação** em todos os objetos, e tanto o poste quanto a pessoa estão na vertical. Então os dois triângulos (objeto, sombra e raio) têm dois ângulos iguais: caso **AA**."
+                },
+                {
+                  "titulo": "Passo 2 — Monte a proporção, mantendo a correspondência",
+                  "linhas_md": [
+                    "altura do poste / sombra do poste = altura da pessoa / sombra da pessoa",
+                    "6/8 = h/2"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Multiplique em cruz",
+                  "linhas_md": [
+                    "8h = 6 · 2",
+                    "8h = 12",
+                    "h = 1,5 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: a pessoa tem 1,5 m de altura"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Dois triângulos são semelhantes e a razão entre seus lados é 3/5. Se a área do menor é 27 cm², qual é a área do maior?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Lembre da relação entre áreas",
+                  "linhas_md": [],
+                  "comentario_md": "A razão entre as **áreas** é o **quadrado** da razão entre os lados."
+                },
+                {
+                  "titulo": "Passo 2 — Calcule a razão entre as áreas",
+                  "linhas_md": [
+                    "k = 3/5",
+                    "k^2 = 9/25"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Monte a proporção",
+                  "linhas_md": [
+                    "área menor / área maior = 9/25",
+                    "27/A = 9/25"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Multiplique em cruz",
+                  "linhas_md": [
+                    "9A = 27 · 25",
+                    "9A = 675",
+                    "A = 75 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Cuidado",
+                  "linhas_md": [],
+                  "comentario_md": "Quem usou 3/5 direto chegou a 45 cm², que é a resposta errada mais frequente."
+                }
+              ],
+              "resposta_md": "Resposta: 75 cm²"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Dois triângulos são semelhantes com razão 2/3. Se um lado do menor mede 8 cm, quanto mede o correspondente no maior?",
+              "estilo_banca": false,
+              "resolucao_md": "8/x = 2/3\n2x = 24\nx = 12 cm",
+              "resposta_md": "12 cm"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma árvore projeta sombra de 12 m no mesmo instante em que uma vara de 1,5 m projeta sombra de 2 m. Qual é a altura da árvore?",
+              "estilo_banca": false,
+              "resolucao_md": "h/12 = 1,5/2\n2h = 18\nh = 9 m",
+              "resposta_md": "9 m"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Três retas paralelas cortam duas transversais. Na primeira, os segmentos medem 4 cm e 6 cm; na segunda, o primeiro segmento mede 10 cm. Quanto mede o segundo?",
+              "estilo_banca": false,
+              "resolucao_md": "Pelo Teorema de Tales:\n4/6 = 10/x\n4x = 60\nx = 15 cm",
+              "resposta_md": "15 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Dois polígonos semelhantes têm razão de semelhança 4. Se o perímetro do menor é 15 cm e sua área é 9 cm², quais são o perímetro e a área do maior?",
+              "estilo_banca": false,
+              "resolucao_md": "Perímetro cresce com k:\n15 · 4 = 60 cm\nÁrea cresce com k^2 = 16:\n9 · 16 = 144 cm²",
+              "resposta_md": "perímetro 60 cm e área 144 cm²"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Em um triângulo ABC, uma reta paralela ao lado BC corta AB em D e AC em E. Se AD = 3, DB = 6 e AE = 4, quanto mede EC?",
+              "estilo_banca": false,
+              "resolucao_md": "Como DE é paralela a BC, vale Tales:\nAD/DB = AE/EC\n3/6 = 4/EC\n3 · EC = 24\nEC = 8",
+              "resposta_md": "EC = 8"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma maquete foi construída na escala 1 : 50 em relação a um prédio real. Se a fachada da maquete tem área de 0,8 m², a área da fachada do prédio real é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "40 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "400 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "800 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "2 000 m²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "4 000 m²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A escala 1 : 50 é a razão entre **comprimentos**, ou seja, k = 50.\nPara áreas, a razão é k^2:\nk^2 = 50^2 = 2 500\nárea real = 0,8 · 2 500\n= 2 000 m²\nQuem multiplicou por 50 chegou a 40 m² — o erro mais comum deste conteúdo.",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um poste vertical de 9 m projeta uma sombra de 12 m. No mesmo instante, uma criança de 1,2 m está ao lado. O comprimento da sombra da criança é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "1,2 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "1,6 m",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "1,8 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "2,0 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2,4 m",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Os triângulos formados por objeto, sombra e raio de sol são semelhantes (caso AA).\n9/12 = 1,2/s\n9s = 12 · 1,2\n9s = 14,4\ns = 1,6 m",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Em um triângulo ABC, o segmento DE é paralelo a BC, com D em AB e E em AC. Sabendo que AD = 4 cm, AB = 10 cm e BC = 15 cm, a medida de DE é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "4 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "5 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "6 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "7,5 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "9 cm",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Como DE é paralela a BC, os triângulos ADE e ABC são **semelhantes** (os ângulos correspondentes são iguais).\nA razão de semelhança sai dos lados AD e AB:\nk = AD/AB = 4/10 = 2/5\nAplicando a mesma razão ao lado DE e ao seu correspondente BC:\nDE/BC = 2/5\nDE/15 = 2/5\n5 · DE = 30\nDE = 6 cm\n**Atenção:** o denominador é AB (10) e não DB (6). Usar DB é o erro clássico aqui.",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Mesma forma, tamanhos diferentes. Cada lado do triângulo maior é 1,5 vez o correspondente do menor."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "Pelo Teorema de Tales: a/b = c/d."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA12"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "semelhança de triângulos 9 ano",
+            "teorema de Tales",
+            "razão entre áreas de figuras semelhantes"
+          ],
+          "termos_revisados": true,
+          "hash": "08e25a4b42f9d61c"
+        },
+        {
+          "codigo_curto": "M9-27",
+          "numero_aula": 27,
+          "titulo": "Teorema de Pitágoras e relações métricas",
+          "slug": "teorema-de-pitagoras-e-relacoes-metricas",
+          "tema": "pitagoras_relacoes",
+          "chave_pdf": "a27",
+          "pagina_pdf": 44,
+          "objetivo_aula": "O Teorema de Pitágoras é, provavelmente, o resultado mais usado de toda a matemática escolar.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O Teorema de Pitágoras é, provavelmente, o resultado mais usado de toda a matemática escolar. Ele aparece em geometria plana, em geometria espacial, no plano cartesiano e até na fórmula da distância entre dois pontos. Vale a pena dominá-lo de verdade.",
+          "subtopicos": [
+            {
+              "titulo": "O triângulo retângulo",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": []
+            },
+            {
+              "titulo": "Ternos pitagóricos",
+              "nivel": 2,
+              "ordem": 2,
+              "texto_md": [
+                "Alguns trios de números inteiros satisfazem o teorema e aparecem o tempo todo em prova. Decorá-los economiza minutos:",
+                "Terno básico | 3, 4, 5 | 5, 12, 13 | 8, 15, 17 | 7, 24, 25\nMúltiplos (× 2) | 6, 8, 10 | 10, 24, 26 | 16, 30, 34 | 14, 48, 50\nMúltiplos (× 3) | 9, 12, 15 | 15, 36, 39 | — | —"
+              ]
+            },
+            {
+              "titulo": "Relações métricas",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": [
+                "Ao traçar a **altura relativa à hipotenusa**, o triângulo retângulo se divide em dois triângulos menores, ambos semelhantes ao original (Aula 26). Dessa semelhança nascem quatro relações:"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "OS NOMES DOS LADOS",
+              "linhas_md": [
+                "**Hipotenusa:** o lado **oposto** ao ângulo reto. É sempre o **maior** lado.",
+                "**Catetos:** os dois lados que formam o ângulo reto."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "O ERRO Nº 1: TROCAR A HIPOTENUSA",
+              "linhas_md": [
+                "A hipotenusa fica **sozinha** de um lado da igualdade. Ela é sempre o maior lado.",
+                "Se um triângulo tem catetos 6 e 8, a hipotenusa é √(36 + 64) = 10 — **maior** que os dois.",
+                "Se a hipotenusa é 13 e um cateto é 5, o outro cateto é √(169 − 25) = 12. Aqui **subtraímos**, porque estamos procurando um cateto."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Somar quando deveria subtrair: se falta um **cateto**, subtraia.",
+                "Esquecer de extrair a raiz no final e responder o valor de a^2.",
+                "Achar que a^2 = b^2 + c^2 vale em qualquer triângulo — só vale no **retângulo**.",
+                "Confundir a altura relativa à hipotenusa com um dos catetos."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "hipotenusa^2 = cateto^2 + cateto^2",
+              "a^2 = b^2 + c^2"
+            ],
+            [
+              "a^2 = b^2 + c^2 · a · h = b · c",
+              "b^2 = a · m · c^2 = a · n · h^2 = m · n"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um triângulo retângulo tem catetos medindo 9 cm e 12 cm. Calcule a hipotenusa e a altura relativa a ela.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Hipotenusa por Pitágoras",
+                  "linhas_md": [
+                    "a^2 = 9^2 + 12^2",
+                    "a^2 = 81 + 144",
+                    "a^2 = 225",
+                    "a = √225 = 15 cm"
+                  ],
+                  "comentario_md": "Repare que 9, 12 e 15 é o terno 3, 4, 5 multiplicado por 3."
+                },
+                {
+                  "titulo": "Passo 2 — Altura pela relação a·h = b·c",
+                  "linhas_md": [
+                    "15 · h = 9 · 12",
+                    "15h = 108",
+                    "h = 108/15",
+                    "h = 7,2 cm"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: hipotenusa 15 cm e altura 7,2 cm"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Na figura, um triângulo retângulo ABC tem o ângulo reto em C, e sobre seus lados foram construídos três quadrados. As áreas de dois deles são 100 cm² e 36 cm². Calcule o perímetro e a área do triângulo ABC.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Descubra os lados a partir das áreas dos quadrados",
+                  "linhas_md": [],
+                  "comentario_md": "A área de um quadrado é lado^2, então o lado é a raiz da área."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "√100 = 10 cm",
+                    "√36 = 6 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Identifique quem é a hipotenusa",
+                  "linhas_md": [],
+                  "comentario_md": "O quadrado de área 100 está construído sobre o lado AB, que é oposto ao ângulo reto C. Logo **a hipotenusa mede 10 cm** e um dos catetos mede 6 cm."
+                },
+                {
+                  "titulo": "Passo 3 — Encontre o outro cateto (agora subtraindo)",
+                  "linhas_md": [
+                    "10^2 = 6^2 + x^2",
+                    "100 = 36 + x^2",
+                    "x^2 = 64",
+                    "x = 8 cm"
+                  ],
+                  "comentario_md": "Reconheceu? É o terno 6, 8, 10."
+                },
+                {
+                  "titulo": "Passo 4 — Perímetro (soma dos três lados)",
+                  "linhas_md": [
+                    "P = 6 + 8 + 10",
+                    "P = 24 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 5 — Área (os catetos são a base e a altura)",
+                  "linhas_md": [
+                    "A = (6 · 8)/2",
+                    "A = 48/2",
+                    "A = 24 cm²"
+                  ],
+                  "comentario_md": "Em triângulo retângulo, os dois catetos são perpendiculares entre si, então um serve de base e o outro de altura."
+                }
+              ],
+              "resposta_md": "Resposta: perímetro 24 cm e área 24 cm²"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule a hipotenusa: a) catetos 3 e 4 b) catetos 5 e 12 c) catetos 8 e 15",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** √(9 + 16) = √25 = **5**\n**b)** √(25 + 144) = √169 = **13**\n**c)** √(64 + 225) = √289 = **17**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Calcule o cateto que falta: a) hipotenusa 25 e cateto 7 b) hipotenusa 17 e cateto 8",
+              "estilo_banca": false,
+              "resolucao_md": "Falta um cateto, então **subtraio**:\n**a)** √(625 − 49) = √576 = **24**\n**b)** √(289 − 64) = √225 = **15**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "A diagonal de um quadrado de lado 5 cm mede quanto?",
+              "estilo_banca": false,
+              "resolucao_md": "A diagonal divide o quadrado em dois triângulos retângulos de catetos 5 e 5:\nd^2 = 25 + 25 = 50\nd = √50 = 5√2 cm ≈ 7,07 cm",
+              "resposta_md": "5√2 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um triângulo retângulo tem catetos 6 e 8. Calcule a altura relativa à hipotenusa e as projeções dos catetos.",
+              "estilo_banca": false,
+              "resolucao_md": "Hipotenusa: √(36 + 64) = 10.\nAltura: 10h = 6 · 8 → h = 4,8.\nProjeções (b² = a·m):\n8^2 = 10m → m = 6,4\n6^2 = 10n → n = 3,6\nConferindo: 6,4 + 3,6 = 10 ✔",
+              "resposta_md": null
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Uma escada de 5 m está apoiada em uma parede, com a base a 3 m do pé da parede. A que altura a escada toca a parede?",
+              "estilo_banca": false,
+              "resolucao_md": "A escada é a hipotenusa:\n5^2 = 3^2 + h^2\nh^2 = 25 − 9 = 16\nh = 4 m",
+              "resposta_md": "4 m"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Na figura, estão representados um triângulo retângulo ABC, com o ângulo reto no vértice C, e três quadrados construídos sobre os lados. Dois desses quadrados têm áreas de 169 cm² e 25 cm². O perímetro e a área do triângulo ABC são, respectivamente,",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "30 cm e 30 cm²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "30 cm e 60 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "34 cm e 30 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "34 cm e 60 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "36 cm e 78 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Os lados saem das raízes das áreas dos quadrados:\n√169 = 13 cm e √25 = 5 cm\nComo o ângulo reto está em C, a hipotenusa é o lado AB, sobre o qual está o **maior** quadrado: 13 cm. O outro é cateto: 5 cm.\n13^2 = 5^2 + x^2\n169 = 25 + x^2\nx^2 = 144 → x = 12 cm\nPerímetro:\nP = 5 + 12 + 13 = 30 cm\nÁrea (os catetos são base e altura):\nA = (5 · 12)/2 = 30 cm²",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um terreno retangular mede 24 m por 10 m. O comprimento de uma cerca construída em uma das diagonais desse terreno é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "17 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "24 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "26 m",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "30 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "34 m",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A diagonal do retângulo é a hipotenusa de um triângulo retângulo cujos catetos são os lados:\nd^2 = 24^2 + 10^2\nd^2 = 576 + 100\nd^2 = 676\nd = √676 = 26 m\n*Note que 10, 24, 26 é o terno 5, 12, 13 dobrado.*",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um poste quebrou-se a certa altura do solo e sua parte superior tombou, tocando o chão a 8 m da base, sem se desprender. Se a parte que ficou em pé mede 6 m, a altura original do poste era de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "10 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "12 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "14 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "16 m",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "18 m",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A parte tombada é a **hipotenusa** de um triângulo retângulo: os catetos são a parte em pé (6 m) e a distância até o ponto onde tocou o chão (8 m).\nx^2 = 6^2 + 8^2\nx^2 = 36 + 64 = 100\nx = 10 m (parte tombada)\nA altura original é a soma das duas partes:\n6 + 10 = 16 m\nQuem parou em 10 respondeu só o pedaço tombado e caiu na alternativa a).",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "h é a altura; m e n são as projeções dos catetos sobre a hipotenusa."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA13"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "teorema de Pitágoras 9 ano",
+            "relações métricas no triângulo retângulo",
+            "aplicações do teorema de Pitágoras"
+          ],
+          "termos_revisados": true,
+          "hash": "b96817450ca031da"
+        },
+        {
+          "codigo_curto": "M9-28",
+          "numero_aula": 28,
+          "titulo": "Trigonometria no triângulo retângulo",
+          "slug": "trigonometria-no-triangulo-retangulo",
+          "tema": "trigonometria_retangulo",
+          "chave_pdf": "a28",
+          "pagina_pdf": 51,
+          "objetivo_aula": "Pitágoras relaciona os **lados** de um triângulo retângulo.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Pitágoras relaciona os **lados** de um triângulo retângulo. A trigonometria vai além: relaciona lados com **ângulos**. Com ela é possível calcular a altura de um prédio, a largura de um rio ou a distância de um navio — as chamadas **distâncias inacessíveis**, que estão escritas no edital da UPE.",
+          "subtopicos": [
+            {
+              "titulo": "As três razões",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Escolha um dos ângulos agudos do triângulo. Em relação a ele, os catetos ganham nomes: o cateto **oposto** (que fica de frente) e o cateto **adjacente** (que está ao lado, formando o ângulo)."
+              ]
+            },
+            {
+              "titulo": "Os ângulos notáveis",
+              "nivel": 2,
+              "ordem": 2,
+              "texto_md": [
+                " | 30° | 45° | 60°\n**seno** | 1/2 | √2/2 | √3/2\n**cosseno** | √3/2 | √2/2 | 1/2\n**tangente** | √3/3 | 1 | √3"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "dica",
+              "titulo": "COMO DECORAR SEM SOFRER",
+              "linhas_md": [
+                "**SOH · CAH · TOA**:",
+                "**S**eno = **O**posto / **H**ipotenusa · **C**osseno = **A**djacente / **H**ipotenusa · **T**angente = **O**posto / **A**djacente",
+                "E lembre: **tg α = sen α ÷ cos α**."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "TRÊS OBSERVAÇÕES QUE AJUDAM A MEMORIZAR",
+              "linhas_md": [
+                "Os senos de 30°, 45° e 60° são **√1/2, √2/2 e √3/2** — só muda o número dentro da raiz, na ordem 1, 2, 3.",
+                "O cosseno é a tabela do seno **de trás para frente**: cos 30° = sen 60°.",
+                "Em 45° o triângulo é isósceles, então os catetos são iguais e a tangente vale 1."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Trocar oposto por adjacente — o cateto oposto é o que **não toca** o ângulo.",
+                "Usar seno onde a hipotenusa não aparece no problema (nesse caso, é tangente).",
+                "Esquecer de racionalizar e travar em 12/√3.",
+                "Aplicar as razões em triângulo que **não** é retângulo."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "sen α = cateto oposto ÷ hipotenusa",
+              "cos α = cateto adjacente ÷ hipotenusa",
+              "tg α = cateto oposto ÷ cateto adjacente"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma rampa forma 30° com o solo e tem 12 m de comprimento. Qual é a altura atingida por ela?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Identifique os elementos",
+                  "linhas_md": [],
+                  "comentario_md": "A rampa é a **hipotenusa** (12 m). A altura é o cateto **oposto** ao ângulo de 30°. Oposto e hipotenusa → uso o **seno**."
+                },
+                {
+                  "titulo": "Passo 2 — Monte a equação",
+                  "linhas_md": [
+                    "sen 30° = h/12",
+                    "1/2 = h/12"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Resolva",
+                  "linhas_md": [
+                    "2h = 12",
+                    "h = 6 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 6 metros"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um fotógrafo avistou o topo de um prédio de 12 m de altura sob um ângulo de 45°. Em seguida, caminhou uma distância **d** em direção ao prédio e passou a ver o mesmo ponto sob um ângulo de 60°. Qual é o valor de d? (Use √3 = 1,73)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Desenhe e nomeie",
+                  "linhas_md": [],
+                  "comentario_md": "Temos dois triângulos retângulos com a **mesma altura** (12 m). Chame de x a distância do fotógrafo ao prédio na segunda posição. Na primeira posição, a distância era x + d."
+                },
+                {
+                  "titulo": "Passo 2 — Use a tangente na primeira posição (45°)",
+                  "linhas_md": [
+                    "tg 45° = 12/(x + d)",
+                    "1 = 12/(x + d)",
+                    "x + d = 12"
+                  ],
+                  "comentario_md": "A tangente relaciona os dois catetos — é a razão certa quando não aparece a hipotenusa. E tg 45° = 1 simplifica tudo."
+                },
+                {
+                  "titulo": "Passo 3 — Use a tangente na segunda posição (60°)",
+                  "linhas_md": [
+                    "tg 60° = 12/x",
+                    "√3 = 12/x",
+                    "x = 12/√3"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Racionalize para poder calcular",
+                  "linhas_md": [
+                    "x = 12/√3 · √3/√3",
+                    "x = 12√3/3",
+                    "x = 4√3",
+                    "x = 4 · 1,73 = 6,92 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 5 — Encontre d",
+                  "linhas_md": [
+                    "x + d = 12",
+                    "6,92 + d = 12",
+                    "d = 5,08 m ≈ 5,1 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: aproximadamente 5,1 m"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Em um triângulo retângulo, o cateto oposto a α mede 6 e a hipotenusa mede 10. Calcule sen α, cos α e tg α.",
+              "estilo_banca": false,
+              "resolucao_md": "O outro cateto sai de Pitágoras: √(100 − 36) = 8.\nsen α = 6/10 = **0,6**\ncos α = 8/10 = **0,8**\ntg α = 6/8 = **0,75**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Calcule x: a) sen 30° = x/20 b) cos 60° = x/14 c) tg 45° = 9/x",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 1/2 = x/20 → 2x = 20 → **x = 10**\n**b)** 1/2 = x/14 → 2x = 14 → **x = 7**\n**c)** 1 = 9/x → **x = 9**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Uma escada de 8 m forma 60° com o solo. A que altura ela toca a parede? (√3 = 1,73)",
+              "estilo_banca": false,
+              "resolucao_md": "A escada é a hipotenusa e a altura é o cateto oposto ao ângulo de 60°:\nsen 60° = h/8\n√3/2 = h/8\n2h = 8√3\nh = 4√3 = 4 · 1,73 = 6,92 m",
+              "resposta_md": "aproximadamente 6,9 m"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um avião decola formando 30° com a pista. Após percorrer 800 m no ar, a que altura ele está?",
+              "estilo_banca": false,
+              "resolucao_md": "sen 30° = h/800\n1/2 = h/800\nh = 400 m",
+              "resposta_md": "400 m"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "De um ponto a 40 m de um prédio, avista-se o topo sob 45°. Qual é a altura do prédio?",
+              "estilo_banca": false,
+              "resolucao_md": "Os dois catetos aparecem, então uso a tangente:\ntg 45° = h/40\n1 = h/40\nh = 40 m",
+              "resposta_md": "40 m"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Um observador, a 30 m de distância da base de uma torre, avista o topo dela sob um ângulo de 60° com a horizontal. A altura da torre, em metros, é aproximadamente (use √3 = 1,73)",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "17,3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "25,9",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "30,0",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "51,9",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "60,0",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A altura é o cateto oposto e a distância é o cateto adjacente: os dois catetos, portanto **tangente**.\ntg 60° = h/30\n√3 = h/30\nh = 30√3\nh = 30 · 1,73\nh = 51,9 m\nQuem usou seno (o que exigiria a hipotenusa) errou a razão.",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Uma rampa de acesso tem 15 m de comprimento e forma um ângulo de 30° com o solo. A distância horizontal percorrida por quem sobe essa rampa, em metros, é aproximadamente (use √3 = 1,73)",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "7,5",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "8,7",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "10,4",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "13,0",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "15,0",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A rampa é a hipotenusa; a distância horizontal é o cateto **adjacente** ao ângulo de 30°. Adjacente e hipotenusa → **cosseno**.\ncos 30° = x/15\n√3/2 = x/15\n2x = 15√3\nx = 15 · 1,73 / 2\nx = 25,95/2 = 12,975 ≈ 13,0 m",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um fotógrafo avistou o topo de um edifício de 20 m sob um ângulo de 45°. Aproximou-se então 8 m do edifício. O novo ângulo de visão do topo tem tangente igual a",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,6",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "1,0",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "1,25",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "1,67",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2,5",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Na primeira posição, o ângulo é 45°, então:\ntg 45° = 20/d → 1 = 20/d → d = 20 m\nAo se aproximar 8 m, a nova distância é:\n20 − 8 = 12 m\nA altura não mudou, então a nova tangente é:\ntg α = 20/12\ntg α = 5/3 ≈ 1,67",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "trigonometria no triângulo retângulo",
+            "seno cosseno e tangente 30 45 60",
+            "cálculo de distâncias inacessíveis"
+          ],
+          "termos_revisados": true,
+          "hash": "1c6f037b8872e0c6"
+        },
+        {
+          "codigo_curto": "M9-29",
+          "numero_aula": 29,
+          "titulo": "Plano cartesiano: distância, ponto médio e áreas",
+          "slug": "plano-cartesiano-distancia-ponto-medio-e-areas",
+          "tema": "plano_cartesiano",
+          "chave_pdf": "a29",
+          "pagina_pdf": 57,
+          "objetivo_aula": "O plano cartesiano é onde a álgebra do Volume 2 encontra a geometria deste volume.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O plano cartesiano é onde a álgebra do Volume 2 encontra a geometria deste volume. Com pares de números conseguimos calcular distâncias, encontrar pontos médios e medir áreas — tudo sem régua.",
+          "subtopicos": [
+            {
+              "titulo": "Localizando pontos",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Cada ponto é escrito como um par ordenado **(x, y)**: primeiro a abscissa (horizontal), depois a ordenada (vertical). A ordem importa — (3, 5) e (5, 3) são pontos diferentes.",
+                "Quadrante | 1º | 2º | 3º | 4º\nSinais de (x, y) | (+, +) | (−, +) | (−, −) | (+, −)"
+              ]
+            },
+            {
+              "titulo": "Distância entre dois pontos",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "A fórmula não precisa ser decorada: ela **é** o Teorema de Pitágoras. Ao ligar dois pontos e traçar os segmentos horizontal e vertical, forma-se um triângulo retângulo cujos catetos são as variações de x e de y."
+              ]
+            },
+            {
+              "titulo": "Ponto médio",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": [
+                "É simplesmente a **média aritmética** das coordenadas (lembra da Aula 7?). Faz sentido: o ponto do meio está a igual distância dos dois extremos, tanto na horizontal quanto na vertical."
+              ]
+            },
+            {
+              "titulo": "Áreas de figuras no plano",
+              "nivel": 1,
+              "ordem": 4,
+              "texto_md": [
+                "Quando a figura está desenhada sobre uma malha quadriculada, a estratégia mais segura quase nunca é calcular a área diretamente: é **subtrair**. Calcule a área do retângulo que envolve a figura e retire os triângulos que sobram."
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Subtrair as coordenadas na ordem errada — não faz diferença, porque tudo é elevado ao quadrado. Mas **elevar antes de subtrair** faz, e está errado.",
+                "Somar as coordenadas na fórmula da distância (lá é subtração) e subtrair na do ponto médio (lá é soma).",
+                "Esquecer de extrair a raiz no final.",
+                "Em malhas, esquecer de converter quadradinhos para centímetros."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "d = √[(x₂ − x₁)^2 + (y₂ − y₁)^2]"
+            ],
+            [
+              "M = ( (x₁ + x₂)/2 , (y₁ + y₂)/2 )"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma antena foi posicionada no ponto (2, 3). O alcance máximo do seu sinal foi medido em vários pontos, entre eles o ponto (14, 8). Qual é o raio de alcance dessa antena?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Entenda o que se pede",
+                  "linhas_md": [],
+                  "comentario_md": "O raio é a **distância** entre o centro (a antena) e um ponto da circunferência."
+                },
+                {
+                  "titulo": "Passo 2 — Calcule as variações",
+                  "linhas_md": [
+                    "x₂ − x₁ = 14 − 2 = 12",
+                    "y₂ − y₁ = 8 − 3 = 5"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Aplique a fórmula",
+                  "linhas_md": [
+                    "d = √(12^2 + 5^2)",
+                    "d = √(144 + 25)",
+                    "d = √169",
+                    "d = 13"
+                  ],
+                  "comentario_md": "Reconheceu o terno 5, 12, 13? Ele aparece o tempo todo."
+                }
+              ],
+              "resposta_md": "Resposta: raio de 13 unidades de comprimento"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Determine o ponto médio do segmento de extremos A(−3, 7) e B(9, −1).",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Média das abscissas",
+                  "linhas_md": [
+                    "x_M = (−3 + 9)/2",
+                    "x_M = 6/2 = 3"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Média das ordenadas",
+                  "linhas_md": [
+                    "y_M = (7 + (−1))/2",
+                    "y_M = 6/2 = 3"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: M(3, 3)"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "O quadrado ABCD está dividido em 25 quadradinhos iguais de lado 10 cm. O quadrado EFGH tem seus vértices sobre os lados de ABCD, cada um deslocado 1 quadradinho da quina. A área de EFGH é quantos por cento da área de ABCD?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Área do quadrado maior",
+                  "linhas_md": [
+                    "lado de ABCD = 5 · 10 = 50 cm",
+                    "área de ABCD = 50 · 50 = 2 500 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Sobram quatro triângulos retângulos nos cantos",
+                  "linhas_md": [],
+                  "comentario_md": "Cada um tem catetos de 1 e 4 quadradinhos, ou seja, 10 cm e 40 cm."
+                },
+                {
+                  "titulo": "Passo 3 — Área de cada triângulo e dos quatro juntos",
+                  "linhas_md": [
+                    "área de um triângulo = (10 · 40)/2 = 200 cm²",
+                    "quatro triângulos = 4 · 200 = 800 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Área do quadrado interno (subtraindo)",
+                  "linhas_md": [
+                    "área de EFGH = 2 500 − 800",
+                    "área de EFGH = 1 700 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 5 — Transforme em porcentagem",
+                  "linhas_md": [
+                    "1 700/2 500 = 0,68",
+                    "0,68 · 100 = 68%"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Conferindo por Pitágoras",
+                  "linhas_md": [
+                    "lado de EFGH = √(10^2 + 40^2) = √1700",
+                    "área = (√1700)^2 = 1 700 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 68%"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule a distância entre: a) A(0,0) e B(3,4) b) A(1,2) e B(7,10) c) A(−2,5) e B(4,−3)",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** √(9 + 16) = **5**\n**b)** √(6^2 + 8^2) = √100 = **10**\n**c)** √(6^2 + (−8)^2) = √100 = **10**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Determine o ponto médio de: a) A(2,6) e B(8,10) b) A(−5,3) e B(1,−7)",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** ((2+8)/2, (6+10)/2) = **(5, 8)**\n**b)** ((−5+1)/2, (3−7)/2) = **(−2, −2)**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um triângulo tem vértices A(0,0), B(6,0) e C(0,8). Calcule seu perímetro e sua área.",
+              "estilo_banca": false,
+              "resolucao_md": "Os catetos estão sobre os eixos: AB = 6 e AC = 8.\nBC = √(36 + 64) = 10\nP = 6 + 8 + 10 = 24\nA = (6 · 8)/2 = 24",
+              "resposta_md": "perímetro 24 e área 24"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "O ponto M(4,5) é o ponto médio do segmento AB, com A(1,2). Determine as coordenadas de B.",
+              "estilo_banca": false,
+              "resolucao_md": "Se M é o ponto médio, então:\n(1 + x)/2 = 4 → 1 + x = 8 → x = 7\n(2 + y)/2 = 5 → 2 + y = 10 → y = 8",
+              "resposta_md": "B(7, 8)"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Verifique se o triângulo de vértices A(0,0), B(4,0) e C(0,3) é retângulo e calcule a medida do maior lado.",
+              "estilo_banca": false,
+              "resolucao_md": "Os lados AB e AC estão sobre os eixos, que são perpendiculares: o triângulo é **retângulo em A**.\nBC = √(16 + 9) = √25 = 5",
+              "resposta_md": "é retângulo; o maior lado mede 5"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma antena está no ponto (1, 2) de um sistema de coordenadas cartesianas e seu sinal alcança, entre outros, o ponto (9, 17). O raio de alcance dessa antena, em unidades de comprimento, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "15",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "16",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "17",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "18",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "19",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O raio é a distância entre os dois pontos:\nΔx = 9 − 1 = 8\nΔy = 17 − 2 = 15\nd = √(8^2 + 15^2)\nd = √(64 + 225)\nd = √289 = 17",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um quadrado ABCD está dividido em 16 quadradinhos iguais de lado 5 cm. Um quadrado interno EFGH tem vértices sobre os lados de ABCD, cada um a 1 quadradinho da quina. A área de EFGH corresponde a quantos por cento da área de ABCD?",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "56,25%",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "62,5%",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "68%",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "72%",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "75%",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Lado do quadrado maior: 4 · 5 = 20 cm, logo a área é 400 cm².\nNos cantos sobram quatro triângulos retângulos de catetos 5 cm e 15 cm:\nárea de cada um = (5 · 15)/2 = 37,5 cm²\nquatro triângulos = 150 cm²\nárea de EFGH = 400 − 150 = 250 cm²\n250/400 = 0,625 = 62,5%",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Os pontos A(2, 1) e B(8, 9) são extremos de um diâmetro de uma circunferência. As coordenadas do centro e a medida do raio dessa circunferência são, respectivamente,",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "(5; 5) e 5",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "(5; 5) e 10",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "(3; 4) e 5",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "(10; 10) e 5",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "(6; 8) e 10",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O centro é o **ponto médio** do diâmetro:\nx = (2 + 8)/2 = 5\ny = (1 + 9)/2 = 5\ncentro (5; 5)\nO raio é metade do diâmetro. Calculo o diâmetro:\nΔx = 6, Δy = 8\nd = √(36 + 64) = 10\nraio = 10/2 = 5\nQuem respondeu raio 10 confundiu diâmetro com raio.",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "O quadrado EFGH está inscrito em um quadrado maior, dividido em 25 quadradinhos iguais."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA16"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "distância entre dois pontos no plano cartesiano",
+            "ponto médio de um segmento",
+            "área de figuras no plano cartesiano"
+          ],
+          "termos_revisados": true,
+          "hash": "3a4909dee5084e53"
+        },
+        {
+          "codigo_curto": "M9-30",
+          "numero_aula": 30,
+          "titulo": "Figuras espaciais: planificações e vistas",
+          "slug": "figuras-espaciais-planificacoes-e-vistas",
+          "tema": "solidos_planificacoes",
+          "chave_pdf": "a30",
+          "pagina_pdf": 64,
+          "objetivo_aula": "O último item do eixo de geometria do edital trata de **planificações** e **vistas ortogonais**.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O último item do eixo de geometria do edital trata de **planificações** e **vistas ortogonais**. São questões visuais, sem conta pesada — e por isso mesmo questões que você **não pode perder**. Basta treinar o olho.",
+          "subtopicos": [
+            {
+              "titulo": "Os sólidos e seus nomes",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Grupo | Sólidos | Característica\n**Poliedros** | prisma, cubo, paralelepípedo, pirâmide | Todas as faces são polígonos planos\n**Corpos redondos** | cilindro, cone, esfera | Têm ao menos uma superfície curva"
+              ]
+            },
+            {
+              "titulo": "Planificação",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Sólido | Planificação\nCubo | 6 quadrados iguais\nParalelepípedo (bloco retangular) | 6 retângulos, iguais dois a dois\nPrisma de base triangular | 2 triângulos + 3 retângulos\nPirâmide de base quadrada | 1 quadrado + 4 triângulos\nCilindro | 2 círculos + 1 retângulo\nCone | 1 círculo + 1 setor circular"
+              ]
+            },
+            {
+              "titulo": "Vistas ortogonais",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": [
+                "As **vistas ortogonais** são o que se enxerga ao olhar o sólido de frente, de cima e de lado — sem perspectiva, como uma sombra achatada. É assim que engenheiros e arquitetos desenham projetos."
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "PLANIFICAÇÃO",
+              "linhas_md": [
+                "É o desenho que se obtém ao “abrir” um sólido e deitá-lo sobre o plano. Cada face do sólido vira uma região da planificação.",
+                "Regra prática: o número de regiões da planificação é igual ao **número de faces** do sólido."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "COMO ACERTAR VISTAS ORTOGONAIS",
+              "linhas_md": [
+                "**Vista frontal:** imagine achatar a peça contra uma parede à sua frente.",
+                "**Vista superior:** imagine olhar de cima, como um drone. Ela mostra o **contorno da base**.",
+                "**Vista lateral:** olhe pelo lado. Blocos alinhados na profundidade se **sobrepõem** e viram um só.",
+                "Conte quantos “andares” a peça tem: esse é o número de linhas da vista frontal."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Descontar o recorte de **um** lado só. Em cada direção, saem **dois** quadradinhos.",
+                "Contar faces a mais na planificação (o cubo tem 6, não 8).",
+                "Na vista superior, desenhar a altura — ela não aparece nessa vista.",
+                "Esquecer de converter cm³ para m³ quando a resposta é pedida em metros cúbicos."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Para fazer uma caixa de papelão **sem tampa**, Renata partiu de um quadrado de 80 cm de lado e recortou, em cada canto, um quadradinho de 10 cm de lado. Depois dobrou as abas para cima. Qual é o volume da caixa, em metros cúbicos?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Entenda o que vira o quê",
+                  "linhas_md": [],
+                  "comentario_md": "Os quadradinhos recortados nos cantos viram a **altura** da caixa quando as abas sobem. O que sobra no meio é o **fundo**."
+                },
+                {
+                  "titulo": "Passo 2 — Altura da caixa",
+                  "linhas_md": [
+                    "altura = 10 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Lado do fundo",
+                  "linhas_md": [],
+                  "comentario_md": "De cada extremidade do lado de 80 cm foram retirados 10 cm — **dos dois lados**."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "lado do fundo = 80 − 10 − 10",
+                    "lado do fundo = 60 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Volume em centímetros cúbicos",
+                  "linhas_md": [
+                    "V = 60 · 60 · 10",
+                    "V = 3 600 · 10",
+                    "V = 36 000 cm³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 5 — Converta para metros cúbicos",
+                  "linhas_md": [
+                    "1 m³ = 1 000 000 cm³",
+                    "V = 36 000 ÷ 1 000 000",
+                    "V = 0,036 m³",
+                    "V = 3,6 × 10^−2 m³"
+                  ],
+                  "comentario_md": "Aqui a Aula 5 volta: sem a notação científica, a resposta não bate com nenhuma alternativa."
+                }
+              ],
+              "resposta_md": "Resposta: 3,6 × 10⁻² m³"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Quantas faces, vértices e arestas tem: a) o cubo b) o prisma de base triangular c) a pirâmide de base quadrada?",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** Cubo: **6 faces, 8 vértices e 12 arestas**\n**b)** Prisma triangular: **5 faces, 6 vértices e 9 arestas**\n**c)** Pirâmide de base quadrada: **5 faces, 5 vértices e 8 arestas**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Qual sólido tem planificação formada por 1 círculo e 1 setor circular?",
+              "estilo_banca": false,
+              "resolucao_md": "O **cone**: o círculo é a base e o setor circular é a superfície lateral.",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Uma caixa sem tampa é feita a partir de um quadrado de 60 cm de lado, recortando-se quadradinhos de 5 cm nos cantos. Qual é o volume da caixa, em cm³?",
+              "estilo_banca": false,
+              "resolucao_md": "altura = 5 cm\nlado do fundo = 60 − 5 − 5 = 50 cm\nV = 50 · 50 · 5 = 12 500 cm³",
+              "resposta_md": "12 500 cm³"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Desenhe as três vistas ortogonais de um cilindro em pé.",
+              "estilo_banca": false,
+              "resolucao_md": "**Vista frontal:** um retângulo. **Vista lateral:** um retângulo igual ao frontal. **Vista superior:** um círculo.",
+              "resposta_md": null
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um bloco retangular tem 20 cm × 15 cm × 10 cm. Quantos retângulos aparecem em sua planificação, e quais são as suas medidas?",
+              "estilo_banca": false,
+              "resolucao_md": "São **6 retângulos**, iguais dois a dois:\ndois de 20 × 15 · dois de 20 × 10 · dois de 15 × 10.",
+              "resposta_md": null
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Para fazer uma caixa de papelão sem tampa, Renata construiu um quadrado de 100 cm de lado e recortou, em cada um de seus vértices, quadradinhos de 20 cm de lado. Dobrando e colando as abas, obteve a caixa. O volume dessa caixa, em metros cúbicos, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3,6 × 10^−2",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "7,2 × 10^−2",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "0,72 × 10^−1",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "1,0 × 10^−1",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2,0 × 10^−1",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A altura da caixa é o lado do quadradinho recortado:\naltura = 20 cm\nO lado do fundo perde **dois** quadradinhos, um de cada ponta:\nlado do fundo = 100 − 20 − 20 = 60 cm\nV = 60 · 60 · 20\nV = 3 600 · 20 = 72 000 cm³\nConvertendo (1 m³ = 10^6 cm³):\nV = 72 000 ÷ 1 000 000 = 0,072 m³\nV = 7,2 × 10^−2 m³\nA alternativa c) vale o mesmo número, mas **não** está em notação científica.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "A planificação de um sólido é formada por dois círculos congruentes e um retângulo. Esse sólido é um",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "cone",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "cilindro",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "prisma de base quadrada",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "esfera",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "tronco de pirâmide",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Dois círculos são as bases e o retângulo é a superfície lateral “desenrolada”. Esse é o **cilindro**.\nO cone teria **um** círculo e um setor; o prisma de base quadrada teria dois quadrados.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Uma peça foi montada com cubinhos iguais. Sua vista frontal é formada por 3 quadradinhos em linha, sua vista superior por 3 quadradinhos em linha e sua vista lateral por 1 único quadradinho. O número de cubinhos usados na peça é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "5",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "6",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "7",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "9",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A vista lateral com **um** quadradinho indica que a peça tem apenas um andar e uma unidade de profundidade.\nA vista frontal com 3 quadradinhos em linha indica 3 cubinhos na largura.\nA vista superior com 3 quadradinhos em linha confirma: 3 de largura por 1 de profundidade.\nLogo a peça é uma fileira de **3 cubinhos**.",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Uma das onze planificações possíveis do cubo. Ao dobrar pelas arestas, os seis quadrados fecham o sólido."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": "As três vistas de uma peça formada por quatro cubos."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA17"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "planificação de sólidos geométricos",
+            "vistas ortogonais de sólidos",
+            "poliedros e corpos redondos"
+          ],
+          "termos_revisados": true,
+          "hash": "6dd8d1ad2e85d8e9"
+        }
+      ]
+    }
+  ],
+  "simulado_do_volume": {
+    "questoes": [
+      {
+        "numero": 1,
+        "enunciado_md": "A medida do suplemento de um ângulo de 65° é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "25°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "35°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "105°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "115°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "125°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "180 − 65 = 115°",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 2,
+        "enunciado_md": "Duas retas concorrentes formam quatro ângulos. Um deles mede (4x − 10)° e o seu oposto pelo vértice mede (2x + 30)°. A medida desse ângulo é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "20°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "50°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "70°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "90°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "110°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Opostos pelo vértice são congruentes:\n4x − 10 = 2x + 30\n2x = 40 → x = 20\nA questão pede a **medida**, não o x:\n4(20) − 10 = 70°",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 3,
+        "enunciado_md": "Duas retas paralelas são cortadas por uma transversal. Dois ângulos colaterais internos medem (3x + 20)° e (2x + 10)°. A medida do maior deles é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "30°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "70°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "100°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "110°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "150°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Colaterais internos são **suplementares**:\n(3x + 20) + (2x + 10) = 180\n5x + 30 = 180\n5x = 150 → x = 30\n3(30) + 20 = 110° e 2(30) + 10 = 70°\nO maior é 110°.",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 4,
+        "enunciado_md": "Os ângulos internos de um triângulo medem x, x + 20 e x + 40. O maior deles mede",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "40°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "60°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "70°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "80°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "100°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "x + (x + 20) + (x + 40) = 180\n3x + 60 = 180\n3x = 120 → x = 40\nângulos: 40°, 60° e 80°",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 5,
+        "enunciado_md": "Em um triângulo, um ângulo externo mede 125° e um dos ângulos internos não adjacentes a ele mede 70°. O outro ângulo interno não adjacente mede",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "45°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "50°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "55°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "60°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "65°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "O ângulo externo é a soma dos dois internos não adjacentes:\n125 = 70 + x\nx = 55°",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 6,
+        "enunciado_md": "Um polígono regular tem cada ângulo interno medindo 156°. O número de lados desse polígono é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "10",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "12",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "15",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "18",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "20",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Passo pelo ângulo externo, que é o caminho mais curto:\na_e = 180 − 156 = 24°\nn = 360 ÷ 24 = 15 lados",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 7,
+        "enunciado_md": "O número de diagonais de um polígono convexo de 12 lados é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "36",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "45",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "54",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "66",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "108",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "d = n(n − 3)/2\nd = 12 · 9 / 2\nd = 108/2 = 54",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 8,
+        "enunciado_md": "Em uma circunferência, um ângulo central mede 84°. O ângulo inscrito que enxerga o mesmo arco mede",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "21°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "42°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "84°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "126°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "168°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "O inscrito é **metade** do central:\n84 ÷ 2 = 42°",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 9,
+        "enunciado_md": "Um triângulo está inscrito em uma circunferência e um de seus lados coincide com o diâmetro. Se um dos ângulos agudos mede 35°, o outro ângulo agudo mede",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "35°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "45°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "55°",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "65°",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "90°",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Como um lado é o diâmetro, o ângulo oposto a ele é reto (90°).\n90 + 35 + x = 180\nx = 55°",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 10,
+        "enunciado_md": "Um poste de 10 m projeta uma sombra de 15 m. No mesmo instante, uma pessoa de 1,8 m projeta uma sombra de",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "1,2 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "1,5 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "2,7 m",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "3,0 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "4,5 m",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Os triângulos formados por objeto, sombra e raio de sol são semelhantes:\n10/15 = 1,8/s\n10s = 27\ns = 2,7 m",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 11,
+        "enunciado_md": "Dois triângulos são semelhantes com razão de semelhança igual a 3. Se a área do menor é 12 cm², a área do maior é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "36 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "48 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "72 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "108 cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "144 cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A razão entre as áreas é o **quadrado** da razão de semelhança:\nk^2 = 3^2 = 9\n12 · 9 = 108 cm²\nQuem multiplicou por 3 chegou a 36 e caiu na alternativa a).",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 12,
+        "enunciado_md": "Um triângulo retângulo tem catetos medindo 9 cm e 40 cm. A medida da hipotenusa é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "31 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "39 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "41 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "45 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "49 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "a^2 = 9^2 + 40^2\na^2 = 81 + 1 600\na^2 = 1 681\na = √1681 = 41 cm",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 13,
+        "enunciado_md": "A medida da diagonal de um quadrado de lado 8 cm é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "4√2 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "8 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "8√2 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "16 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "16√2 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A diagonal divide o quadrado em dois triângulos retângulos de catetos 8 e 8:\nd^2 = 64 + 64 = 128\nd = √128 = √(64 · 2) = 8√2 cm",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 14,
+        "enunciado_md": "Em um triângulo retângulo de catetos 12 cm e 16 cm, a medida da altura relativa à hipotenusa é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "7,2 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "8,0 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "9,6 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "12,0 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "14,4 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Primeiro a hipotenusa:\na = √(144 + 256) = √400 = 20 cm\nAgora a relação a·h = b·c:\n20h = 12 · 16\n20h = 192\nh = 9,6 cm",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 15,
+        "enunciado_md": "Uma rampa de 20 m de comprimento forma um ângulo de 30° com o solo. A altura atingida por essa rampa é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "5 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "10 m",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "10√3 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "17,3 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "20 m",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A rampa é a hipotenusa e a altura é o cateto oposto ao ângulo de 30° → **seno**:\nsen 30° = h/20\n1/2 = h/20\nh = 10 m",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 16,
+        "enunciado_md": "Um observador, a 20 m da base de uma torre, avista o topo dela sob um ângulo de 60° com a horizontal. A altura da torre é aproximadamente (use √3 = 1,73)",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "11,5 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "17,3 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "20,0 m",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "34,6 m",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "40,0 m",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Altura e distância são os **dois catetos** → **tangente**:\ntg 60° = h/20\n√3 = h/20\nh = 20√3 = 20 · 1,73\nh = 34,6 m",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 17,
+        "enunciado_md": "A distância entre os pontos A(−2, 3) e B(4, 11) do plano cartesiano é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "6",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "8",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "10",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "14",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "100",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Δx = 4 − (−2) = 6\nΔy = 11 − 3 = 8\nd = √(36 + 64) = √100 = 10",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 18,
+        "enunciado_md": "O ponto médio do segmento de extremos A(3, −5) e B(9, 1) é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "(6; −2)",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "(6; 2)",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "(12; −4)",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "(3; −3)",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "(6; −4)",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "x_M = (3 + 9)/2 = 6\ny_M = (−5 + 1)/2 = −2",
+        "resposta_md": "alternativa a)",
+        "gabarito": "A"
+      },
+      {
+        "numero": 19,
+        "enunciado_md": "A planificação de um sólido é formada por um quadrado e quatro triângulos congruentes. Esse sólido é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "um cubo",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "um prisma quadrangular",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "uma pirâmide de base quadrada",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "um cone",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "um cilindro",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "O quadrado é a base e os quatro triângulos são as faces laterais que se encontram em um único vértice: é a **pirâmide de base quadrada**.\nO prisma quadrangular teria dois quadrados e quatro retângulos.",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 20,
+        "enunciado_md": "Uma caixa sem tampa foi construída a partir de um quadrado de 50 cm de lado, recortando-se quadradinhos de 10 cm em cada vértice e dobrando as abas. O volume dessa caixa, em metros cúbicos, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "9,0 × 10^−3",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "9,0 × 10^−2",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "3,0 × 10^−3",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "1,8 × 10^−2",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "9,0 × 10^3",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "altura = 10 cm (o recorte)\nO lado do fundo perde 10 cm de **cada** ponta:\nlado do fundo = 50 − 10 − 10 = 30 cm\nV = 30 · 30 · 10 = 9 000 cm³\nConvertendo (1 m³ = 10^6 cm³):\nV = 9 000 ÷ 1 000 000 = 0,009 m³\nV = 9,0 × 10^−3 m³",
+        "resposta_md": "alternativa a)",
+        "gabarito": "A"
+      }
+    ],
+    "revisao_md": [
+      "O formulário completo do volume. Se alguma linha parecer nova, volte à aula correspondente antes de encarar o simulado.",
+      "- Complementares somam **90°**; suplementares somam **180°**.",
+      "- Opostos pelo vértice são **iguais**; adjacentes são **suplementares**.",
+      "- Paralelas cortadas por transversal: correspondentes, alternos internos e alternos externos são **iguais**; colaterais internos **somam 180°**.",
+      "- Atalho: só existem **duas** medidas na figura, e elas são suplementares.",
+      "- Condição de existência: o maior lado deve ser **menor** que a soma dos outros dois.",
+      "- No isósceles, os ângulos opostos aos lados iguais também são iguais.",
+      "- Para achar o número de lados a partir do ângulo interno, passe primeiro pelo **externo**: n = 360 ÷ (180 − a_i).",
+      "- Ângulo inscrito em semicircunferência é **reto**: triângulo com um lado igual ao diâmetro é retângulo.",
+      "- Diâmetro = 2 × raio.",
+      "- Caso **AA** resolve quase tudo: dois ângulos iguais bastam.",
+      "- Teorema de Tales: paralelas cortam transversais em segmentos proporcionais.",
+      "- Ternos: (3, 4, 5) · (5, 12, 13) · (8, 15, 17) · (7, 24, 25) e todos os seus múltiplos.",
+      "- Diagonal do quadrado de lado ℓ: **ℓ√2**.",
+      "- Falta a hipotenusa → some. Falta um cateto → **subtraia**.",
+      "- Área em malha: calcule o retângulo envolvente e **subtraia** os triângulos dos cantos.",
+      "- Planificações: cubo → 6 quadrados; cilindro → 2 círculos + 1 retângulo; cone → 1 círculo + 1 setor; pirâmide quadrangular → 1 quadrado + 4 triângulos.",
+      "- Caixa sem tampa a partir de recortes nos cantos: a altura é o recorte, e cada dimensão do fundo perde **duas** vezes o recorte."
+    ]
+  },
+  "_diagnostico": {
+    "conteudos": 10,
+    "exemplos": 20,
+    "exercicios": 50,
+    "questoes_banca": 30,
+    "questoes_simulado": 20,
+    "questoes_simulado_sem_gabarito": 0,
+    "avisos": []
+  }
+}

@@ -1,0 +1,3991 @@
+{
+  "disciplina": "Matemática",
+  "serie": "9º ano",
+  "volume": {
+    "numero": 4,
+    "titulo": "Grandezas e Medidas",
+    "descricao": "Unidades, perímetros, áreas, volumes e capacidade"
+  },
+  "versao": "1.0.0",
+  "prefixo_codigo": "M9",
+  "total_paginas_pdf": 74,
+  "capitulos": [
+    {
+      "titulo": "Grandezas e Medidas",
+      "ordem": 1,
+      "conteudos": [
+        {
+          "codigo_curto": "M9-31",
+          "numero_aula": 31,
+          "titulo": "Unidades de medida de comprimento",
+          "slug": "unidades-de-medida-de-comprimento",
+          "tema": "unidades_comprimento",
+          "chave_pdf": "a31",
+          "pagina_pdf": 5,
+          "objetivo_aula": "Medir é comparar.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Medir é comparar. Quando dizemos que uma sala tem 4 metros, estamos dizendo que o metro cabe 4 vezes nela. O problema começa quando o enunciado dá uma medida em centímetros e pede a resposta em metros — e é exatamente aí que a prova da UPE derruba candidato. Em 2025, pelo menos três questões dependiam de uma conversão correta de unidades.",
+          "subtopicos": [
+            {
+              "titulo": "O Sistema Internacional (SI)",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Unidade | km | hm | dam | **m** | dm | cm | mm\nEm metros | 1 000 | 100 | 10 | **1** | 0,1 | 0,01 | 0,001\nPotência | 10^3 | 10^2 | 10^1 | **10^0** | 10^−1 | 10^−2 | 10^−3"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "A UNIDADE PADRÃO",
+              "linhas_md": [
+                "No **Sistema Internacional de Unidades (SI)**, a unidade padrão de comprimento é o **metro (m)**.",
+                "Todas as outras unidades são múltiplos ou submúltiplos do metro, sempre em potências de 10 — é isso que torna as conversões simples."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "COMO NUNCA MAIS ERRAR UMA CONVERSÃO",
+              "linhas_md": [
+                "Conte **quantos degraus** separam as duas unidades e para que lado você anda.",
+                "Para a **direita** (unidade menor): a vírgula anda para a direita e o número **aumenta**. 3,5 m → 350 cm (dois degraus).",
+                "Para a **esquerda** (unidade maior): a vírgula anda para a esquerda e o número **diminui**. 4 500 mm → 4,5 m (três degraus).",
+                "**Teste do bom senso:** ao converter para uma unidade menor, o número tem que ficar maior. Se ficou menor, você andou para o lado errado."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Andar para o lado errado da escada — sempre faça o teste do bom senso.",
+                "Somar medidas em unidades diferentes sem converter antes.",
+                "Confundir **dam** (decâmetro, 10 m) com **dm** (decímetro, 0,1 m).",
+                "Usar ×10 por degrau em área e volume. Não é! Área é ×100 e volume é ×1 000 por degrau — veremos isso nas Aulas 33 e 36."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Converta: a) 2,7 km em metros b) 45 cm em metros c) 0,008 m em milímetros",
+              "passos": [
+                {
+                  "titulo": "a) De km para m",
+                  "linhas_md": [],
+                  "comentario_md": "São 3 degraus para a direita (km → hm → dam → m), então multiplico por 10 · 10 · 10 = 1 000."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "2,7 · 1 000 = 2 700 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "b) De cm para m",
+                  "linhas_md": [],
+                  "comentario_md": "São 2 degraus para a esquerda, então divido por 100."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "45 ÷ 100 = 0,45 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "c) De m para mm",
+                  "linhas_md": [],
+                  "comentario_md": "São 3 degraus para a direita, então multiplico por 1 000."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "0,008 · 1 000 = 8 mm"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Respostas: a) 2 700 m · b) 0,45 m · c) 8 mm"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um atleta correu três provas: 800 m, 1,5 km e 250 000 cm. Qual foi a distância total percorrida, em quilômetros?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Escolha uma unidade só",
+                  "linhas_md": [],
+                  "comentario_md": "A resposta é pedida em quilômetros, então converto tudo para km antes de somar. Somar medidas em unidades diferentes é o erro mais caro deste conteúdo."
+                },
+                {
+                  "titulo": "Passo 2 — Converta cada medida",
+                  "linhas_md": [
+                    "800 m ÷ 1 000 = 0,8 km",
+                    "1,5 km já está em km",
+                    "250 000 cm ÷ 100 = 2 500 m; 2 500 ÷ 1 000 = 2,5 km"
+                  ],
+                  "comentario_md": "De cm para km são 5 degraus para a esquerda. Fazer em duas etapas é mais seguro do que tentar dividir por 100 000 de uma vez."
+                },
+                {
+                  "titulo": "Passo 3 — Some",
+                  "linhas_md": [
+                    "0,8 + 1,5 + 2,5 = 4,8 km"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 4,8 km"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Converta para metros: a) 4,2 km b) 380 cm c) 75 mm d) 0,6 hm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 4,2 · 1 000 = **4 200 m**\n**b)** 380 ÷ 100 = **3,8 m**\n**c)** 75 ÷ 1 000 = **0,075 m**\n**d)** 0,6 · 100 = **60 m**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Converta: a) 5 m em cm b) 2,4 km em cm c) 7 500 mm em m d) 0,03 km em dm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 5 · 100 = **500 cm**\n**b)** 2,4 · 100 000 = **240 000 cm**\n**c)** 7 500 ÷ 1 000 = **7,5 m**\n**d)** 0,03 km = 30 m = **300 dm**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Coloque em ordem crescente: 0,5 km; 480 m; 52 000 cm; 0,6 hm.",
+              "estilo_banca": false,
+              "resolucao_md": "Converto tudo para metros:\n0,5 km = 500 m · 480 m · 52 000 cm = 520 m · 0,6 hm = 60 m",
+              "resposta_md": "0,6 hm < 480 m < 0,5 km < 52 000 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Uma peça mede 2,5 cm. Quantas peças são necessárias para formar uma fila de 1 metro?",
+              "estilo_banca": false,
+              "resolucao_md": "1 m = 100 cm\n100 ÷ 2,5 = 40 peças",
+              "resposta_md": "40 peças"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um rolo de fio tem 1,2 km. Quantos pedaços de 80 cm podem ser cortados dele?",
+              "estilo_banca": false,
+              "resolucao_md": "1,2 km = 1 200 m = 120 000 cm\n120 000 ÷ 80 = 1 500 pedaços",
+              "resposta_md": "1 500 pedaços"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma pista de atletismo tem 400 m de extensão. Um corredor completou 12 voltas nessa pista. A distância percorrida por ele, em quilômetros, foi de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,48",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "4,8",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "48",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "480",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "4 800",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "400 · 12 = 4 800 m\nConvertendo para quilômetros (÷ 1 000):\n4 800 ÷ 1 000 = 4,8 km\nQuem esqueceu de converter marcou 4 800 e caiu na alternativa e).",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "A espessura de uma folha de papel é de 0,1 mm. A altura de uma pilha com 5 000 folhas iguais a essa é de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "5 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "50 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "5 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "50 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "500 m",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "0,1 · 5 000 = 500 mm\nConvertendo para metros (3 degraus para a esquerda, ÷ 1 000):\n500 ÷ 1 000 = 0,5 m = 50 cm",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um terreno retangular mede 0,04 km de comprimento por 2 500 cm de largura. As dimensões desse terreno, em metros, são",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "4 m e 25 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "40 m e 25 m",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "40 m e 250 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "400 m e 25 m",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "400 m e 250 m",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Converto cada medida para metros:\n0,04 km = 0,04 · 1 000 = 40 m\n2 500 cm = 2 500 ÷ 100 = 25 m",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "A “escada” das unidades de comprimento. Descer um degrau é multiplicar por 10; subir é dividir por 10."
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA18"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "unidades de medida de comprimento",
+            "conversão de unidades de comprimento",
+            "sistema internacional de unidades"
+          ],
+          "termos_revisados": true,
+          "hash": "78fb3ebf6187c689"
+        },
+        {
+          "codigo_curto": "M9-32",
+          "numero_aula": 32,
+          "titulo": "Perímetro de figuras planas",
+          "slug": "perimetro-de-figuras-planas",
+          "tema": "perimetro",
+          "chave_pdf": "a32",
+          "pagina_pdf": 10,
+          "objetivo_aula": "Perímetro é o **contorno** de uma figura: quanto de cerca, de rodapé, de moldura ou de fita você precisa para dar a volta nela.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Perímetro é o **contorno** de uma figura: quanto de cerca, de rodapé, de moldura ou de fita você precisa para dar a volta nela. É a medida mais intuitiva da geometria, e por isso aparece em muitas questões contextualizadas.",
+          "subtopicos": [
+            {
+              "titulo": "Fórmulas dos casos mais frequentes",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Figura | Perímetro | Observação\nQuadrado de lado ℓ | P = 4ℓ | Os quatro lados são iguais\nRetângulo de lados b e h | P = 2b + 2h = 2(b + h) | Lados iguais dois a dois\nTriângulo de lados a, b e c | P = a + b + c | Se equilátero, P = 3ℓ\nPolígono regular de n lados | P = n · ℓ | Todos os lados iguais\nCircunferência de raio r | C = 2πr = πd | Chamado de **comprimento**"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "PERÍMETRO",
+              "linhas_md": [
+                "É a **soma das medidas de todos os lados** de uma figura plana. Sua unidade é sempre de comprimento (cm, m, km…), **nunca** com expoente 2."
+              ]
+            },
+            {
+              "tipo": "obs",
+              "titulo": "PERÍMETRO NÃO É ÁREA",
+              "linhas_md": [
+                "**Perímetro** mede o contorno — resposta em cm, m, km.",
+                "**Área** mede a superfície interna — resposta em cm², m², km².",
+                "Duas figuras podem ter o **mesmo** perímetro e áreas bem diferentes: um retângulo 1 × 9 e um quadrado 5 × 5 têm ambos perímetro 20, mas áreas 9 e 25."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Somar apenas dois lados do retângulo — são **quatro**.",
+                "Usar o raio no lugar do diâmetro em C = πd (ou vice-versa).",
+                "Misturar unidades (somar cm com m).",
+                "Responder em unidade quadrada — perímetro nunca tem expoente 2."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um terreno retangular tem 18 m de comprimento e 12 m de largura. Quantos metros de tela são necessários para cercá-lo com 3 voltas?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Calcule o perímetro (uma volta)",
+                  "linhas_md": [
+                    "P = 2(18 + 12)",
+                    "P = 2 · 30",
+                    "P = 60 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Multiplique pelo número de voltas",
+                  "linhas_md": [
+                    "60 · 3 = 180 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 180 metros de tela"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma roda de bicicleta tem 60 cm de diâmetro. Quantos metros ela percorre em 100 voltas completas? (Use π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Uma volta equivale ao comprimento da circunferência",
+                  "linhas_md": [
+                    "C = π · d",
+                    "C = 3,14 · 60",
+                    "C = 188,4 cm"
+                  ],
+                  "comentario_md": "A roda “desenrola” exatamente seu comprimento a cada volta — é por isso que a conta funciona."
+                },
+                {
+                  "titulo": "Passo 2 — Cem voltas",
+                  "linhas_md": [
+                    "188,4 · 100 = 18 840 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Converta para metros",
+                  "linhas_md": [
+                    "18 840 ÷ 100 = 188,4 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 188,4 metros"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "O perímetro de um retângulo é 46 cm e o comprimento tem 5 cm a mais que a largura. Quais são suas dimensões?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Nomeie",
+                  "linhas_md": [
+                    "largura: x",
+                    "comprimento: x + 5"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Monte a equação do perímetro",
+                  "linhas_md": [
+                    "2x + 2(x + 5) = 46"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Resolva",
+                  "linhas_md": [
+                    "2x + 2x + 10 = 46",
+                    "4x = 36",
+                    "x = 9"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Responda as duas dimensões",
+                  "linhas_md": [
+                    "largura = 9 cm",
+                    "comprimento = 9 + 5 = 14 cm",
+                    "conferindo: 2(9) + 2(14) = 18 + 28 = 46 ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 9 cm por 14 cm"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule o perímetro: a) quadrado de lado 7 cm b) retângulo 12 m × 8 m c) triângulo de lados 5, 9 e 11 cm d) hexágono regular de lado 4 cm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 4 · 7 = **28 cm**\n**b)** 2(12 + 8) = **40 m**\n**c)** 5 + 9 + 11 = **25 cm**\n**d)** 6 · 4 = **24 cm**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Calcule o comprimento da circunferência (π = 3,14): a) r = 5 cm b) d = 20 cm c) r = 1,5 m",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** C = 2 · 3,14 · 5 = **31,4 cm**\n**b)** C = 3,14 · 20 = **62,8 cm**\n**c)** C = 2 · 3,14 · 1,5 = **9,42 m**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "O perímetro de um quadrado é 52 cm. Quanto mede o lado?",
+              "estilo_banca": false,
+              "resolucao_md": "4ℓ = 52 → ℓ = 13 cm",
+              "resposta_md": "13 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um jardim retangular tem 24 m de perímetro e a largura é a metade do comprimento. Quais são suas dimensões?",
+              "estilo_banca": false,
+              "resolucao_md": "Largura x, comprimento 2x:\n2x + 2(2x) = 24\n6x = 24 → x = 4",
+              "resposta_md": "4 m por 8 m"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Quantas voltas dá uma roda de raio 40 cm para percorrer 502,4 m? (π = 3,14)",
+              "estilo_banca": false,
+              "resolucao_md": "Comprimento de uma volta:\nC = 2 · 3,14 · 40 = 251,2 cm = 2,512 m\n502,4 ÷ 2,512 = 200 voltas",
+              "resposta_md": "200 voltas"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma praça circular tem 30 m de raio. Um atleta deu 5 voltas completas em torno dela. A distância percorrida, em metros, foi de (use π = 3,14)",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "94,2",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "188,4",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "471",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "942",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2 826",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Comprimento de uma volta:\nC = 2πr = 2 · 3,14 · 30\nC = 188,4 m\nCinco voltas:\n188,4 · 5 = 942 m\nQuem parou em uma volta marcou 188,4 (alternativa b).",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um terreno tem a forma de um quadrado de 40 m de lado. A tela para cercá-lo custa R$ 25,00 o metro linear. O custo total para cercar esse terreno com uma volta de tela é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "R$ 1 000,00",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "R$ 2 000,00",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "R$ 3 000,00",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "R$ 4 000,00",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "R$ 5 000,00",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "P = 4 · 40 = 160 m\ncusto = 160 · 25 = 4 000",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um retângulo tem perímetro de 60 cm. Se o comprimento é o dobro da largura, a medida do comprimento é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "10 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "15 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "20 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "25 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "30 cm",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Largura x, comprimento 2x:\n2x + 2(2x) = 60\n6x = 60 → x = 10\nA pergunta é o **comprimento**, que é o dobro:\n2 · 10 = 20 cm\nQuem parou em x = 10 caiu na alternativa a).",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "perímetro de figuras planas",
+            "comprimento da circunferência",
+            "diferença entre perímetro e área"
+          ],
+          "termos_revisados": true,
+          "hash": "7521bc99542afb35"
+        },
+        {
+          "codigo_curto": "M9-33",
+          "numero_aula": 33,
+          "titulo": "Áreas de figuras planas",
+          "slug": "areas-de-figuras-planas",
+          "tema": "areas_planas",
+          "chave_pdf": "a33",
+          "pagina_pdf": 16,
+          "objetivo_aula": "Área é a medida da **superfície** de uma figura — quanto de piso, de tinta, de grama ou de tecido ela ocupa.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Área é a medida da **superfície** de uma figura — quanto de piso, de tinta, de grama ou de tecido ela ocupa. Todas as fórmulas desta aula nascem de **uma só**: a do retângulo. Entendendo isso, não é preciso decorar nada.",
+          "subtopicos": [
+            {
+              "titulo": "Da contagem à fórmula",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Medir a área de um retângulo de 5 cm por 3 cm é contar quantos quadradinhos de 1 cm × 1 cm cabem nele. São 3 fileiras de 5 quadradinhos: 15 no total. Por isso a área é **base × altura**."
+              ]
+            },
+            {
+              "titulo": "As fórmulas",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Figura | Fórmula | De onde vem\n**Quadrado** | A = ℓ^2 | É um retângulo de base e altura iguais\n**Retângulo** | A = b · h | Contagem de quadradinhos\n**Paralelogramo** | A = b · h | Recortando um triângulo de um lado e colando no outro, vira um retângulo\n**Triângulo** | A = (b · h) ÷ 2 | É metade de um retângulo\n**Losango** | A = (D · d) ÷ 2 | D e d são as diagonais maior e menor\n**Trapézio** | A = (B + b) · h ÷ 2 | É a média das bases multiplicada pela altura"
+              ]
+            },
+            {
+              "titulo": "Unidades de área",
+              "nivel": 1,
+              "ordem": 3,
+              "texto_md": [
+                "Aqui está a diferença crucial em relação ao comprimento: na área, cada degrau da escada vale **100**, e não 10.",
+                "**Por quê?** Um metro quadrado é um quadrado de 1 m × 1 m, ou seja, de 100 cm × 100 cm. Sua área é 100 · 100 = 10 000 cm². Como o lado foi multiplicado por 10 a cada degrau, a área foi multiplicada por 10^2 = 100."
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "erro",
+              "titulo": "A ALTURA É SEMPRE PERPENDICULAR À BASE",
+              "linhas_md": [
+                "No triângulo e no paralelogramo, a altura **não** é o lado inclinado: é a distância perpendicular entre a base e o vértice (ou o lado oposto).",
+                "Se a figura mostra um lado inclinado de 5 cm e uma altura tracejada de 4 cm, use o **4**."
+              ]
+            },
+            {
+              "tipo": "dica",
+              "titulo": "MEDIDAS AGRÁRIAS",
+              "linhas_md": [
+                "**1 hectare (ha) = 10 000 m²** — é um quadrado de 100 m de lado.",
+                "**1 are (a) = 100 m²**.",
+                "Terrenos, fazendas e áreas de plantio quase sempre aparecem em hectares."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Esquecer de dividir por 2 no triângulo, no losango e no trapézio.",
+                "Usar o lado inclinado como altura.",
+                "Converter área usando ×10 por degrau em vez de ×100.",
+                "Somar as bases do trapézio e esquecer de multiplicar pela altura."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "1 m² = 100 dm² = 10 000 cm² · 1 km² = 1 000 000 m²"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule a área de um trapézio de bases 12 cm e 8 cm e altura 5 cm.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Identifique cada medida",
+                  "linhas_md": [
+                    "B = 12 cm (base maior)",
+                    "b = 8 cm (base menor)",
+                    "h = 5 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Aplique a fórmula",
+                  "linhas_md": [
+                    "A = (B + b) · h ÷ 2",
+                    "A = (12 + 8) · 5 ÷ 2",
+                    "A = 20 · 5 ÷ 2",
+                    "A = 100 ÷ 2",
+                    "A = 50 cm²"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 50 cm²"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um piso retangular mede 6 m por 4,5 m. Serão usadas cerâmicas quadradas de 30 cm de lado. Quantas peças são necessárias?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Área do piso",
+                  "linhas_md": [
+                    "A = 6 · 4,5",
+                    "A = 27 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Área de uma peça, na MESMA unidade",
+                  "linhas_md": [],
+                  "comentario_md": "A peça está em centímetros e o piso em metros. Converto a peça: 30 cm = 0,3 m."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "A_peça = 0,3 · 0,3",
+                    "A_peça = 0,09 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Divida",
+                  "linhas_md": [
+                    "27 ÷ 0,09 = 2 700 ÷ 9",
+                    "= 300 peças"
+                  ],
+                  "comentario_md": "Para dividir por 0,09, multipliquei os dois números por 100 — a conta fica muito mais simples."
+                },
+                {
+                  "titulo": "Observação prática",
+                  "linhas_md": [],
+                  "comentario_md": "Na vida real compra-se cerca de 10% a mais por causa de recortes e quebras: aproximadamente 330 peças."
+                }
+              ],
+              "resposta_md": "Resposta: 300 peças"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule a área: a) quadrado de lado 9 cm b) retângulo 15 m × 7 m c) triângulo de base 10 cm e altura 6 cm d) losango de diagonais 14 cm e 8 cm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 9^2 = **81 cm²**\n**b)** 15 · 7 = **105 m²**\n**c)** (10 · 6)/2 = **30 cm²**\n**d)** (14 · 8)/2 = **56 cm²**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Calcule a área de um trapézio de bases 20 cm e 14 cm e altura 9 cm.",
+              "estilo_banca": false,
+              "resolucao_md": "A = (20 + 14) · 9 ÷ 2\nA = 34 · 9 ÷ 2\nA = 306 ÷ 2 = 153 cm²",
+              "resposta_md": "153 cm²"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Converta: a) 3 m² em cm² b) 45 000 cm² em m² c) 2,5 ha em m² d) 0,8 km² em m²",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 3 · 10 000 = **30 000 cm²**\n**b)** 45 000 ÷ 10 000 = **4,5 m²**\n**c)** 2,5 · 10 000 = **25 000 m²**\n**d)** 0,8 · 1 000 000 = **800 000 m²**",
+              "resposta_md": null
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um quadrado tem área de 144 cm². Quanto medem seu lado e seu perímetro?",
+              "estilo_banca": false,
+              "resolucao_md": "ℓ^2 = 144 → ℓ = 12 cm\nP = 4 · 12 = 48 cm",
+              "resposta_md": "lado 12 cm e perímetro 48 cm"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um triângulo tem área de 36 cm² e base de 12 cm. Qual é sua altura?",
+              "estilo_banca": false,
+              "resolucao_md": "(12 · h)/2 = 36\n6h = 36 → h = 6 cm",
+              "resposta_md": "6 cm"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma sala retangular mede 5 m por 4 m. Para revesti-la, serão usadas placas quadradas de 50 cm de lado. O número de placas necessárias é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "20",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "40",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "60",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "80",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "100",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Área da sala:\n5 · 4 = 20 m²\nÁrea de uma placa (50 cm = 0,5 m):\n0,5 · 0,5 = 0,25 m²\n20 ÷ 0,25 = 2 000 ÷ 25 = 80 placas",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um terreno tem a forma de um trapézio cujas bases medem 30 m e 18 m e cuja altura mede 20 m. A área desse terreno, em hectares, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,048",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "0,48",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "4,8",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "48",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "480",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A = (30 + 18) · 20 ÷ 2\nA = 48 · 20 ÷ 2\nA = 960 ÷ 2 = 480 m²\nConvertendo para hectares (1 ha = 10 000 m²):\n480 ÷ 10 000 = 0,048 ha\nQuem esqueceu de converter marcou 480 (alternativa e).",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um quadrado tem perímetro de 36 cm. A área de um retângulo cujo comprimento é o dobro do lado desse quadrado e cuja largura é igual ao lado do quadrado é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "81 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "108 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "144 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "162 cm²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "324 cm²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Lado do quadrado:\n4ℓ = 36 → ℓ = 9 cm\nO retângulo tem comprimento 2 · 9 = 18 cm e largura 9 cm:\nA = 18 · 9 = 162 cm²",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "área de figuras planas 9 ano",
+            "área do trapézio e do losango",
+            "unidades de área e hectare"
+          ],
+          "termos_revisados": true,
+          "hash": "dfc55e809106761a"
+        },
+        {
+          "codigo_curto": "M9-34",
+          "numero_aula": 34,
+          "titulo": "Circunferência, círculo e setores",
+          "slug": "circunferencia-circulo-e-setores",
+          "tema": "circulo_setores",
+          "chave_pdf": "a34",
+          "pagina_pdf": 22,
+          "objetivo_aula": "Tudo que é redondo — rodas, tampas, piscinas, pizzas, canteiros — cai nesta aula.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Tudo que é redondo — rodas, tampas, piscinas, pizzas, canteiros — cai nesta aula. E há duas medidas que precisam ficar bem separadas na sua cabeça: o **comprimento** da circunferência (a borda) e a **área** do círculo (o miolo).",
+          "subtopicos": [
+            {
+              "titulo": "Setor circular",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Um **setor** é uma “fatia de pizza”: a parte do círculo determinada por um ângulo central. Como o círculo inteiro corresponde a 360°, basta usar proporção."
+              ]
+            },
+            {
+              "titulo": "Coroa circular",
+              "nivel": 2,
+              "ordem": 2,
+              "texto_md": [
+                "A **coroa** é a região entre dois círculos concêntricos (um anel). Sua área é simplesmente a diferença entre as duas:"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "obs",
+              "titulo": "SOBRE O π",
+              "linhas_md": [
+                "π é a razão entre o comprimento de **qualquer** circunferência e o seu diâmetro. Esse número é sempre o mesmo, não importa o tamanho do círculo.",
+                "π é irracional: 3,14159265… Nas provas, o enunciado geralmente manda usar **π = 3,14** — ou pede a resposta “em função de π”.",
+                "Se a resposta deve ficar em função de π, **não** multiplique por 3,14: escreva 25π, por exemplo."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Usar o **diâmetro** onde a fórmula pede o raio.",
+                "Calcular (πr)^2 em vez de πr^2.",
+                "Confundir comprimento (cm) com área (cm²).",
+                "Multiplicar por 3,14 quando a questão pede a resposta em função de π."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "C = 2πr = πd A = πr^2"
+            ],
+            [
+              "área do setor = (θ ÷ 360°) · πr^2",
+              "comprimento do arco = (θ ÷ 360°) · 2πr"
+            ],
+            [
+              "A_coroa = πR^2 − πr^2 = π(R^2 − r^2)"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma piscina circular tem 8 m de diâmetro. Calcule o comprimento da borda e a área da superfície da água. (π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Encontre o raio",
+                  "linhas_md": [],
+                  "comentario_md": "As fórmulas usam o **raio**, mas o enunciado deu o diâmetro. Esse é o primeiro cuidado."
+                },
+                {
+                  "titulo": null,
+                  "linhas_md": [
+                    "r = 8 ÷ 2 = 4 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Comprimento da borda",
+                  "linhas_md": [
+                    "C = 2πr",
+                    "C = 2 · 3,14 · 4",
+                    "C = 25,12 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Área da superfície",
+                  "linhas_md": [
+                    "A = πr^2",
+                    "A = 3,14 · 4^2",
+                    "A = 3,14 · 16",
+                    "A = 50,24 m²"
+                  ],
+                  "comentario_md": "Cuidado: eleva-se **só o raio** ao quadrado, e depois multiplica-se por π."
+                }
+              ],
+              "resposta_md": "Resposta: borda de 25,12 m e área de 50,24 m²"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma pizza de 30 cm de diâmetro foi dividida em 8 fatias iguais. Qual é a área de cada fatia? (Deixe em função de π.)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Raio",
+                  "linhas_md": [
+                    "r = 15 cm"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Área da pizza inteira",
+                  "linhas_md": [
+                    "A = π · 15^2",
+                    "A = 225π cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Divida em 8 partes iguais",
+                  "linhas_md": [
+                    "225π ÷ 8 = 28,125π cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Caminho alternativo, pelo ângulo do setor",
+                  "linhas_md": [
+                    "cada fatia tem ângulo 360 ÷ 8 = 45°",
+                    "A = (45/360) · 225π",
+                    "A = (1/8) · 225π = 28,125π cm² ✔"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 28,125π cm² (≈ 88,3 cm²)"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule C e A (π = 3,14): a) r = 3 cm b) r = 10 m c) d = 14 cm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** C = 2·3,14·3 = **18,84 cm**; A = 3,14·9 = **28,26 cm²**\n**b)** C = **62,8 m**; A = 3,14·100 = **314 m²**\n**c)** r = 7; C = **43,96 cm**; A = 3,14·49 = **153,86 cm²**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Deixe em função de π: a) área do círculo de raio 6 b) comprimento da circunferência de raio 9 c) área do círculo de diâmetro 20",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** **36π** · **b)** **18π** · **c)** r = 10 → **100π**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um círculo tem área 49π cm². Quanto medem seu raio e seu diâmetro?",
+              "estilo_banca": false,
+              "resolucao_md": "πr^2 = 49π\nr^2 = 49 → r = 7 cm\nd = 14 cm",
+              "resposta_md": "raio 7 cm e diâmetro 14 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Calcule a área do setor de 60° em um círculo de raio 6 cm (em função de π).",
+              "estilo_banca": false,
+              "resolucao_md": "A = (60/360) · π · 6^2\nA = (1/6) · 36π = 6π cm²",
+              "resposta_md": "6π cm²"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Uma coroa circular tem raios 10 cm e 6 cm. Qual é sua área em função de π?",
+              "estilo_banca": false,
+              "resolucao_md": "A = π(10^2 − 6^2)\nA = π(100 − 36) = 64π cm²",
+              "resposta_md": "64π cm²"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Um canteiro circular tem 6 m de raio. Deseja-se cercá-lo com uma grade e cobri-lo com grama. Usando π = 3,14, o comprimento da grade e a área de grama são, respectivamente,",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "18,84 m e 113,04 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "37,68 m e 113,04 m²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "37,68 m e 226,08 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "18,84 m e 226,08 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "37,68 m e 36 m²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A grade acompanha a **borda**, então é comprimento:\nC = 2 · 3,14 · 6 = 37,68 m\nA grama cobre a **superfície**, então é área:\nA = 3,14 · 6^2 = 3,14 · 36 = 113,04 m²",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Uma pizza circular de 40 cm de diâmetro foi cortada em 10 fatias iguais. A área de cada fatia, em função de π, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "4π cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "16π cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "40π cm²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "160π cm²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "400π cm²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "r = 40 ÷ 2 = 20 cm\nA_total = π · 20^2 = 400π cm²\ncada fatia = 400π ÷ 10 = 40π cm²",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um jardim quadrado de 10 m de lado tem, em seu centro, um chafariz circular de 4 m de raio. A área do jardim que **não** é ocupada pelo chafariz, usando π = 3,14, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "49,76 m²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "50,24 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "74,88 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "84,00 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "100,00 m²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Área do jardim quadrado:\n10 · 10 = 100 m²\nÁrea do chafariz:\nA = 3,14 · 4^2 = 3,14 · 16 = 50,24 m²\nA região pedida é a diferença:\n100 − 50,24 = 49,76 m²\nQuem respondeu 50,24 calculou o chafariz, e não o que sobra.",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "A circunferência é só a linha; o círculo é a região inteira, incluindo o interior."
+            },
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "área do círculo e comprimento da circunferência",
+            "área do setor circular",
+            "área da coroa circular"
+          ],
+          "termos_revisados": true,
+          "hash": "9050b40c18b79a80"
+        },
+        {
+          "codigo_curto": "M9-35",
+          "numero_aula": 35,
+          "titulo": "Áreas de figuras compostas e regiões sombreadas",
+          "slug": "areas-de-figuras-compostas-e-regioes-sombreadas",
+          "tema": "areas_compostas",
+          "chave_pdf": "a35",
+          "pagina_pdf": 28,
+          "objetivo_aula": "Na prova, quase nunca aparece um triângulo puro ou um círculo puro.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Na prova, quase nunca aparece um triângulo puro ou um círculo puro. Aparece uma **figura estranha**, e cabe a você enxergar nela as figuras conhecidas. Essa é a habilidade central desta aula — e ela é treinável.",
+          "subtopicos": [],
+          "destaques": [
+            {
+              "tipo": "dica",
+              "titulo": "AS TRÊS ESTRATÉGIAS",
+              "linhas_md": [
+                "**1. Decompor:** divida a figura em retângulos, triângulos e semicírculos e **some** as áreas.",
+                "**2. Completar e subtrair:** calcule a área da figura “cheia” que envolve tudo e **retire** os pedaços que sobram. É a melhor estratégia para regiões sombreadas.",
+                "**3. Reorganizar:** às vezes um pedaço pode ser mentalmente “movido” para completar outra parte, transformando a figura em algo simples."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Somar quando deveria subtrair (ou o contrário). Pergunte-se sempre: a região pedida é a que **tem** ou a que **sobra**?",
+                "Esquecer de dividir por 2 no semicírculo.",
+                "Usar o lado do quadrado como raio do círculo inscrito — é o **diâmetro**.",
+                "Contar duas vezes uma parte que aparece em duas figuras decompostas."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma piscina tem a forma de um retângulo de 8 m por 5 m, com um semicírculo acoplado em um dos lados menores. Qual é a área total? (π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Separe as figuras",
+                  "linhas_md": [],
+                  "comentario_md": "A figura é um **retângulo** mais um **semicírculo** cujo diâmetro é o lado de 5 m."
+                },
+                {
+                  "titulo": "Passo 2 — Área do retângulo",
+                  "linhas_md": [
+                    "A₁ = 8 · 5 = 40 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Área do semicírculo",
+                  "linhas_md": [
+                    "diâmetro = 5 → raio = 2,5 m",
+                    "A₂ = (π · 2,5^2)/2",
+                    "A₂ = (3,14 · 6,25)/2",
+                    "A₂ = 19,625/2",
+                    "A₂ = 9,8125 m²"
+                  ],
+                  "comentario_md": "Semicírculo é **metade** do círculo, por isso dividimos por 2."
+                },
+                {
+                  "titulo": "Passo 4 — Some",
+                  "linhas_md": [
+                    "A = 40 + 9,8125",
+                    "A ≈ 49,81 m²"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: aproximadamente 49,81 m²"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Em um quadrado de 10 cm de lado está inscrito um círculo (o círculo toca os quatro lados). Qual é a área da região do quadrado que fica **fora** do círculo? (π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Descubra o raio",
+                  "linhas_md": [],
+                  "comentario_md": "Se o círculo toca os quatro lados, seu **diâmetro é igual ao lado** do quadrado. Logo o diâmetro é 10 cm e o raio é 5 cm."
+                },
+                {
+                  "titulo": "Passo 2 — Área do quadrado",
+                  "linhas_md": [
+                    "A₁ = 10 · 10 = 100 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Área do círculo",
+                  "linhas_md": [
+                    "A₂ = 3,14 · 5^2",
+                    "A₂ = 3,14 · 25",
+                    "A₂ = 78,5 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Subtraia",
+                  "linhas_md": [
+                    "A = 100 − 78,5",
+                    "A = 21,5 cm²"
+                  ],
+                  "comentario_md": "Esses 21,5 cm² correspondem aos quatro “cantinhos” que sobram, com cerca de 5,4 cm² cada."
+                }
+              ],
+              "resposta_md": "Resposta: 21,5 cm²"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Uma sala em formato de “L” corresponde a um retângulo de 8 m × 6 m do qual foi retirado um retângulo de 3 m × 2 m em um dos cantos. Qual é a área do piso?",
+              "passos": [
+                {
+                  "titulo": "Estratégia — completar e subtrair",
+                  "linhas_md": [],
+                  "comentario_md": "É mais rápido calcular o retângulo grande inteiro e tirar o pedaço que falta."
+                },
+                {
+                  "titulo": "Passo 1 — Retângulo completo",
+                  "linhas_md": [
+                    "8 · 6 = 48 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Pedaço retirado",
+                  "linhas_md": [
+                    "3 · 2 = 6 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Subtraia",
+                  "linhas_md": [
+                    "48 − 6 = 42 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Conferindo pela decomposição",
+                  "linhas_md": [],
+                  "comentario_md": "Dividindo o “L” em dois retângulos: 8 × 4 = 32 e 5 × 2 = 10; 32 + 10 = 42 ✔ Os dois caminhos levam ao mesmo lugar."
+                }
+              ],
+              "resposta_md": "Resposta: 42 m²"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma figura é formada por um retângulo de 12 cm × 5 cm com um triângulo de base 12 cm e altura 4 cm acoplado no topo. Qual é a área total?",
+              "estilo_banca": false,
+              "resolucao_md": "retângulo: 12 · 5 = 60 cm²\ntriângulo: (12 · 4)/2 = 24 cm²\ntotal: 60 + 24 = 84 cm²",
+              "resposta_md": "84 cm²"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "De um quadrado de 8 cm de lado, retira-se um quadrado de 3 cm de lado em um canto. Qual é a área restante?",
+              "estilo_banca": false,
+              "resolucao_md": "64 − 9 = 55 cm²",
+              "resposta_md": "55 cm²"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um círculo de raio 6 cm está inscrito em um quadrado. Qual é a área sombreada (fora do círculo)? Use π = 3,14.",
+              "estilo_banca": false,
+              "resolucao_md": "O lado do quadrado é o diâmetro do círculo: 12 cm.\nquadrado: 144 cm²\ncírculo: 3,14 · 36 = 113,04 cm²\nsombreada: 144 − 113,04 = 30,96 cm²",
+              "resposta_md": "30,96 cm²"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Uma pista tem a forma de um retângulo de 60 m × 40 m com dois semicírculos de 40 m de diâmetro nas extremidades. Qual é a área total? (π = 3,14)",
+              "estilo_banca": false,
+              "resolucao_md": "Os dois semicírculos juntos formam um círculo completo de raio 20 m:\nretângulo: 60 · 40 = 2 400 m²\ncírculo: 3,14 · 400 = 1 256 m²\ntotal: 2 400 + 1 256 = 3 656 m²",
+              "resposta_md": "3 656 m²"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Uma figura em “L” é formada por um retângulo de 10 m × 7 m do qual se retirou um retângulo de 4 m × 3 m. Qual é a área?",
+              "estilo_banca": false,
+              "resolucao_md": "70 − 12 = 58 m²",
+              "resposta_md": "58 m²"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Um terreno retangular de 20 m por 15 m possui, em uma de suas extremidades, um canteiro semicircular de 10 m de diâmetro que será retirado da área útil. A área útil do terreno, usando π = 3,14, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "260,75 m²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "270,75 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "280,75 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "290,75 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "300,00 m²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Área do retângulo:\n20 · 15 = 300 m²\nÁrea do semicírculo (diâmetro 10 → raio 5):\nA = (3,14 · 5^2)/2\nA = 78,5/2 = 39,25 m²\nÁrea útil:\n300 − 39,25 = 260,75 m²\nQuem esqueceu de dividir por 2 chegou a 221,5 e não encontrou alternativa.",
+              "resposta_md": "alternativa a)",
+              "gabarito": "A"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um quadrado de 12 cm de lado tem, inscrito nele, um círculo. A razão entre a área do círculo e a área do quadrado é aproximadamente (π = 3,14)",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,52",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "0,64",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "0,72",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "0,78",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "0,86",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O lado do quadrado é o diâmetro do círculo, então o raio é 6 cm.\nárea do quadrado = 12 · 12 = 144 cm²\nárea do círculo = 3,14 · 36 = 113,04 cm²\nrazão = 113,04 ÷ 144 = 0,785 ≈ 0,78\n*Curiosidade: essa razão é sempre π/4 ≈ 0,785, qualquer que seja o tamanho do quadrado.*",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "O piso de um cômodo corresponde a um retângulo de 9 m × 6 m do qual foram retirados dois quadrados de 2 m de lado. A área desse piso é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "38 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "42 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "46 m²",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "50 m²",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "54 m²",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "retângulo: 9 · 6 = 54 m²\ncada quadrado: 4 m²; dois deles: 8 m²\n54 − 8 = 46 m²",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": "Duas situações típicas: somar figuras (à esquerda) e subtrair (à direita)."
+            }
+          ],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "área de figuras compostas",
+            "área de regiões sombreadas",
+            "área por decomposição de figuras"
+          ],
+          "termos_revisados": true,
+          "hash": "89040663e9ce2f08"
+        },
+        {
+          "codigo_curto": "M9-36",
+          "numero_aula": 36,
+          "titulo": "Volume: conceito e unidades",
+          "slug": "volume-conceito-e-unidades",
+          "tema": "volume_conceito",
+          "chave_pdf": "a36",
+          "pagina_pdf": 34,
+          "objetivo_aula": "Comprimento tem **uma** dimensão; área tem **duas**; volume tem **três**.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Comprimento tem **uma** dimensão; área tem **duas**; volume tem **três**. Volume é a medida do espaço que um sólido ocupa — quanto de concreto para uma laje, quanta terra para aterrar um buraco, quanta água cabe em uma caixa.",
+          "subtopicos": [
+            {
+              "titulo": "Da contagem à fórmula",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Assim como a área é a contagem de quadradinhos, o volume é a contagem de **cubinhos** de 1 unidade de aresta. Em uma caixa de 4 × 3 × 2 cabem 4 · 3 = 12 cubinhos em cada camada, e são 2 camadas: 24 cubinhos ao todo."
+              ]
+            },
+            {
+              "titulo": "Unidades de volume",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "No volume, cada degrau da escada vale **1 000** — porque as três dimensões são multiplicadas por 10 de cada vez (10 · 10 · 10 = 1 000).",
+                "Grandeza | Cada degrau vale | Exemplo\nComprimento | × 10 | 1 m = 100 cm\nÁrea | × 100 (= 10^2) | 1 m² = 10 000 cm²\nVolume | × 1 000 (= 10^3) | 1 m³ = 1 000 000 cm³"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "obs",
+              "titulo": "A FÓRMULA GERAL DOS PRISMAS",
+              "linhas_md": [
+                "Repare que “comprimento × largura” é a **área da base**, e a altura diz quantas camadas existem. Por isso, para **qualquer** prisma reto ou cilindro reto vale:",
+                "**V = área da base × altura**",
+                "Essa única fórmula resolve caixa, cubo, prisma triangular, prisma hexagonal e cilindro. É a ideia mais importante deste volume."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "O ERRO QUE MAIS CUSTA PONTOS",
+              "linhas_md": [
+                "Converter volume dividindo por 100 (como se fosse área) ou por 10 (como se fosse comprimento).",
+                "De cm³ para m³ divide-se por **1 000 000**. Escrever isso como 10^6 ajuda: 36 000 cm³ ÷ 10^6 = 0,036 m³ = 3,6 × 10^−2 m³."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Multiplicar apenas duas dimensões (isso dá área, não volume).",
+                "Misturar unidades: multiplicar metros por centímetros.",
+                "Usar o fator de conversão da área no volume.",
+                "Responder em cm² quando a grandeza é volume — volume tem sempre expoente **3**."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "V = comprimento × largura × altura"
+            ],
+            [
+              "1 m³ = 1 000 dm³ = 1 000 000 cm³ · 1 cm³ = 1 000 mm³"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Converta: a) 2,5 m³ em cm³ b) 750 000 cm³ em m³ c) 8 dm³ em cm³",
+              "passos": [
+                {
+                  "titulo": "a) De m³ para cm³ (unidade menor → multiplica)",
+                  "linhas_md": [
+                    "2,5 · 1 000 000 = 2 500 000 cm³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "b) De cm³ para m³ (unidade maior → divide)",
+                  "linhas_md": [
+                    "750 000 ÷ 1 000 000 = 0,75 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "c) De dm³ para cm³ (um degrau)",
+                  "linhas_md": [
+                    "8 · 1 000 = 8 000 cm³"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Respostas: a) 2 500 000 cm³ · b) 0,75 m³ · c) 8 000 cm³"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma caixa mede 40 cm × 30 cm × 25 cm. Qual é seu volume em cm³ e em m³?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Volume em centímetros cúbicos",
+                  "linhas_md": [
+                    "V = 40 · 30 · 25",
+                    "V = 1 200 · 25",
+                    "V = 30 000 cm³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Conversão para metros cúbicos",
+                  "linhas_md": [
+                    "V = 30 000 ÷ 1 000 000",
+                    "V = 0,03 m³",
+                    "V = 3,0 × 10^−2 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Caminho alternativo — converter as medidas antes",
+                  "linhas_md": [
+                    "0,4 · 0,3 · 0,25 = 0,03 m³ ✔"
+                  ],
+                  "comentario_md": "Os dois caminhos funcionam. Converter no início costuma evitar números gigantes."
+                }
+              ],
+              "resposta_md": "Resposta: 30 000 cm³ = 0,03 m³"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Converta: a) 4 m³ em cm³ b) 250 000 cm³ em m³ c) 12 dm³ em cm³ d) 0,006 m³ em cm³",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 4 · 1 000 000 = **4 000 000 cm³**\n**b)** 250 000 ÷ 1 000 000 = **0,25 m³**\n**c)** 12 · 1 000 = **12 000 cm³**\n**d)** 0,006 · 1 000 000 = **6 000 cm³**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Calcule o volume: a) caixa 20 cm × 15 cm × 10 cm b) cubo de aresta 6 cm c) bloco 2 m × 1,5 m × 0,5 m",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 20 · 15 · 10 = **3 000 cm³**\n**b)** 6^3 = **216 cm³**\n**c)** 2 · 1,5 · 0,5 = **1,5 m³**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um cubo tem volume de 125 cm³. Quanto mede sua aresta?",
+              "estilo_banca": false,
+              "resolucao_md": "a^3 = 125\na = ∛125 = 5 cm",
+              "resposta_md": "5 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Quantos cubinhos de 1 cm de aresta cabem em uma caixa de 8 cm × 5 cm × 4 cm?",
+              "estilo_banca": false,
+              "resolucao_md": "8 · 5 · 4 = 160 cubinhos",
+              "resposta_md": "160"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Escreva 45 000 cm³ em m³ e em notação científica.",
+              "estilo_banca": false,
+              "resolucao_md": "45 000 ÷ 1 000 000 = 0,045 m³\n= 4,5 × 10^−2 m³",
+              "resposta_md": null
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma caixa em forma de bloco retangular mede 50 cm × 40 cm × 30 cm. Seu volume, em metros cúbicos, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "6,0 × 10^−3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "6,0 × 10^−2",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "6,0 × 10^−1",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "6,0 × 10^2",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "6,0 × 10^4",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Converto as medidas para metros antes de multiplicar:\n50 cm = 0,5 m · 40 cm = 0,4 m · 30 cm = 0,3 m\nV = 0,5 · 0,4 · 0,3\nV = 0,2 · 0,3 = 0,06 m³\nV = 6,0 × 10^−2 m³",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um cubo tem aresta medindo 30 cm. O número de cubinhos de 10 cm de aresta que cabem exatamente dentro dele é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "9",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "18",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "27",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "30",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Em cada aresta cabem 30 ÷ 10 = 3 cubinhos. Como são três dimensões:\n3 · 3 · 3 = 27 cubinhos\n*Conferindo pelos volumes: 27 000 cm³ ÷ 1 000 cm³ = 27 ✔*\nQuem respondeu 3 pensou em uma dimensão só.",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um reservatório tem volume de 2,4 m³. Esse volume, em centímetros cúbicos, corresponde a",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "2,4 × 10^3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "2,4 × 10^4",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "2,4 × 10^5",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "2,4 × 10^6",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2,4 × 10^7",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "2,4 · 1 000 000 = 2 400 000 cm³\n= 2,4 × 10^6 cm³",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA19"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "unidades de medida de volume",
+            "conversão de metro cúbico para centímetro cúbico",
+            "volume conceito 9 ano"
+          ],
+          "termos_revisados": true,
+          "hash": "88456f074eedaf5d"
+        },
+        {
+          "codigo_curto": "M9-37",
+          "numero_aula": 37,
+          "titulo": "Volume de prismas retos",
+          "slug": "volume-de-prismas-retos",
+          "tema": "volume_prismas",
+          "chave_pdf": "a37",
+          "pagina_pdf": 39,
+          "objetivo_aula": "O edital da UPE pede explicitamente os **volumes de prismas retos e cilindros retos** e também as **expressões** que representam esses volumes.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O edital da UPE pede explicitamente os **volumes de prismas retos e cilindros retos** e também as **expressões** que representam esses volumes. Ou seja: além de calcular com números, é preciso saber escrever o volume em função de uma variável — a álgebra do Volume 2 voltando mais uma vez.",
+          "subtopicos": [
+            {
+              "titulo": "O que é um prisma reto",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Prisma | Área da base | Volume\nBloco retangular de dimensões a, b, c | a · b | V = a · b · c\nCubo de aresta a | a^2 | V = a^3\nPrisma de base triangular | (b · h_t) ÷ 2 | V = A_base · h\nPrisma de base hexagonal regular | 6 · ℓ^2√3 ÷ 4 | V = A_base · h"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "def",
+              "titulo": "PRISMA RETO",
+              "linhas_md": [
+                "É o sólido formado por **duas bases poligonais iguais e paralelas**, ligadas por faces laterais retangulares perpendiculares às bases.",
+                "O nome vem da forma da base: prisma triangular, quadrangular, hexagonal…",
+                "O **bloco retangular** (paralelepípedo) e o **cubo** são prismas de base retangular."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "DUAS ALTURAS DIFERENTES",
+              "linhas_md": [
+                "No prisma de base triangular há **duas** alturas: a altura do **triângulo da base** (usada para calcular a área da base) e a altura do **prisma** (a profundidade do sólido).",
+                "Trocar uma pela outra é o erro mais comum aqui. Marque as duas na figura antes de calcular."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Trocar a altura do triângulo da base pela altura do prisma.",
+                "Esquecer de dividir por 2 na área da base triangular.",
+                "Misturar unidades — converta tudo antes de multiplicar.",
+                "Confundir volume com **área total** (a soma das áreas de todas as faces)."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "V = A_base · h"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma caixa d'água em forma de bloco retangular mede 2 m de comprimento, 1,5 m de largura e 1,2 m de altura. Qual é o seu volume?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Área da base",
+                  "linhas_md": [
+                    "A_base = 2 · 1,5",
+                    "A_base = 3 m²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Multiplique pela altura",
+                  "linhas_md": [
+                    "V = 3 · 1,2",
+                    "V = 3,6 m³"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 3,6 m³"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um prisma reto tem base triangular com 8 cm de base e 5 cm de altura, e a altura do prisma é 20 cm. Calcule seu volume.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Área da base (é um triângulo)",
+                  "linhas_md": [
+                    "A_base = (8 · 5)/2",
+                    "A_base = 40/2",
+                    "A_base = 20 cm²"
+                  ],
+                  "comentario_md": "Aqui usei a altura **do triângulo** (5 cm)."
+                },
+                {
+                  "titulo": "Passo 2 — Volume",
+                  "linhas_md": [
+                    "V = A_base · h",
+                    "V = 20 · 20",
+                    "V = 400 cm³"
+                  ],
+                  "comentario_md": "Agora sim usei a altura **do prisma** (20 cm)."
+                }
+              ],
+              "resposta_md": "Resposta: 400 cm³"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Uma caixa tem base quadrada de lado x centímetros e altura igual à metade do lado da base. Escreva a expressão do volume em função de x e calcule o volume para x = 12 cm.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Escreva cada medida em função de x",
+                  "linhas_md": [
+                    "lado da base: x",
+                    "altura: x/2"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Monte a expressão do volume",
+                  "linhas_md": [
+                    "V = A_base · h",
+                    "V = x^2 · (x/2)",
+                    "V = x^3/2"
+                  ],
+                  "comentario_md": "A fórmula do volume virou uma **expressão algébrica** — é exatamente isso que o edital pede."
+                },
+                {
+                  "titulo": "Passo 3 — Calcule para x = 12",
+                  "linhas_md": [
+                    "V = 12^3/2",
+                    "V = 1 728/2",
+                    "V = 864 cm³"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: V = x³/2; para x = 12, V = 864 cm³"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule o volume: a) bloco 12 cm × 8 cm × 5 cm b) cubo de aresta 9 cm c) bloco 3 m × 2 m × 0,4 m",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 12 · 8 · 5 = **480 cm³**\n**b)** 9^3 = **729 cm³**\n**c)** 3 · 2 · 0,4 = **2,4 m³**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Um prisma de base triangular tem base 10 cm, altura do triângulo 6 cm e altura do prisma 15 cm. Qual é o volume?",
+              "estilo_banca": false,
+              "resolucao_md": "A_base = (10 · 6)/2 = 30 cm²\nV = 30 · 15 = 450 cm³",
+              "resposta_md": "450 cm³"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um bloco retangular tem volume 480 cm³ e base 12 cm × 8 cm. Qual é sua altura?",
+              "estilo_banca": false,
+              "resolucao_md": "A_base = 12 · 8 = 96 cm²\n96h = 480 → h = 5 cm",
+              "resposta_md": "5 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Uma caixa de base quadrada de lado y tem altura 3y. Escreva a expressão do volume e calcule para y = 5 cm.",
+              "estilo_banca": false,
+              "resolucao_md": "V = y^2 · 3y = 3y^3\npara y = 5: V = 3 · 125 = 375 cm³",
+              "resposta_md": null
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um cubo tem aresta 4 cm. Se a aresta for dobrada, quantas vezes maior fica o volume?",
+              "estilo_banca": false,
+              "resolucao_md": "V_1 = 4^3 = 64 cm³\nV_2 = 8^3 = 512 cm³\n512 ÷ 64 = 8\nO volume fica **8 vezes** maior, porque as três dimensões dobraram (2^3 = 8).",
+              "resposta_md": "8 vezes maior"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma piscina em forma de bloco retangular tem 10 m de comprimento, 5 m de largura e 1,6 m de profundidade. O volume dessa piscina é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "16 m³",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "50 m³",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "64 m³",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "80 m³",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "160 m³",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "V = 10 · 5 · 1,6\nV = 50 · 1,6 = 80 m³",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Uma caixa tem base quadrada de lado x cm e altura de (x − 4) cm. A expressão que representa seu volume, em cm³, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "x^2 − 4",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "x^3 − 4",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "x^3 − 4x^2",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "x^3 − 4x",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "4x^2",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "A base é um quadrado de lado x, então a área da base é x^2.\nV = A_base · h\nV = x^2(x − 4)\nAplicando a distributiva:\nV = x^3 − 4x^2\nA alternativa b) esqueceu de distribuir o x^2 sobre os dois termos.",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um cubo tem aresta de 5 cm. Se todas as suas arestas forem triplicadas, o novo volume será, em relação ao original,",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3 vezes maior",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "6 vezes maior",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "9 vezes maior",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "18 vezes maior",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "27 vezes maior",
+                  "correta": true,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "V_1 = 5^3 = 125 cm³\nV_2 = 15^3 = 3 375 cm³\n3 375 ÷ 125 = 27\nRegra geral: se as três dimensões são multiplicadas por k, o volume é multiplicado por **k^3**. Aqui, 3^3 = 27.",
+              "resposta_md": "alternativa e)",
+              "gabarito": "E"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA19"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "volume de prismas retos",
+            "volume do paralelepípedo e do cubo",
+            "volume de prisma de base triangular"
+          ],
+          "termos_revisados": true,
+          "hash": "f9305d6f44161fae"
+        },
+        {
+          "codigo_curto": "M9-38",
+          "numero_aula": 38,
+          "titulo": "Volume de cilindros retos",
+          "slug": "volume-de-cilindros-retos",
+          "tema": "volume_cilindros",
+          "chave_pdf": "a38",
+          "pagina_pdf": 45,
+          "objetivo_aula": "Latas, canos, tambores, copos, caixas d'água e rolos de papel: o cilindro está em toda parte.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "Latas, canos, tambores, copos, caixas d'água e rolos de papel: o cilindro está em toda parte. A boa notícia é que a fórmula do volume é a **mesma** dos prismas — muda apenas a forma da base, que agora é um círculo.",
+          "subtopicos": [],
+          "destaques": [
+            {
+              "tipo": "obs",
+              "titulo": "ÁREAS DO CILINDRO (BÔNUS)",
+              "linhas_md": [
+                "**Área de uma base:** πr^2 (são duas bases).",
+                "**Área lateral:** 2πrh — é o retângulo que aparece na planificação, cuja base é o comprimento da circunferência e cuja altura é h.",
+                "**Área total:** 2πr^2 + 2πrh = 2πr(r + h)."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Usar o diâmetro no lugar do raio — o erro campeão em cilindros.",
+                "Calcular (πr)^2h em vez de πr^2h.",
+                "Esquecer que o volume tem **três** fatores de comprimento (daí a unidade cúbica).",
+                "Ao converter para litros, dividir em vez de multiplicar: 1 m³ = 1 000 L, então de m³ para litros **multiplica-se**."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "V = A_base · h = πr^2 · h"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma lata cilíndrica tem 6 cm de raio e 20 cm de altura. Qual é o seu volume? (π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Área da base",
+                  "linhas_md": [
+                    "A_base = πr^2",
+                    "A_base = 3,14 · 6^2",
+                    "A_base = 3,14 · 36",
+                    "A_base = 113,04 cm²"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Multiplique pela altura",
+                  "linhas_md": [
+                    "V = 113,04 · 20",
+                    "V = 2 260,8 cm³"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 2 260,8 cm³"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma caixa d'água cilíndrica tem 2 m de diâmetro e 1,5 m de altura. Qual é sua capacidade em litros? (π = 3,14 e 1 m³ = 1 000 L)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Raio (o enunciado deu o diâmetro!)",
+                  "linhas_md": [
+                    "r = 2 ÷ 2 = 1 m"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Volume em metros cúbicos",
+                  "linhas_md": [
+                    "V = 3,14 · 1^2 · 1,5",
+                    "V = 3,14 · 1,5",
+                    "V = 4,71 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Converta para litros",
+                  "linhas_md": [
+                    "4,71 · 1 000 = 4 710 litros"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 4 710 litros"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um cilindro tem raio r e altura igual ao triplo do raio. Escreva a expressão do seu volume em função de r.",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Escreva a altura em função de r",
+                  "linhas_md": [
+                    "h = 3r"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Substitua na fórmula",
+                  "linhas_md": [
+                    "V = πr^2 · h",
+                    "V = πr^2 · 3r",
+                    "V = 3πr^3"
+                  ],
+                  "comentario_md": "Note a propriedade de potências: r^2 · r = r^3."
+                }
+              ],
+              "resposta_md": "Resposta: V = 3πr³"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Calcule o volume (π = 3,14): a) r = 5 cm, h = 10 cm b) r = 3 m, h = 4 m c) d = 8 cm, h = 12 cm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 3,14 · 25 · 10 = **785 cm³**\n**b)** 3,14 · 9 · 4 = **113,04 m³**\n**c)** r = 4; 3,14 · 16 · 12 = **602,88 cm³**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Deixe em função de π: a) r = 4, h = 9 b) r = 10, h = 2",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** π · 16 · 9 = **144π** · **b)** π · 100 · 2 = **200π**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um cilindro tem volume 200π cm³ e raio 5 cm. Qual é sua altura?",
+              "estilo_banca": false,
+              "resolucao_md": "π · 25 · h = 200π\n25h = 200 → h = 8 cm",
+              "resposta_md": "8 cm"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Um cilindro tem raio r e altura igual ao dobro do raio. Escreva a expressão do volume.",
+              "estilo_banca": false,
+              "resolucao_md": "h = 2r\nV = πr^2 · 2r = 2πr^3",
+              "resposta_md": null
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um tambor cilíndrico tem 1 m de diâmetro e 1,2 m de altura. Quantos litros ele comporta? (π = 3,14)",
+              "estilo_banca": false,
+              "resolucao_md": "r = 0,5 m\nV = 3,14 · 0,25 · 1,2 = 0,942 m³\n0,942 · 1 000 = 942 litros",
+              "resposta_md": "942 litros"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma caixa d'água cilíndrica tem 3 m de diâmetro e 2 m de altura. Sua capacidade, em litros, é aproximadamente (π = 3,14)",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "1 413",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "4 710",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "9 420",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "14 130",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "56 520",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "O enunciado deu o **diâmetro**:\nr = 3 ÷ 2 = 1,5 m\nV = 3,14 · 1,5^2 · 2\nV = 3,14 · 2,25 · 2\nV = 7,065 · 2 = 14,13 m³\nConvertendo para litros:\n14,13 · 1 000 = 14 130 L\nQuem usou 3 como raio chegou a 56 520 — a armadilha da alternativa e).",
+              "resposta_md": "alternativa d)",
+              "gabarito": "D"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Dois recipientes têm o mesmo volume: um é um bloco retangular de 10 cm × 10 cm × 20 cm e o outro é um cilindro de altura 20 cm. O raio do cilindro, usando π = 3,14, é aproximadamente",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "3,2 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "5,6 cm",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "6,4 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "10,0 cm",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "12,8 cm",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Volume do bloco:\n10 · 10 · 20 = 2 000 cm³\nIgualo ao volume do cilindro:\n3,14 · r^2 · 20 = 2 000\n62,8 · r^2 = 2 000\nr^2 = 2 000 ÷ 62,8 ≈ 31,85\nr ≈ √31,85 ≈ 5,6 cm",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um cilindro reto tem raio da base igual a x cm e altura igual a (x + 3) cm. A expressão que representa o seu volume, em cm³, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "πx^2 + 3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "πx^3 + 3",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "πx^3 + 3πx^2",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "πx^3 + 3x",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2πx^2 + 3πx",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "V = πr^2h\nV = πx^2(x + 3)\nDistribuindo πx^2 sobre os dois termos:\nV = πx^3 + 3πx^2",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [
+            {
+              "tipo": "figura",
+              "legenda_md": null
+            }
+          ],
+          "habilidades_bncc": [
+            "EF09MA19"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "volume do cilindro",
+            "área total do cilindro",
+            "problemas com volume de cilindro"
+          ],
+          "termos_revisados": true,
+          "hash": "e64a4764496676ed"
+        },
+        {
+          "codigo_curto": "M9-39",
+          "numero_aula": 39,
+          "titulo": "Capacidade e problemas do cotidiano",
+          "slug": "capacidade-e-problemas-do-cotidiano",
+          "tema": "capacidade",
+          "chave_pdf": "a39",
+          "pagina_pdf": 50,
+          "objetivo_aula": "**Volume** é o espaço que um sólido ocupa; **capacidade** é quanto de líquido cabe dentro dele.",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "**Volume** é o espaço que um sólido ocupa; **capacidade** é quanto de líquido cabe dentro dele. São grandezas diferentes com uma ligação muito simples — e é essa ligação que transforma m³ em litros nas questões de caixa d'água, piscina e reservatório.",
+          "subtopicos": [
+            {
+              "titulo": "A ponte entre volume e capacidade",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "**Por quê?** O litro foi **definido** como o volume de um cubo de 10 cm de aresta, ou seja, 1 dm³. Como 1 m³ = 1 000 dm³, temos 1 m³ = 1 000 L.",
+                "Volume | Capacidade | Exemplo do dia a dia\n1 cm³ | 1 mL | Uma colher de chá tem cerca de 5 mL\n1 dm³ (= 1 000 cm³) | 1 L | Uma caixa de leite\n1 m³ | 1 000 L | Uma caixa d'água pequena"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "dica",
+              "titulo": "O CAMINHO MAIS SEGURO",
+              "linhas_md": [
+                "Calcule o volume em **metros cúbicos** e depois multiplique por 1 000 para obter litros. Ou calcule em **centímetros cúbicos** e divida por 1 000.",
+                "Nunca tente converter cm³ direto para litros de cabeça — é aí que os zeros se perdem."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Dividir por 1 000 quando deveria multiplicar (de m³ para litros, **multiplica**).",
+                "Confundir 1 cm³ = 1 mL com 1 cm³ = 1 L.",
+                "Esquecer de converter a resposta final para a unidade pedida.",
+                "Calcular o volume total quando a questão pede só a parte que falta encher."
+              ]
+            }
+          ],
+          "formulas": [
+            [
+              "1 dm³ = 1 litro · 1 m³ = 1 000 L · 1 cm³ = 1 mL"
+            ]
+          ],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Uma caixa d'água tem 1,2 m × 1 m × 0,8 m. Quantos litros ela comporta?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Volume em metros cúbicos",
+                  "linhas_md": [
+                    "V = 1,2 · 1 · 0,8",
+                    "V = 0,96 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Converta para litros",
+                  "linhas_md": [
+                    "0,96 · 1 000 = 960 litros"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 960 litros"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma torneira despeja 12 litros por minuto em uma piscina de 5 m × 3 m × 1,2 m, inicialmente vazia. Quanto tempo levará para enchê-la?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Volume da piscina",
+                  "linhas_md": [
+                    "V = 5 · 3 · 1,2",
+                    "V = 15 · 1,2",
+                    "V = 18 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Converta para litros",
+                  "linhas_md": [
+                    "18 · 1 000 = 18 000 L"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Divida pela vazão",
+                  "linhas_md": [
+                    "18 000 ÷ 12 = 1 500 minutos"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Converta para horas",
+                  "linhas_md": [
+                    "1 500 ÷ 60 = 25 horas"
+                  ],
+                  "comentario_md": "Sempre confira em que unidade a resposta é pedida. Minutos e horas são bem diferentes na hora de marcar a alternativa."
+                }
+              ],
+              "resposta_md": "Resposta: 1 500 minutos, ou 25 horas"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um reservatório cilíndrico tem 2 m de altura e está com 3/4 de sua capacidade, o que corresponde a 4 710 litros. Qual é o raio da base? (π = 3,14)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Descubra a capacidade total",
+                  "linhas_md": [
+                    "(3/4) · C = 4 710",
+                    "C = 4 710 · (4/3)",
+                    "C = 6 280 litros"
+                  ],
+                  "comentario_md": "Aqui a divisão por fração do Volume 1 volta a aparecer."
+                },
+                {
+                  "titulo": "Passo 2 — Converta para metros cúbicos",
+                  "linhas_md": [
+                    "6 280 ÷ 1 000 = 6,28 m³"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Use a fórmula do cilindro",
+                  "linhas_md": [
+                    "πr^2h = 6,28",
+                    "3,14 · r^2 · 2 = 6,28",
+                    "6,28 · r^2 = 6,28",
+                    "r^2 = 1",
+                    "r = 1 m"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 1 metro"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Converta: a) 3,5 m³ em litros b) 250 L em m³ c) 4 500 cm³ em litros d) 0,8 L em cm³",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 3,5 · 1 000 = **3 500 L**\n**b)** 250 ÷ 1 000 = **0,25 m³**\n**c)** 4 500 ÷ 1 000 = **4,5 L**\n**d)** 0,8 · 1 000 = **800 cm³**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Uma caixa mede 80 cm × 50 cm × 40 cm. Qual é sua capacidade em litros?",
+              "estilo_banca": false,
+              "resolucao_md": "V = 80 · 50 · 40 = 160 000 cm³\n160 000 ÷ 1 000 = 160 L",
+              "resposta_md": "160 litros"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Uma piscina de 8 m × 4 m × 1,5 m está cheia. Quantos litros de água há nela?",
+              "estilo_banca": false,
+              "resolucao_md": "V = 8 · 4 · 1,5 = 48 m³\n48 · 1 000 = 48 000 L",
+              "resposta_md": "48 000 litros"
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "Uma torneira despeja 20 L/min. Quanto tempo leva para encher um reservatório de 6 m³?",
+              "estilo_banca": false,
+              "resolucao_md": "6 m³ = 6 000 L\n6 000 ÷ 20 = 300 minutos = 5 horas",
+              "resposta_md": "300 minutos (5 horas)"
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um reservatório de 5 000 L está com 40% de sua capacidade. Quantos litros faltam para enchê-lo?",
+              "estilo_banca": false,
+              "resolucao_md": "40% de 5 000 = 2 000 L (o que já tem)\n5 000 − 2 000 = 3 000 L\n*Ou direto: faltam 60%, e 0,6 · 5 000 = 3 000 ✔*",
+              "resposta_md": "3 000 litros"
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Uma caixa d'água em forma de bloco retangular mede 1,5 m × 1,2 m × 1 m. Estando vazia, ela é abastecida por uma torneira com vazão de 30 litros por minuto. O tempo necessário para enchê-la completamente é de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "30 minutos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "45 minutos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "60 minutos",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "90 minutos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "120 minutos",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Volume da caixa:\nV = 1,5 · 1,2 · 1 = 1,8 m³\nConvertendo para litros:\n1,8 · 1 000 = 1 800 L\nDividindo pela vazão:\n1 800 ÷ 30 = 60 minutos",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "Um recipiente cúbico de 20 cm de aresta está completamente cheio de água. O volume de água contido nele, em litros, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,8 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "4 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "8 L",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "80 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "800 L",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "V = 20^3 = 8 000 cm³\nComo 1 cm³ = 1 mL:\n8 000 mL = 8 000 ÷ 1 000 = 8 L\nQuem confundiu cm³ com litro respondeu 8 000.",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Uma piscina retangular de 12 m de comprimento por 6 m de largura está com água até a altura de 1,5 m. Para elevar o nível da água em mais 0,5 m, será necessário acrescentar",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "18 000 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "36 000 L",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "54 000 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "108 000 L",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "144 000 L",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Não é preciso calcular a água que já existe — basta o volume da **camada nova** de 0,5 m:\nV = 12 · 6 · 0,5\nV = 72 · 0,5 = 36 m³\n36 · 1 000 = 36 000 L\nQuem calculou a piscina inteira até 2 m (144 m³ = 144 000 L) respondeu o total, não o acréscimo.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            }
+          ],
+          "figuras": [],
+          "habilidades_bncc": [],
+          "bncc_status": "pendente_revisao",
+          "termos_busca_video": [
+            "capacidade litro e mililitro",
+            "relação entre volume e capacidade",
+            "problemas de vazão e reservatório"
+          ],
+          "termos_revisados": true,
+          "hash": "4df3361fff68fdb8"
+        },
+        {
+          "codigo_curto": "M9-40",
+          "numero_aula": 40,
+          "titulo": "Medidas nas ciências e potências de dez",
+          "slug": "medidas-nas-ciencias-e-potencias-de-dez",
+          "tema": "potencias_de_dez",
+          "chave_pdf": "a40",
+          "pagina_pdf": 56,
+          "objetivo_aula": "O último item do eixo de medidas do edital fala em **“unidades de medidas nos campos das Ciências da Natureza, Astronomia, Medicina, Informática e outros e suas representações matemáticas (potências de dez e notação cien",
+          "objetivo_status": "rascunho_extraido",
+          "resumo_md": null,
+          "resumo_status": "pendente",
+          "introducao_md": "O último item do eixo de medidas do edital fala em **“unidades de medidas nos campos das Ciências da Natureza, Astronomia, Medicina, Informática e outros e suas representações matemáticas (potências de dez e notação científica)”**. Ou seja: a Aula 5 do Volume 1 volta, agora aplicada ao mundo real.",
+          "subtopicos": [
+            {
+              "titulo": "Os prefixos do SI",
+              "nivel": 1,
+              "ordem": 1,
+              "texto_md": [
+                "Todos os prefixos do Sistema Internacional são potências de 10. Conhecendo a tabela, você converte qualquer unidade — de nanômetros a gigabytes.",
+                "Prefixo | Símbolo | Potência | Valor | Exemplo\ntera | T | 10^12 | 1 trilhão | terabyte (TB)\ngiga | G | 10^9 | 1 bilhão | gigabyte (GB), gigahertz\nmega | M | 10^6 | 1 milhão | megabyte (MB), megawatt\nquilo | k | 10^3 | 1 mil | quilômetro, quilograma\n— | — | 10^0 | 1 | metro, grama, byte\nmili | m | 10^−3 | milésimo | miligrama (mg), mililitro (mL)\nmicro | μ | 10^−6 | milionésimo | micrograma (μg), micrômetro\nnano | n | 10^−9 | bilionésimo | nanômetro (nm)"
+              ]
+            },
+            {
+              "titulo": "Aplicações por área",
+              "nivel": 1,
+              "ordem": 2,
+              "texto_md": [
+                "Campo | Grandezas típicas | Ordem de grandeza\n**Astronomia** | Distância Terra–Sol ≈ 1,5 × 10^11 m; 1 ano-luz ≈ 9,5 × 10^15 m | Muito grandes\n**Medicina** | Doses em mg (10^−3 g) ou μg (10^−6 g); vírus ≈ 10^−7 m | Muito pequenas\n**Informática** | Arquivo de 5 MB = 5 × 10^6 bytes; HD de 2 TB = 2 × 10^12 bytes | Grandes\n**Ciências** | Massa de um átomo ≈ 10^−26 kg; velocidade da luz = 3 × 10^8 m/s | Extremas"
+              ]
+            }
+          ],
+          "destaques": [
+            {
+              "tipo": "dica",
+              "titulo": "A LÓGICA DA TABELA",
+              "linhas_md": [
+                "Os prefixos grandes caem de **três** em três expoentes: 10^12, 10^9, 10^6, 10^3.",
+                "Os pequenos seguem o mesmo padrão para baixo: 10^−3, 10^−6, 10^−9.",
+                "Por isso converter de mega para giga é dividir por 10^3 = 1 000."
+              ]
+            },
+            {
+              "tipo": "erro",
+              "titulo": "ATENÇÃO",
+              "linhas_md": [
+                "Confundir **mili** (10^−3) com **micro** (10^−6) — em medicina, essa confusão significa mil vezes a dose.",
+                "Somar expoentes na adição (só se soma na multiplicação).",
+                "Deixar a resposta fora do padrão (12 × 10^5 não é notação científica; o correto é 1,2 × 10^6).",
+                "Esquecer de converter o tempo (horas → segundos) antes de multiplicar."
+              ]
+            }
+          ],
+          "formulas": [],
+          "exemplos": [
+            {
+              "numero": 1,
+              "enunciado_md": "Um medicamento é vendido em comprimidos de 500 mg. Um paciente deve tomar 2 comprimidos por dia durante 30 dias. Qual é a massa total ingerida, em gramas?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Massa total em miligramas",
+                  "linhas_md": [
+                    "500 · 2 · 30 = 30 000 mg"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Converta para gramas (1 g = 1 000 mg)",
+                  "linhas_md": [
+                    "30 000 ÷ 1 000 = 30 g"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Em notação científica",
+                  "linhas_md": [
+                    "30 g = 3,0 × 10^1 g"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 30 gramas"
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "A luz percorre 3 × 10^8 metros por segundo. Quantos metros ela percorre em 1 hora?",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Converta o tempo para segundos",
+                  "linhas_md": [
+                    "1 hora = 60 · 60 = 3 600 s",
+                    "3 600 = 3,6 × 10^3 s"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Multiplique velocidade por tempo",
+                  "linhas_md": [
+                    "d = (3 × 10^8) · (3,6 × 10^3)"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Separe números e potências",
+                  "linhas_md": [
+                    "3 · 3,6 = 10,8",
+                    "10^8 · 10^3 = 10^11",
+                    "d = 10,8 × 10^11"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 4 — Ajuste para a notação científica",
+                  "linhas_md": [
+                    "10,8 × 10^11 = 1,08 × 10^12 m"
+                  ],
+                  "comentario_md": "Como 10,8 não está entre 1 e 10, a vírgula anda uma casa para a esquerda e o expoente aumenta 1."
+                }
+              ],
+              "resposta_md": "Resposta: 1,08 × 10¹² metros"
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Um pen drive de 32 GB está com 40% de sua capacidade ocupada. Quantos megabytes ainda estão livres? (Considere 1 GB = 1 000 MB.)",
+              "passos": [
+                {
+                  "titulo": "Passo 1 — Quanto está livre, em porcentagem?",
+                  "linhas_md": [
+                    "100% − 40% = 60%"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 2 — Calcule 60% de 32 GB",
+                  "linhas_md": [
+                    "0,60 · 32 = 19,2 GB"
+                  ],
+                  "comentario_md": null
+                },
+                {
+                  "titulo": "Passo 3 — Converta para megabytes",
+                  "linhas_md": [
+                    "19,2 · 1 000 = 19 200 MB",
+                    "= 1,92 × 10^4 MB"
+                  ],
+                  "comentario_md": null
+                }
+              ],
+              "resposta_md": "Resposta: 19 200 MB (1,92 × 10⁴ MB)"
+            }
+          ],
+          "exercicios": [
+            {
+              "numero": 1,
+              "enunciado_md": "Escreva em notação científica: a) 3 500 000 b) 0,00042 c) 12 000 000 000",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** **3,5 × 10^6** · **b)** **4,2 × 10^−4** · **c)** **1,2 × 10^10**",
+              "resposta_md": null
+            },
+            {
+              "numero": 2,
+              "enunciado_md": "Converta: a) 2,5 g em mg b) 750 μg em mg c) 4 GB em MB d) 0,3 km em mm",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 2,5 · 1 000 = **2 500 mg**\n**b)** 750 ÷ 1 000 = **0,75 mg**\n**c)** 4 · 1 000 = **4 000 MB**\n**d)** 0,3 km = 300 m = **300 000 mm**",
+              "resposta_md": null
+            },
+            {
+              "numero": 3,
+              "enunciado_md": "Efetue e dê a resposta em notação científica: a) (2 × 10^6) · (3 × 10^−2) b) (8 × 10^9) ÷ (4 × 10^4)",
+              "estilo_banca": false,
+              "resolucao_md": "**a)** 2 · 3 = 6 e 10^6+(−2) = 10^4 → **6 × 10^4**\n**b)** 8 ÷ 4 = 2 e 10^9−4 = 10^5 → **2 × 10^5**",
+              "resposta_md": null
+            },
+            {
+              "numero": 4,
+              "enunciado_md": "A distância Terra–Lua é de aproximadamente 384 000 km. Escreva esse valor em metros e em notação científica.",
+              "estilo_banca": false,
+              "resolucao_md": "384 000 km = 384 000 000 m\n= 3,84 × 10^8 m",
+              "resposta_md": null
+            },
+            {
+              "numero": 5,
+              "enunciado_md": "Um vírus tem cerca de 1,2 × 10^−7 m de diâmetro. Quantos vírus enfileirados formam 1 milímetro?",
+              "estilo_banca": false,
+              "resolucao_md": "1 mm = 1 × 10^−3 m\nn = (1 × 10^−3) ÷ (1,2 × 10^−7)\nn = (1 ÷ 1,2) × 10^−3−(−7)\nn ≈ 0,833 × 10^4 = 8,33 × 10^3\nCerca de **8 333 vírus**.",
+              "resposta_md": null
+            }
+          ],
+          "questoes": [
+            {
+              "numero": 6,
+              "enunciado_md": "Um medicamento deve ser administrado na dose de 250 μg por aplicação. Um paciente receberá 8 aplicações. A massa total administrada, em miligramas, será de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "0,2 mg",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "2 mg",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "20 mg",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "200 mg",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2 000 mg",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Massa total em microgramas:\n250 · 8 = 2 000 μg\nConverto para miligramas. Como 1 mg = 1 000 μg:\n2 000 ÷ 1 000 = 2 mg\nQuem confundiu μg com mg respondeu 2 000 — o tipo de erro que, na prática médica, seria mil vezes a dose correta.",
+              "resposta_md": "alternativa b)",
+              "gabarito": "B"
+            },
+            {
+              "numero": 7,
+              "enunciado_md": "A massa de um grão de areia é de aproximadamente 5 × 10^−5 kg. A massa de 2 × 10^6 grãos iguais a esse, em quilogramas, é",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "1 × 10^−10",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "1 × 10^1",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "1 × 10^2",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "1 × 10^11",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "2,5 × 10^10",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Multiplico a massa de um grão pelo número de grãos:\n(5 × 10^−5) · (2 × 10^6)\n5 · 2 = 10\n10^−5 · 10^6 = 10^1\n= 10 × 10^1 = 10^2\n= 1 × 10^2 kg (ou 100 kg)",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            },
+            {
+              "numero": 8,
+              "enunciado_md": "Um computador transfere dados a uma taxa de 5 × 10^7 bytes por segundo. O tempo necessário para transferir um arquivo de 3 × 10^10 bytes é de",
+              "estilo_banca": true,
+              "alternativas": [
+                {
+                  "letra": "A",
+                  "texto_md": "60 segundos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "B",
+                  "texto_md": "300 segundos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "C",
+                  "texto_md": "600 segundos",
+                  "correta": true,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "D",
+                  "texto_md": "1 500 segundos",
+                  "correta": false,
+                  "feedback_md": null
+                },
+                {
+                  "letra": "E",
+                  "texto_md": "6 000 segundos",
+                  "correta": false,
+                  "feedback_md": null
+                }
+              ],
+              "resolucao_md": "Tempo é o total dividido pela taxa:\nt = (3 × 10^10) ÷ (5 × 10^7)\n3 ÷ 5 = 0,6\n10^10 ÷ 10^7 = 10^3\nt = 0,6 × 10^3 = 600 segundos\n*São 10 minutos.*",
+              "resposta_md": "alternativa c)",
+              "gabarito": "C"
+            }
+          ],
+          "figuras": [],
+          "habilidades_bncc": [
+            "EF09MA04",
+            "EF09MA18"
+          ],
+          "bncc_status": "confirmado",
+          "termos_busca_video": [
+            "notação científica aplicada",
+            "prefixos do sistema internacional",
+            "ordem de grandeza de medidas"
+          ],
+          "termos_revisados": true,
+          "hash": "634e883f505ff8fc"
+        }
+      ]
+    }
+  ],
+  "simulado_do_volume": {
+    "questoes": [
+      {
+        "numero": 1,
+        "enunciado_md": "A medida 0,045 km, expressa em centímetros, corresponde a",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "45 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "450 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "4 500 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "45 000 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "450 000 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "De km para cm são 5 degraus para a direita, ou seja, multiplica-se por 100 000:\n0,045 · 100 000 = 4 500 cm\n*Confira pelo bom senso: a unidade ficou muito menor, então o número tem que ficar bem maior.*",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 2,
+        "enunciado_md": "Um retângulo tem perímetro de 48 cm e o comprimento é o dobro da largura. A medida do comprimento é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "8 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "12 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "16 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "18 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "24 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Largura x, comprimento 2x:\n2x + 2(2x) = 48\n6x = 48 → x = 8\nA questão pede o **comprimento**:\n2 · 8 = 16 cm",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 3,
+        "enunciado_md": "A área de um trapézio de bases 16 cm e 10 cm e altura 8 cm é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "80 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "96 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "104 cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "128 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "208 cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A = (16 + 10) · 8 ÷ 2\nA = 26 · 8 ÷ 2\nA = 208 ÷ 2 = 104 cm²\nQuem esqueceu de dividir por 2 marcou 208 (alternativa e).",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 4,
+        "enunciado_md": "A área de um círculo de raio 7 cm, usando π = 3,14, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "21,98 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "43,96 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "153,86 cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "307,72 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "615,44 cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A = πr^2\nA = 3,14 · 7^2\nA = 3,14 · 49 = 153,86 cm²\nA alternativa b) é o **comprimento** da circunferência, não a área.",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 5,
+        "enunciado_md": "O comprimento de uma circunferência de 10 cm de diâmetro, usando π = 3,14, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "15,7 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "31,4 cm",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "62,8 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "78,5 cm",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "314 cm",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Como foi dado o diâmetro, uso C = πd:\nC = 3,14 · 10 = 31,4 cm",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 6,
+        "enunciado_md": "A medida 2,5 m², expressa em centímetros quadrados, corresponde a",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "250 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "2 500 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "25 000 cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "250 000 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "2 500 000 cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Em **área**, cada degrau vale 100. De m² para cm² são dois degraus: × 10 000.\n2,5 · 10 000 = 25 000 cm²",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 7,
+        "enunciado_md": "Um terreno retangular mede 200 m por 150 m. A área desse terreno, em hectares, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "0,3 ha",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "3 ha",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "30 ha",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "300 ha",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "3 000 ha",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A = 200 · 150 = 30 000 m²\nComo 1 ha = 10 000 m²:\n30 000 ÷ 10 000 = 3 ha",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 8,
+        "enunciado_md": "Uma figura é formada por um retângulo de 12 m × 8 m com um semicírculo de 8 m de diâmetro acoplado a um dos lados menores. A área total, usando π = 3,14, é aproximadamente",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "108,56 m²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "121,12 m²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "146,24 m²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "196,00 m²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "246,24 m²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Área do retângulo:\n12 · 8 = 96 m²\nÁrea do semicírculo (diâmetro 8 → raio 4):\nA = (3,14 · 4^2)/2\nA = (3,14 · 16)/2\nA = 50,24/2 = 25,12 m²\nTotal:\n96 + 25,12 = 121,12 m²",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 9,
+        "enunciado_md": "Em um quadrado de 14 cm de lado está inscrito um círculo. A área da região do quadrado que fica fora do círculo, usando π = 3,14, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "42,14 cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "43,86 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "52,14 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "102,86 cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "153,86 cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "O círculo inscrito tem **diâmetro igual ao lado** do quadrado, logo o raio é 7 cm.\nquadrado: 14 · 14 = 196 cm²\ncírculo: 3,14 · 49 = 153,86 cm²\nsombreada: 196 − 153,86 = 42,14 cm²\nQuem usou 14 como raio errou por completo.",
+        "resposta_md": "alternativa a)",
+        "gabarito": "A"
+      },
+      {
+        "numero": 10,
+        "enunciado_md": "A área de um setor de 90° em um círculo de raio 8 cm, em função de π, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "4π cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "8π cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "16π cm²",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "32π cm²",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "64π cm²",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A = (90/360) · π · 8^2\nA = (1/4) · 64π\nA = 16π cm²",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 11,
+        "enunciado_md": "Uma caixa mede 60 cm × 50 cm × 40 cm. Seu volume, em metros cúbicos, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "1,2 × 10^−3",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "1,2 × 10^−2",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "1,2 × 10^−1",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "1,2 × 10^1",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "1,2 × 10^2",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Converto as medidas para metros:\n0,6 · 0,5 · 0,4 = 0,12 m³\n= 1,2 × 10^−1 m³\n*Conferindo pelo outro caminho: 120 000 cm³ ÷ 10^6 = 0,12 ✔*",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 12,
+        "enunciado_md": "O volume de um cubo de aresta 7 cm é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "49 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "147 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "294 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "343 cm³",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "686 cm³",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "V = 7^3 = 7 · 7 · 7 = 343 cm³\nQuem calculou 7 · 7 (área de uma face) marcou 49.",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 13,
+        "enunciado_md": "Um prisma reto tem base triangular com 12 cm de base e 5 cm de altura do triângulo. Se a altura do prisma é 10 cm, seu volume é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "150 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "300 cm³",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "600 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "720 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "1 200 cm³",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Área da base (triângulo):\nA_base = (12 · 5)/2 = 30 cm²\nVolume, usando a altura **do prisma**:\nV = 30 · 10 = 300 cm³\nQuem esqueceu de dividir por 2 chegou a 600 (alternativa c).",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 14,
+        "enunciado_md": "Um cilindro reto tem 4 cm de raio e 10 cm de altura. Seu volume, usando π = 3,14, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "125,6 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "251,2 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "502,4 cm³",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "1 004,8 cm³",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "2 009,6 cm³",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "V = πr^2h\nV = 3,14 · 4^2 · 10\nV = 3,14 · 16 · 10\nV = 50,24 · 10 = 502,4 cm³",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 15,
+        "enunciado_md": "Uma caixa d'água em forma de bloco retangular mede 2 m × 1,5 m × 1 m. Sua capacidade, em litros, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "3 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "30 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "300 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "3 000 L",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "30 000 L",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "V = 2 · 1,5 · 1 = 3 m³\nComo 1 m³ = 1 000 L:\n3 · 1 000 = 3 000 L",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 16,
+        "enunciado_md": "Uma torneira com vazão de 25 litros por minuto enche um reservatório de 4,5 m³. O tempo necessário é de",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "90 minutos",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "120 minutos",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "150 minutos",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "180 minutos",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "225 minutos",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "4,5 m³ = 4 500 L\n4 500 ÷ 25 = 180 minutos\n*São 3 horas.*",
+        "resposta_md": "alternativa d)",
+        "gabarito": "D"
+      },
+      {
+        "numero": 17,
+        "enunciado_md": "Uma caixa d'água cilíndrica tem 4 m de diâmetro e 2,5 m de altura. Sua capacidade, em litros, usando π = 3,14, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "3 140 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "15 700 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "31 400 L",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "62 800 L",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "125 600 L",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "O enunciado deu o **diâmetro**:\nr = 4 ÷ 2 = 2 m\nV = 3,14 · 2^2 · 2,5\nV = 3,14 · 4 · 2,5\nV = 12,56 · 2,5 = 31,4 m³\nConvertendo para litros:\n31,4 · 1 000 = 31 400 L\nQuem usou 4 como raio chegou a 125 600 — a armadilha da alternativa e).",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      },
+      {
+        "numero": 18,
+        "enunciado_md": "Um paciente recebe 5 aplicações de um medicamento, cada uma com 300 μg. A massa total administrada, em miligramas, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "0,15 mg",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "1,5 mg",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "15 mg",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "150 mg",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "1 500 mg",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "300 · 5 = 1 500 μg\nComo 1 mg = 1 000 μg:\n1 500 ÷ 1 000 = 1,5 mg",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 19,
+        "enunciado_md": "O resultado de (4 × 10^8) · (2 × 10^−3), em notação científica, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "8 × 10^−5",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "8 × 10^5",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "8 × 10^11",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "6 × 10^5",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "2 × 10^5",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "Multiplico os números e somo os expoentes:\n4 · 2 = 8\n10^8 · 10^−3 = 10^8+(−3) = 10^5\n= 8 × 10^5\nQuem multiplicou os expoentes chegou a 10^−24; quem os somou como 8 + 3 chegou à alternativa c).",
+        "resposta_md": "alternativa b)",
+        "gabarito": "B"
+      },
+      {
+        "numero": 20,
+        "enunciado_md": "Uma caixa tem base quadrada de lado x cm e altura (x + 2) cm. A expressão que representa o seu volume, em cm³, é",
+        "estilo_banca": false,
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto_md": "x^2 + 2",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "B",
+            "texto_md": "x^3 + 2",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "C",
+            "texto_md": "x^3 + 2x^2",
+            "correta": true,
+            "feedback_md": null
+          },
+          {
+            "letra": "D",
+            "texto_md": "x^3 + 2x",
+            "correta": false,
+            "feedback_md": null
+          },
+          {
+            "letra": "E",
+            "texto_md": "2x^3",
+            "correta": false,
+            "feedback_md": null
+          }
+        ],
+        "resolucao_md": "A base é um quadrado de lado x, então A_base = x^2.\nV = x^2(x + 2)\nAplicando a distributiva:\nV = x^3 + 2x^2\nA alternativa b) não distribuiu o x^2 sobre os dois termos.",
+        "resposta_md": "alternativa c)",
+        "gabarito": "C"
+      }
+    ],
+    "revisao_md": [
+      "O formulário completo do volume. Se alguma linha parecer nova, volte à aula correspondente antes do simulado.",
+      "- **1 hectare = 10 000 m²** · 1 km² = 1 000 000 m².",
+      "- **1 m³ = 1 000 L** · 1 dm³ = 1 L · 1 cm³ = 1 mL.",
+      "- Teste do bom senso: convertendo para unidade **menor**, o número tem que ficar **maior**.",
+      "- **Decompor e somar** quando a figura é feita de partes coladas.",
+      "- **Completar e subtrair** quando a questão pede uma região sombreada ou o que “sobra”.",
+      "- Sempre se pergunte: a região pedida é a que **tem** ou a que **sobra**?",
+      "- Se as três dimensões são multiplicadas por k, o volume é multiplicado por **k^3**.",
+      "- Prisma de base triangular tem **duas** alturas: a do triângulo e a do prisma.",
+      "- Caixa sem tampa por recorte nos cantos: a altura é o recorte, e cada dimensão do fundo perde **duas** vezes o recorte."
+    ]
+  },
+  "_diagnostico": {
+    "conteudos": 10,
+    "exemplos": 26,
+    "exercicios": 50,
+    "questoes_banca": 30,
+    "questoes_simulado": 20,
+    "questoes_simulado_sem_gabarito": 0,
+    "avisos": []
+  }
+}

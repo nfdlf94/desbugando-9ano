@@ -1,0 +1,17 @@
+{
+  "name": "Desbugando a Matemática — 9º ano",
+  "short_name": "Desbugando",
+  "description": "Complemento digital das apostilas de Matemática do 9º ano.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14264A",
+  "theme_color": "#14264A",
+  "icons": [
+    { "src": "icons/icone-192.png",  "sizes": "192x192",   "type": "image/png", "purpose": "any" },
+    { "src": "icons/icone-512.png",  "sizes": "512x512",   "type": "image/png", "purpose": "any" },
+    { "src": "icons/icone-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" }
+  ]
+}
